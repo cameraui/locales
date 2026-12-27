@@ -1,21 +1,25 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
-import { join } from 'node:path';
+import { dirname, join } from 'node:path';
 
 import { isPlural, languagesIn, readAll, readTopic, ROOT, TEMPLATE, topicsIn } from './texts.mjs';
 
 // the interface does not load these with the rest
 const SEPARATE_TOPICS = ['server_notifications', 'home_assistant', 'desktop', 'apple_tv', 'mobile_app'];
+// primelocale names these with a region
+const REGIONAL = { nb: 'nb-NO', sr: 'sr-RS', zh: 'zh-CN' };
 
 const source = join(ROOT, 'locales');
 const target = join(ROOT, 'dist', 'texts');
 const languages = languagesIn(source);
-const total = readAll(source, TEMPLATE).size;
+const english = readAll(source, TEMPLATE);
+const { resolve } = createRequire(import.meta.url);
+const componentLicense = readFileSync(join(dirname(resolve('primelocale/en.json')), 'LICENSE'), 'utf8').trim();
 
 const list = languages.map((code) => ({
   code,
   name: new Intl.DisplayNames([code], { type: 'language' }).of(code),
-  percent: Math.floor((readAll(source, code).size / total) * 100),
+  percent: Math.floor((readAll(source, code).size / english.size) * 100),
 }));
 writeFileSync(
   join(ROOT, 'src', 'languages.ts'),
@@ -58,9 +62,11 @@ function writeInterface() {
     const texts = Object.fromEntries(
       topics.map((topic) => [topic, merge(readTopic(source, TEMPLATE, topic), own.includes(topic) ? readTopic(source, language, topic) : {})]),
     );
+    const translated = readAll(source, language);
+    const gaps = [...english].filter(([key, value]) => isPlural(value) && !translated.has(key) && topics.includes(key.split('.')[0])).map(([key]) => key);
     writeFileSync(
       join(dir, `${language}.js`),
-      `export const texts = ${JSON.stringify(texts)};\n\nexport const components = ${JSON.stringify(componentTexts(language))};\n`,
+      `/*!\nPrimeLocale\n\n${componentLicense}\n*/\nexport const texts = ${JSON.stringify(texts)};\n\nexport const components = ${JSON.stringify(componentTexts(language))};\n\nexport const englishPlurals = ${JSON.stringify(gaps)};\n`,
     );
   }
   writeFileSync(
@@ -84,10 +90,11 @@ function merge(template, texts) {
 }
 
 function componentTexts(language) {
-  const file = (code) => JSON.parse(readFileSync(createRequire(import.meta.url).resolve(`primelocale/${code}.json`), 'utf8'))[code];
+  const file = (code) => JSON.parse(readFileSync(resolve(`primelocale/${code}.json`), 'utf8'))[code];
   try {
-    return file(language);
+    return file(REGIONAL[language] ?? language);
   } catch {
+    console.warn(`${language}: no component texts in primelocale, English is used`);
     return file(TEMPLATE);
   }
 }

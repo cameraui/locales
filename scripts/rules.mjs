@@ -4,6 +4,8 @@ import { dirname, join } from 'node:path';
 
 import { flatten, isPlural, readAll, readTopic, TEMPLATE, topicsIn } from './texts.mjs';
 
+// the languages a camera.ui server can store, xx is the made-up one of pseudo.mjs
+const LANGUAGES = 'ar bg bn ca cs da de el en es et fa fi fr he hi hr hu id it ja ko lt lv ms nb nl pl pt ro ru sk sl sr sv th tr uk ur vi zh xx'.split(' ');
 const MAX_DEPTH = 3;
 // titles of a push stay on one line on iOS, Android shows about two lines of text next to a picture
 const PUSH_TITLE = 32;
@@ -12,7 +14,7 @@ const PUSH_BODY = 110;
 export function checkLanguage(dir, language, maxDepth = MAX_DEPTH) {
   const template = readAll(dir, TEMPLATE);
   const texts = readAll(dir, language);
-  const errors = /^[a-z]{2}$/.test(language) ? [] : [`${language} is not a two-letter language code`];
+  const errors = LANGUAGES.includes(language) ? [] : [`${language} is not a language code camera.ui knows`];
 
   for (const [key, value] of texts) {
     const wanted = template.get(key);

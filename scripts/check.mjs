@@ -10,6 +10,17 @@ const source = folder ?? join(ROOT, 'locales');
 let failed = false;
 
 for (const language of languagesIn(source)) {
+  try {
+    check(language);
+  } catch (error) {
+    console.error(`${language}\n  error: ${error.message}`);
+    failed = true;
+  }
+}
+
+process.exit(failed ? 1 : 0);
+
+function check(language) {
   const { errors, missing } = checkLanguage(source, language, folder ? Infinity : undefined);
   const total = readAll(source, TEMPLATE).size;
   console.log(`${language}: ${total - missing.length} of ${total} texts`);
@@ -20,5 +31,3 @@ for (const language of languagesIn(source)) {
 
   for (const key of outdated(source, language)) console.warn(`  check again: the English text of ${key} changed after this translation`);
 }
-
-process.exit(failed ? 1 : 0);

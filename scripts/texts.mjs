@@ -21,7 +21,12 @@ export function topicsIn(dir, language) {
 }
 
 export function readTopic(dir, language, topic) {
-  return JSON.parse(readFileSync(join(dir, language, `${topic}.json`), 'utf8'));
+  const json = readFileSync(join(dir, language, `${topic}.json`), 'utf8');
+  try {
+    return JSON.parse(json);
+  } catch (error) {
+    throw new Error(`${language}/${topic}.json: ${error.message}`);
+  }
 }
 
 export function isPlural(value) {
