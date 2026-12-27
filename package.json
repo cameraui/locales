@@ -53,7 +53,7 @@
   "license": "MIT",
   "author": "seydx (https://github.com/cameraui/locales)",
   "devDependencies": {
-    "@eslint/js": "9.39.2",
+    "@eslint/js": "10.0.1",
     "@types/node": "^26.6.12",
     "eslint": "9.39.2",
     "globals": "^17.15.0",
