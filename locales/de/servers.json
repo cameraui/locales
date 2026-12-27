@@ -42,7 +42,8 @@
     "unreachable": "Server nicht erreichbar",
     "pick_server": "Anderen Server wählen",
     "changing_address": "Unterwegs läuft dieser Server über einen Quick Tunnel, dessen Adresse sich bei jedem Neustart ändert. Ein Tunnel mit Token oder eine eigene Domain behält sie.",
-    "not_connected": "Nicht verbunden. Es wurde nichts gesendet."
+    "not_connected": "Nicht verbunden. Es wurde nichts gesendet.",
+    "no_answer": "Der Server antwortet nicht."
   },
   "trouble": {
     "home_only": "Dieser Server öffnet sich nur zu Hause oder über VPN. Fernzugriff richtest du unter Einstellungen → Fernzugriff ein.",

@@ -127,9 +127,9 @@
   "decoder": {
     "main_stream_analysis": "Hauptstream ohne GPU",
     "placement": "Decoder: {placement}",
-    "hardware_hint": "Hardware, mit der diese Kamera für die Erkennung decodiert wird. Auto wählt die beste verfügbare. Gilt auf der Maschine, die diese Kamera decodiert (Server oder zugewiesener Worker).",
+    "hardware_hint": "Hardware, mit der diese Kamera für die Erkennung dekodiert wird. Auto wählt die beste verfügbare. Gilt auf der Maschine, die diese Kamera dekodiert (Server oder zugewiesener Worker).",
     "device_hint": "Welches Gerät das Backend öffnet, zum Beispiel 0 für die erste GPU oder /dev/dri/renderD128. Leer verwendet den Backend-Standard. Fällt auf Auto zurück, wenn nicht nutzbar.",
-    "worker_hardware_hint": "Hardware, wenn diese Kamera auf ihrem zugewiesenen Worker decodiert wird. Wie Server verwendet die Auswahl oben.",
+    "worker_hardware_hint": "Hardware, wenn diese Kamera auf ihrem zugewiesenen Worker dekodiert wird. Wie Server verwendet die Auswahl oben.",
     "main_stream_analysis_hint": "Mit Hardware-Beschleunigung wird der hochauflösende Stream bei Aktivität immer ausgewertet. Dieser Schalter erzwingt das auch auf reinen CPU-Systemen, was spürbar Rechenleistung kostet.",
     "hardware": "Decoder-Hardware",
     "device": "Decoder-Gerät",

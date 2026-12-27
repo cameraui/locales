@@ -10,6 +10,8 @@
   "sign_in": {
     "submit": "Sign in",
     "remember_me": "Remember me",
+    "wrong_credentials": "Wrong username or password",
+    "too_many_attempts": "Too many attempts. Try again later.",
     "home_assistant_hint": "This server runs in Home Assistant. Sign in with a camera.ui user: open camera.ui in the Home Assistant sidebar and add one under Settings → Users.",
     "restore_running": "A backup is being restored. Sign in once it is done.",
     "restore_done": "Backup restored. Sign in with an account from the backup."

@@ -1,10 +1,10 @@
 {
   "plugins": {
-    "crashed_title": "Plugin Crashed",
+    "crashed_title": "Plugin crashed",
     "crashed_body": "{plugin} crashed unexpectedly",
-    "recovered_title": "Plugin Recovered",
+    "recovered_title": "Plugin recovered",
     "recovered_body": "{plugin} is back online after a crash",
-    "not_started_title": "Plugin Not Started",
+    "not_started_title": "Plugin not started",
     "needs_plugin_update": "{plugin} needs an update to work with this camera.ui version",
     "needs_server_update": "{plugin} needs a newer camera.ui version"
   },
@@ -14,9 +14,9 @@
     "server_available": "camera.ui {version} is available",
     "server_available_unknown": "New camera.ui update available",
     "app_ready": "camera.ui {version} is ready to install",
-    "plugin_title": "Plugin Update",
+    "plugin_title": "Plugin update",
     "plugin_available": "New plugin updates available",
-    "worker_title": "Worker Update",
+    "worker_title": "Worker update",
     "worker_available": "New worker updates available",
     "failed_title": "Update failed",
     "failed_body": "{names} could not be updated."
@@ -26,7 +26,7 @@
   },
   "cloud": {
     "reauth_title": "Cloud sign-in required",
-    "reauth_body": "This server was signed out of cameraui.com. Reconnect it under Settings, Remote."
+    "reauth_body": "This server was signed out of cameraui.com. Reconnect it under Settings, Remote access."
   },
   "remote": {
     "down_title": "Remote access down",

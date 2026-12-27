@@ -10,6 +10,8 @@
   "sign_in": {
     "submit": "Anmelden",
     "remember_me": "Angemeldet bleiben",
+    "wrong_credentials": "Benutzername oder Passwort ist falsch",
+    "too_many_attempts": "Zu viele Versuche. Versuche es später noch einmal.",
     "home_assistant_hint": "Dieser Server läuft in Home Assistant. Melde dich mit einem camera.ui-Benutzer an: Öffne camera.ui in der Home-Assistant-Seitenleiste und lege ihn unter Einstellungen → Benutzer an.",
     "restore_running": "Ein Backup wird gerade wiederhergestellt. Melde dich danach an.",
     "restore_done": "Backup wiederhergestellt. Melde dich mit einem Konto aus dem Backup an."

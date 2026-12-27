@@ -17,6 +17,7 @@
   "password": {
     "change": "Passwort ändern",
     "current": "Aktuelles Passwort",
+    "wrong_current": "Aktuelles Passwort ist falsch",
     "new": "Neues Passwort",
     "confirm": "Neues Passwort bestätigen",
     "updated": "Passwort aktualisiert",

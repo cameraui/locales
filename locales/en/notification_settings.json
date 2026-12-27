@@ -18,6 +18,7 @@
     "blocked_by_browser": "This browser blocks notifications from camera.ui. Change this in your browser site settings.",
     "synced_hint": "This device is set up to receive notifications.",
     "notices_only_hint": "Without a subscription only safety alerts arrive here, such as smoke or water, and notices about remote access.",
+    "nvr_sign_in_hint": "No push arrives here yet. Sign the NVR in to camera.ui Cloud under Settings → Recordings.",
     "not_synced_hint": "This device is not set up yet. Sync it to receive notifications here.",
     "desktop_hint": "Shows desktop notifications on this computer while the app is running.",
     "cloud_required_hint": "Push on this phone needs the sign-in with camera.ui Cloud.",

@@ -137,7 +137,9 @@
     "disable_selected": "Auswahl deaktivieren",
     "fit_to_screen": "Einpassen",
     "redo": "Wiederholen",
-    "duplicate": "Duplizieren"
+    "duplicate": "Duplizieren",
+    "show_password": "Passwort anzeigen",
+    "hide_password": "Passwort verbergen"
   },
   "section": {
     "actions": "Aktionen",
@@ -238,7 +240,7 @@
     "aspect_ratio": "Nutze Breite:Höhe, etwa 16:9",
     "aspect_ratio_positive": "Beide Seiten müssen größer als 0 sein",
     "rtsp_login": "Nur Buchstaben, Ziffern und - . _ ~",
-    "host_port": "Adresse und Port, etwa stun:8555 oder 192.168.1.10:8555",
+    "host_port": "Adresse und Port, etwa stun:2004 oder 192.168.1.10:2004",
     "stun_url": "Beginne mit stun: oder stuns:",
     "turn_url": "Beginne mit turn: oder turns:",
     "topic_prefix": "Nur Buchstaben, Ziffern, _ und -, Teile getrennt durch /",

@@ -34,13 +34,16 @@
     "stop": "Protokollierung stoppen",
     "copied": "Logs kopiert",
     "cleared": "Logs geleert",
-    "levels": "Level"
+    "levels": "Level",
+    "disconnected": "Verbindung verloren. Verbinde erneut…",
+    "reconnected": "Wieder verbunden."
   },
   "terminal": {
     "new_tab": "Neuer Tab",
     "tab_name": "Tab-Name",
     "session_kept": "Sitzung läuft nach dem Verlassen weiter",
     "session_not_kept": "Sitzung endet beim Verlassen",
-    "default_name": "Terminal {number}"
+    "default_name": "Terminal {number}",
+    "closed": "Sitzung beendet."
   }
 }

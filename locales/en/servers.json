@@ -42,7 +42,8 @@
     "unreachable": "Cannot reach your home server",
     "pick_server": "Pick another server",
     "changing_address": "Away from home this server runs over a Quick Tunnel, whose address changes on every restart. A tunnel with a token or your own domain keeps it.",
-    "not_connected": "Not connected. Nothing was sent."
+    "not_connected": "Not connected. Nothing was sent.",
+    "no_answer": "The server does not answer."
   },
   "trouble": {
     "home_only": "This server opens at home or over VPN only. Set up remote access under Settings → Remote access.",

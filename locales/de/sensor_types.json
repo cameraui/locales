@@ -28,7 +28,7 @@
     "home": "Home-Position",
     "ring": "Klingeln",
     "level": "Batteriestand",
-    "charging": "Ladezustand",
+    "charging": "Ladestatus",
     "low": "Batterie schwach",
     "identities": "Erkannte Gesichter",
     "plates": "Erkannte Kennzeichen",

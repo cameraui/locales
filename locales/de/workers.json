@@ -130,5 +130,18 @@
     "updating": "Startet für ein Update neu",
     "stopped": "Wurde gestoppt",
     "asleep": "Ist im Ruhezustand"
+  },
+  "placement_reason": {
+    "offline": "Der Worker ist offline",
+    "outdated": "Der Worker braucht ein Update",
+    "conflict": "Der Worker läuft auf zwei Geräten",
+    "disabled": "Der Worker ist deaktiviert",
+    "failed": "Auf diesem Worker fehlgeschlagen",
+    "capability": "Der Worker ist dafür nicht eingerichtet",
+    "no_address": "In den Worker-Einstellungen fehlt die Master-Adresse",
+    "platform": "Das Plugin läuft nicht auf dem System dieses Workers",
+    "plugin_api": "Die Versionen von Plugin und Worker passen nicht zusammen",
+    "downloading": "Wird heruntergeladen",
+    "dependencies": "Abhängigkeiten werden installiert"
   }
 }

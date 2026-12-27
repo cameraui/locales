@@ -20,7 +20,10 @@
   "install_electron": "Desktop app",
   "install_native": "Service on the system",
   "cpu": "CPU",
-  "cpu_value": "{name}, {cores} cores",
+  "cpu_value": {
+    "one": "{name}, {count} core",
+    "other": "{name}, {count} cores"
+  },
   "gpu": "Graphics",
   "gpu_none": "None found",
   "memory": "Memory",
@@ -81,7 +84,10 @@
   "plugin_update_hint": "Update the plugin.",
   "server_update_hint": "Update camera.ui.",
   "worker_label": "Worker {number}",
-  "worker_online": "{version}, online, {cameras} cameras",
+  "worker_online": {
+    "one": "{version}, online, {count} camera",
+    "other": "{version}, online, {count} cameras"
+  },
   "worker_offline": "{version}, offline",
   "worker_offline_hint": "Check that the machine is on and reaches the server.",
   "worker_version_hint": "The worker runs another version than the server. Update it under Workers.",
@@ -132,7 +138,7 @@
   "webrtc_addresses": "Server addresses",
   "webrtc_addresses_ok": "All set addresses exist",
   "webrtc_addresses_gone": "{count} of {total} set addresses no longer exist on this machine",
-  "webrtc_addresses_hint": "Update Server addresses under Settings → Remote Access. Apps cannot connect to an address that is gone.",
+  "webrtc_addresses_hint": "Update Server addresses under Settings → Remote access. Apps cannot connect to an address that is gone.",
   "webrtc_nat": "Connection from outside",
   "stun_none": "No STUN server set, WebRTC then works at home only",
   "stun_silent": "No STUN server answers",

@@ -8,7 +8,7 @@
     "maximum": "Max. {value}",
     "now": "Jetzt",
     "just_now": "Gerade eben",
-    "last_time": "Zuletzt {ago}",
+    "last_time": "Zuletzt: {ago}",
     "recent": "Zuletzt",
     "nothing_yet": "Noch nichts",
     "range_day": "24 Std.",

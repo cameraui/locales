@@ -18,6 +18,7 @@
     "blocked_by_browser": "Dieser Browser blockiert Benachrichtigungen von camera.ui. Ändere das in den Website-Einstellungen deines Browsers.",
     "synced_hint": "Dieses Gerät ist für Benachrichtigungen eingerichtet.",
     "notices_only_hint": "Ohne Abo kommen hier nur Gefahrenmeldungen an, etwa Rauch oder Wasser, und Hinweise zum Fernzugriff.",
+    "nvr_sign_in_hint": "Hier kommt noch kein Push an. Melde den NVR unter Einstellungen → Aufnahmen bei camera.ui Cloud an.",
     "not_synced_hint": "Dieses Gerät ist noch nicht eingerichtet. Synchronisiere es, um hier Benachrichtigungen zu bekommen.",
     "desktop_hint": "Zeigt Desktop-Benachrichtigungen auf diesem Computer, solange die App läuft.",
     "cloud_required_hint": "Push auf diesem Handy braucht die Anmeldung mit der camera.ui Cloud.",
@@ -117,8 +118,8 @@
   },
   "system_type": {
     "plugin_update_available": "Plugin-Updates verfügbar",
-    "plugin_crashed": "Plugin abgestürzt / wiederhergestellt",
-    "plugin_incompatible": "Plugin nicht mit dem Server kompatibel",
+    "plugin_crashed": "Plugin abgestürzt / läuft wieder",
+    "plugin_incompatible": "Plugin passt nicht zum Server",
     "update_available": "Server-Update verfügbar",
     "app_update_available": "App-Update verfügbar",
     "worker_update_available": "Worker-Updates verfügbar",

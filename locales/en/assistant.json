@@ -45,7 +45,7 @@
     "admin_hint": "Switched off. An admin can turn it on under Settings → Assistant.",
     "terminalEnabled": "Shell commands",
     "memoryEnabled": "Remember facts about users",
-    "sendImages": "Send pictures to the model",
+    "sendImages": "Send images to the model",
     "webSearchEnabled": "Web search",
     "model": "Model",
     "title": "Conversation settings",

@@ -130,5 +130,18 @@
     "updating": "Restarting for an update",
     "stopped": "Was stopped",
     "asleep": "Went to sleep"
+  },
+  "placement_reason": {
+    "offline": "The worker is offline",
+    "outdated": "The worker needs an update",
+    "conflict": "The worker is running on two devices",
+    "disabled": "The worker is disabled",
+    "failed": "It failed on this worker",
+    "capability": "The worker is not set up for this",
+    "no_address": "The master address is missing in the worker settings",
+    "platform": "The plugin does not run on this worker's system",
+    "plugin_api": "Plugin and worker versions do not fit together",
+    "downloading": "Downloading",
+    "dependencies": "Installing dependencies"
   }
 }

@@ -10,7 +10,7 @@
     "turn_addresses_invalid": "Jede Adresse beginnt mit turn: oder turns:",
     "turn_addresses_hint": "Adressen dieses Servers, für UDP, TCP oder TLS. Nach jeder Adresse Enter drücken.",
     "port_hint": "Port für die Live-Ansicht über WebRTC.",
-    "addresses_hint": "Adressen mit Port, die Apps für WebRTC probieren. stun:8555 ergänzt die öffentliche Adresse. Nach jeder Adresse Enter drücken."
+    "addresses_hint": "Adressen mit Port, die Apps für WebRTC probieren. stun:2004 ergänzt die öffentliche Adresse. Nach jeder Adresse Enter drücken."
   },
   "rtsp": {
     "description": "Andere Apps holen sich die Kamerastreams über RTSP von camera.ui. Mit Benutzername und Passwort bekommen sie nur Apps, die beides kennen.",

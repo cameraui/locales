@@ -10,7 +10,7 @@
     "turn_addresses_invalid": "Each address starts with turn: or turns:",
     "turn_addresses_hint": "Addresses of this server, for UDP, TCP or TLS. Press Enter after each address.",
     "port_hint": "Port for the live view over WebRTC.",
-    "addresses_hint": "Addresses with port that apps try for WebRTC. stun:8555 adds the public address. Press Enter after each address."
+    "addresses_hint": "Addresses with port that apps try for WebRTC. stun:2004 adds the public address. Press Enter after each address."
   },
   "rtsp": {
     "description": "Other apps take the camera streams from camera.ui over RTSP. With a username and password, only apps that know both get them.",

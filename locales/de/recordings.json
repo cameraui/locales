@@ -115,7 +115,7 @@
   },
   "page": {
     "download_failed": "Download fehlgeschlagen",
-    "assistant_prompt": "Was ist in der Aufnahme von {camera} um {time} passiert? Ereignis-ID {id}. Zeig mir das Bild und sag mir, was du siehst.",
+    "assistant_prompt": "Was ist in der Aufnahme von {camera} am {time} passiert? Ereignis-ID {id}. Zeig mir das Bild und sag mir, was du siehst.",
     "second_angle": "Zweiter Winkel",
     "story": "Story",
     "no_preview": "Keine Vorschau",

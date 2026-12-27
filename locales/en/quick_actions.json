@@ -159,6 +159,8 @@
     "duration": "Tap duration",
     "until": "until {time}",
     "since": "since {time}",
+    "hours_left": "{time} h",
+    "minutes_left": "{minutes} min",
     "count": "{count} of {total}",
     "unavailable": "Unavailable",
     "all_running": "all running",

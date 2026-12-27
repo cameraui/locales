@@ -34,13 +34,16 @@
     "stop": "Stop logging",
     "copied": "Logs copied",
     "cleared": "Logs cleared",
-    "levels": "Levels"
+    "levels": "Levels",
+    "disconnected": "Connection lost. Reconnecting…",
+    "reconnected": "Connected again."
   },
   "terminal": {
     "new_tab": "New tab",
     "tab_name": "Tab name",
     "session_kept": "Session keeps running when you leave",
     "session_not_kept": "Session ends when you leave",
-    "default_name": "Terminal {number}"
+    "default_name": "Terminal {number}",
+    "closed": "Session ended."
   }
 }

@@ -33,6 +33,8 @@
     "title": "Models",
     "provider": "Provider",
     "provider_plugin": "{name} (plugin)",
+    "provider_ollama": "Ollama (local)",
+    "provider_openai_compatible": "OpenAI-compatible server (LM Studio, vLLM, LiteLLM, …)",
     "provider_hint": "Where the model runs: on your own hardware, on a server in your network, in a cloud service billed per token, or in a plugin. Keys are stored encrypted.",
     "plugin_model_hint": "Pick one of the models the plugin offers.",
     "plugin_loading": "The plugin is still getting its model ready.",

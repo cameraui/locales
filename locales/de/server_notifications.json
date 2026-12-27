@@ -22,16 +22,16 @@
     "failed_body": "Nicht aktualisiert: {names}."
   },
   "backup": {
-    "failed_title": "Geplantes Backup gescheitert"
+    "failed_title": "Geplantes Backup fehlgeschlagen"
   },
   "cloud": {
     "reauth_title": "Cloud-Anmeldung nötig",
-    "reauth_body": "Von cameraui.com abgemeldet. Unter Einstellungen, Remote Zugriff neu verbinden."
+    "reauth_body": "Von cameraui.com abgemeldet. Unter Einstellungen, Fernzugriff neu verbinden."
   },
   "remote": {
-    "down_title": "Remote Zugriff ausgefallen",
+    "down_title": "Fernzugriff ausgefallen",
     "down_body": "Seit 10 Minuten von außerhalb deines Netzwerks nicht erreichbar.",
-    "up_title": "Remote Zugriff wieder da",
+    "up_title": "Fernzugriff wieder da",
     "up_body": "Von außerhalb deines Netzwerks wieder erreichbar."
   },
   "workers": {
@@ -54,15 +54,15 @@
     "heat": "Hitze erkannt",
     "leak": "Wasser erkannt",
     "glassBreak": "Glasbruch erkannt",
-    "tamper": "Manipulation erkannt",
-    "vibration": "Erschütterung erkannt",
+    "tamper": "Sabotage erkannt",
+    "vibration": "Vibration erkannt",
     "cold": "Kälte erkannt",
     "problem": "Problem gemeldet",
     "occupancy": "Belegt",
     "contact": "Geöffnet",
     "alarm": "Alarm ausgelöst",
-    "locked": "Abgeschlossen",
-    "unlocked": "Aufgeschlossen",
+    "locked": "Verriegelt",
+    "unlocked": "Entriegelt",
     "jammed": "Blockiert",
     "ring": "Es hat geklingelt",
     "open": "Geöffnet",
