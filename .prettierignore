@@ -1,0 +1,6 @@
+dist
+node_modules
+src/languages.ts
+src/interface/files.ts
+src/interface/texts.ts
+package-lock.json

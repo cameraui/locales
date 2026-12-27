@@ -1,0 +1,67 @@
+{
+  "name": "@camera.ui/locales",
+  "version": "0.1.0",
+  "description": "camera.ui translations",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json",
+    "./interface": {
+      "types": "./dist/interface/index.d.ts",
+      "default": "./dist/interface/index.js"
+    },
+    "./messages": {
+      "types": "./dist/messages.d.ts",
+      "default": "./dist/messages.js"
+    },
+    "./*": {
+      "types": "./dist/texts/*.d.ts",
+      "default": "./dist/texts/*.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "rimraf dist && node scripts/build.mjs && tsc",
+    "check": "node scripts/check.mjs",
+    "format": "prettier --write . && gofmt -w *.go",
+    "lint": "eslint . && prettier --check . && go vet ./... && staticcheck ./... && golangci-lint run ./...",
+    "test": "npm run check && npm run build && node --test 'test/*.test.mjs' && go test ./...",
+    "pseudo": "node scripts/pseudo.mjs",
+    "release": "bash scripts/release.sh",
+    "update": "updates -M npm,go -u",
+    "prepublishOnly": "npm test"
+  },
+  "homepage": "https://github.com/cameraui/locales#readme",
+  "bugs": {
+    "url": "https://github.com/cameraui/locales/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cameraui/locales.git"
+  },
+  "keywords": [
+    "camera.ui",
+    "i18n",
+    "translations"
+  ],
+  "license": "MIT",
+  "author": "seydx (https://github.com/cameraui/locales)",
+  "devDependencies": {
+    "@eslint/js": "9.39.2",
+    "@types/node": "^26.6.12",
+    "eslint": "9.39.2",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.3",
+    "primelocale": "^2.9.0",
+    "rimraf": "^6.1.5",
+    "typescript": "5.9.3",
+    "typescript-eslint": "^8.76.0",
+    "updates": "^20.1.0"
+  }
+}

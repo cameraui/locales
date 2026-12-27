@@ -1,0 +1,8 @@
+node_modules
+dist
+src/languages.ts
+src/interface/files.ts
+src/interface/texts.ts
+.DS_Store
+*.log
+locales/xx
