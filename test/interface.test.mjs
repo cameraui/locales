@@ -1,0 +1,25 @@
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+
+import { loadInterface } from '../dist/interface/index.js';
+import { toMessages } from '../dist/messages.js';
+
+test('the interface gets finished messages in its language', async () => {
+  const { messages, components } = await loadInterface('de');
+  assert.equal(messages.events.tap_to_view({ values: {} }), 'Zum Ansehen tippen.');
+  assert.equal(messages.events.subject.people({ values: { count: 1 } }), 'Person erkannt');
+  assert.equal(messages.server_notifications, undefined);
+  assert.equal(components.cancel, 'Abbrechen');
+});
+
+test('a language without texts gets english', async () => {
+  const { messages } = await loadInterface('fr');
+  assert.equal(messages.events.tap_to_view({ values: {} }), 'Tap to view.');
+});
+
+test('a sentence can hold elements', () => {
+  const { note } = toMessages('en', { note: 'Read the {terms} first.' });
+  const link = { type: 'a' };
+  assert.deepEqual(note({ values: { terms: link }, normalize: (parts) => parts }), ['Read the ', link, ' first.']);
+  assert.equal(note({ values: { terms: 'terms' } }), 'Read the terms first.');
+});
