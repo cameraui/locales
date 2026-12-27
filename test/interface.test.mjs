@@ -13,8 +13,14 @@ test('the interface gets finished messages in its language', async () => {
 });
 
 test('a language without texts gets english', async () => {
-  const { messages } = await loadInterface('fr');
+  const { messages } = await loadInterface('zz');
   assert.equal(messages.events.tap_to_view({ values: {} }), 'Tap to view.');
+});
+
+test('a plural text that is still english keeps the english rules', () => {
+  const { cars } = toMessages('ru', { cars: { removed: { one: 'Car removed', other: '{count} cars removed' } } }, ['cars.removed']);
+  assert.equal(cars.removed({ values: { count: 1 } }), 'Car removed');
+  assert.equal(cars.removed({ values: { count: 21 } }), '21 cars removed');
 });
 
 test('a sentence can hold elements', () => {

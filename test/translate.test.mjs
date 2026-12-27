@@ -1,8 +1,10 @@
 import assert from 'node:assert/strict';
+import { join } from 'node:path';
 import { test } from 'node:test';
 
 import { LANGUAGES, translate } from '../dist/index.js';
 import events from '../dist/texts/events.js';
+import { languagesIn, ROOT } from '../scripts/texts.mjs';
 
 test('a text comes in the language, with its region ignored', () => {
   assert.equal(translate(events, 'de-AT', 'tap_to_view'), 'Zum Ansehen tippen.');
@@ -32,10 +34,8 @@ test('counts are grouped and the templates of a user stay', () => {
 
 test('the language list has every folder with its own name', () => {
   assert.deepEqual(
-    LANGUAGES.filter(({ code }) => code !== 'xx').map(({ code, name }) => [code, name]),
-    [
-      ['de', 'Deutsch'],
-      ['en', 'English'],
-    ],
+    LANGUAGES.map(({ code }) => code),
+    languagesIn(join(ROOT, 'locales')),
   );
+  assert.equal(LANGUAGES.find(({ code }) => code === 'de').name, 'Deutsch');
 });

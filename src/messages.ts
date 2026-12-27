@@ -16,6 +16,8 @@ export interface Messages {
 export interface LanguageFile<T> {
   texts: T;
   components: Record<string, unknown>;
+  // plural texts the language lacks, they follow the English rules
+  englishPlurals?: string[];
 }
 
 export interface LoadedTexts {
@@ -25,12 +27,18 @@ export interface LoadedTexts {
 
 export async function loadFile<T extends object>(files: Record<string, () => Promise<LanguageFile<T>>>, language: string): Promise<LoadedTexts> {
   const spoken = language in files ? language : 'en';
-  const { texts, components } = await files[spoken]();
-  return { messages: toMessages(spoken, texts), components };
+  const { texts, components, englishPlurals } = await files[spoken]();
+  return { messages: toMessages(spoken, texts, englishPlurals), components };
 }
 
-export function toMessages(language: string, texts: object): Messages {
-  return Object.fromEntries(Object.entries(texts).map(([key, value]) => [key, isText(value) ? message(language, value) : toMessages(language, value)]));
+export function toMessages(language: string, texts: object, englishPlurals: string[] = [], prefix = ''): Messages {
+  return Object.fromEntries(
+    Object.entries(texts).map(([name, value]) => {
+      const key = prefix + name;
+      if (!isText(value)) return [name, toMessages(language, value, englishPlurals, `${key}.`)];
+      return [name, message(englishPlurals.includes(key) ? 'en' : language, value)];
+    }),
+  );
 }
 
 function message(language: string, text: Text): Message {

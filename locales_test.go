@@ -9,7 +9,7 @@ func TestTextFallsBackToEnglish(t *testing.T) {
 	c := load(t, fstest.MapFS{})
 	for _, tc := range []struct{ code, key, want string }{
 		{"de_DE", "tap_to_view", "Zum Ansehen tippen."},
-		{"fr", "tap_to_view", "Tap to view."},
+		{"zz", "tap_to_view", "Tap to view."},
 		{"de", "no.such", "no.such"},
 	} {
 		if got := c.Text(tc.code, tc.key, nil); got != tc.want {

@@ -8,9 +8,9 @@ Open the file of your language under [`locales`](./locales), change the text and
 
 ## Add a language
 
-1. Create a folder with the two-letter code of the language, `locales/fr` for French.
+1. Create a folder with the two-letter code of the language, `locales/fr` for French. Norwegian is `nb`.
 2. Copy the files of `locales/en` into it and translate the texts on the right. The names on the left stay as they are.
-3. Leave out what you don't want to translate: delete the line, it then shows in English. Don't leave English text in it.
+3. Leave out what you don't want to translate: delete the line, it then shows in English. The last line of a group has no comma at the end. Don't leave English text in it.
 4. Open a pull request.
 
 The language shows up in camera.ui with the next release, nothing else has to be registered.
@@ -28,15 +28,15 @@ The language shows up in camera.ui with the next release, nothing else has to be
 
 A text has a name in three parts, `topic.group.name`. The topic is the file.
 
-1. **The file is the topic, not the page.** The recording mode is `camera_settings.recording`, wherever it is shown.
-2. **Plain English, `snake_case`, no abbreviations.** `backup.schedule.retention`, not `backup.retention_sched`.
+1. **The file is the topic, not the page.** The recording mode is `camera_settings.recording.mode`, wherever it is shown.
+2. **Plain English, `snake_case`, no abbreviations.** `backup.schedule.destination`, not `backup.sched.dest`.
 3. **The name says what the text means,** not how it reads or where it stands: `cameras.delete.confirm`, not `are_you_sure`.
 4. **The usual parts have fixed names:** `title`, `description`, `empty`, `empty_hint`, `search`, `confirm`. The group `page` holds what a page says about itself, `message` short results.
-5. **A hint is called like its field plus `_hint`:** `streaming.rtsp.port`, `streaming.rtsp.port_hint`.
-6. **Actions are verbs, results are participles:** `plugins.card.restart`, `plugins.message.restarted`.
+5. **A hint is called like its field plus `_hint`:** `backup.schedule.keep`, `backup.schedule.keep_hint`.
+6. **Actions are verbs, results are participles:** `plugins.card.start`, `plugins.message.started`.
 7. **A text for a value of the code is spelled like the value,** in a group of its own: `sensor_types.type.carbonMonoxide`, `events.kind.line-crossing`.
 8. **A state belongs to its sensor type:** `sensor_states.cover.open` and `sensor_states.contact.open`, even if both read "Open".
-9. **`common` only without an object.** "Save" and "Cancel" yes, "Delete camera" is `cameras.delete.action`.
+9. **`common` only without an object.** "Save" and "Cancel" yes, "Delete automation" is `automations.delete.action`.
 10. **Look before you add.** The same meaning uses the name that is there. The same word for something else gets its own.
 11. **One sentence is one text.** Don't split it into pieces the code puts together, other languages order them differently.
 12. **A number is called `{count}`** when the sentence changes with it, and the text gets its plural forms.
@@ -77,4 +77,4 @@ npm run check
 
 It reports mistakes such as a wrong placeholder, and tells you when the English text changed after your translation.
 
-New English texts come with the feature that needs them, please open an issue for those.
+A new English text belongs to a feature. Open a pull request here and one in [camera.ui](https://github.com/cameraui/camera.ui), and link them to each other.
