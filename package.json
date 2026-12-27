@@ -27,15 +27,17 @@
     "dist"
   ],
   "scripts": {
+    "audit": "npm audit fix --min-release-age=0",
     "build": "rimraf dist && node scripts/build.mjs && tsc",
     "check": "node scripts/check.mjs",
     "format": "prettier --write . && gofmt -w *.go",
+    "install-updates": "npm i --save",
     "lint": "eslint . && prettier --check . && go vet ./... && staticcheck ./... && golangci-lint run ./...",
-    "test": "npm run check && npm run build && node --test 'test/*.test.mjs' && go test ./...",
+    "prepublishOnly": "npm test",
     "pseudo": "node scripts/pseudo.mjs",
     "release": "bash scripts/release.sh",
-    "update": "updates -M npm,go -u",
-    "prepublishOnly": "npm test"
+    "test": "npm run check && npm run build && node --test 'test/*.test.mjs' && go test ./...",
+    "update": "updates -M npm,go -u"
   },
   "homepage": "https://github.com/cameraui/locales#readme",
   "bugs": {
@@ -59,7 +61,7 @@
     "globals": "^17.15.0",
     "prettier": "^3.10.3",
     "primelocale": "^2.9.0",
-    "rimraf": "^6.1.5",
+    "rimraf": "^6.1.6",
     "typescript": "5.9.3",
     "typescript-eslint": "^8.76.0",
     "updates": "^20.1.0"
