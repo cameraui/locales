@@ -1,0 +1,92 @@
+{
+  "page": {
+    "edit": "Grundriss bearbeiten",
+    "saved": "Grundriss gespeichert",
+    "lock": "Plan sperren",
+    "unlock": "Plan entsperren",
+    "note": "Notiz",
+    "note_hint": "Was der Plan nicht zeigt. Die KI liest das mit, wenn sie ein Ereignis beschreibt.",
+    "palette": "Zum Plan hinzufügen",
+    "north_hint": "Ziehen, um Norden festzulegen.",
+    "north": "Norden bei {angle}"
+  },
+  "camera": {
+    "blind_spots": "Blinde Bereiche",
+    "all_placed": "Alle Kameras sind platziert",
+    "view": "Sicht",
+    "remove": "Vom Plan nehmen",
+    "room_hint": "Zieh die Kamera in einen Raum, dann folgt das hier mit.",
+    "direction": "Blickrichtung ({angle})",
+    "field_of_view": "Blickwinkel ({angle})",
+    "range": "Reichweite ({value})"
+  },
+  "level": {
+    "empty": "Noch keine Ebenen",
+    "label": "Ebene",
+    "add": "Ebene hinzufügen",
+    "up": "Eine Ebene höher",
+    "down": "Eine Ebene tiefer",
+    "rename": "Ebene umbenennen",
+    "remove": "Ebene entfernen",
+    "name_placeholder": "z. B. Erdgeschoss",
+    "clear": "Ebene leeren",
+    "required": "Lege zuerst eine Ebene an."
+  },
+  "room": {
+    "new": "Neuer Raum",
+    "not_drawn": "Dieser Raum ist noch nicht gezeichnet.",
+    "belongs_to": "Gehört zu",
+    "kind": "Art",
+    "detached": "Das Rechteck liegt jetzt allein und wurde zu \"{name}\"",
+    "belongs_to_hint": "Mehrere Rechtecke können einen Raum bilden, etwa für einen L-förmigen Hof.",
+    "part_count": {
+      "one": "Aus {count} Rechteck gezeichnet.",
+      "other": "Aus {count} Rechtecken gezeichnet."
+    },
+    "size": "Größe",
+    "none": "Kein Raum",
+    "delete": "Raum löschen",
+    "name": "Raumname"
+  },
+  "conflict": {
+    "unsaved_title": "Nicht gespeicherte Änderungen",
+    "unsaved_message": "Deine Änderungen am Grundriss sind noch nicht gespeichert.",
+    "changed_elsewhere": "Der Grundriss wurde auf einem anderen Gerät geändert",
+    "title": "Grundriss woanders geändert",
+    "message": "Speichern überschreibt die anderen Änderungen. Verwirf deine, um sie zu laden.",
+    "rooms_message": "Die Räume wurden auf einem anderen Gerät geändert. Verwirf deine Änderungen, um sie zu laden.",
+    "save_anyway": "Trotzdem speichern"
+  },
+  "connection": {
+    "title": "Verbindung",
+    "type": "Art",
+    "type_hint": "Räume, die sich nur eine Wand teilen, sind nicht verbunden.",
+    "level_hint": "Zwischen zwei Ebenen ist die Verbindung immer eine Treppe.",
+    "width": "Breite ({value})",
+    "width_hint": "Auf der Wand verschieben, an den Punkten in der Breite ziehen.",
+    "remove": "Verbindung entfernen"
+  },
+  "connection_type": {
+    "door": "Tür",
+    "opening": "Offener Durchgang",
+    "stairs": "Treppe"
+  },
+  "room_kind": {
+    "indoor": "Innen",
+    "outdoor": "Außen, auf dem Grundstück",
+    "public": "Außenwelt"
+  },
+  "room_kind_hint": {
+    "indoor": "Ein Raum im Gebäude.",
+    "outdoor": "Gehört zum Grundstück, liegt aber im Freien.",
+    "public": "Straße, Gehweg, Nachbargrundstück. Von hier kommt jemand, ohne vorher gesehen worden zu sein. Zeichne ein Tor dorthin, wo man hereinkommt."
+  },
+  "sensor": {
+    "all_placed": "Alle Sensoren sind platziert",
+    "room_hint": "Ein Sensor der Kamera bleibt im Raum seiner Kamera.",
+    "camera_room_missing": "Zeichne zuerst den Raum der Kamera dieses Sensors. Ein Sensor der Kamera bleibt im Raum seiner Kamera.",
+    "connection": "Gehört zu Durchgang",
+    "connection_hint": "Ein Kontakt oder ein Schloss sagt etwas über genau diese Tür.",
+    "remove": "Sensor entfernen"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "page": {
+    "fine_scrubbing": "Feinsteuerung",
+    "from_to": "{from} bis {to}",
+    "since": "seit {time}",
+    "jump_to_event": "Zum Ereignis springen",
+    "choose_date": "Datum wählen",
+    "jump": "Springen",
+    "views": "Ansichten",
+    "trim_start": "Start: {time}",
+    "trim_end": "Ende: {time}"
+  },
+  "notice": {
+    "camera_offline": "Keine Aufnahme",
+    "storage_paused": "Aufnahme pausiert",
+    "recording_error": "Aufnahme fehlgeschlagen",
+    "recording_lost": "Aufnahme verloren",
+    "privacy_mode": "Privatsphäre-Modus",
+    "recorded_elsewhere": "Auf anderem Host",
+    "mixed": "Störung"
+  },
+  "quality": {
+    "high": "Hoch",
+    "mid": "Mittel",
+    "low": "Niedrig"
+  },
+  "notice_text": {
+    "plugin_started": "NVR-Plugin gestartet",
+    "storage_missing": "Speicherpfad fehlt, Aufnahme im Standardordner",
+    "camera_offline": "Kamera offline, keine Aufnahme",
+    "server_offline": "Keine Aufnahme, camera.ui nicht erreichbar",
+    "quality_missing": "Aufnahme ohne Qualität: {qualities}",
+    "storage_full": "Speicher voll, Aufnahme pausiert",
+    "storage_unreachable": "Speicherpfad nicht erreichbar, Aufnahme pausiert",
+    "lost": "Speicher zu langsam, keine Aufnahme",
+    "quality_lost": "Speicher zu langsam, ohne Qualität: {qualities}",
+    "lost_duration": "Speicher zu langsam, {duration} nicht aufgenommen",
+    "recorded_on_worker": "Aufgenommen auf Worker {worker}, hier nicht zu sehen",
+    "recorded_on_server": "Aufgenommen auf dem camera.ui-Server, hier nicht zu sehen",
+    "requested": "Aufnahme auf Anfrage ({qualities})",
+    "requested_automation": "Aufnahme auf Anfrage ({qualities}), gestartet durch Automation {automation}",
+    "requested_locked": "Aufnahme auf Anfrage ({qualities}), gesperrt",
+    "recording_error": "Aufnahme fehlgeschlagen: {error}",
+    "quality_lost_duration": "Speicher zu langsam, {duration} ohne Qualität: {qualities}",
+    "requested_automation_locked": "Aufnahme auf Anfrage ({qualities}), gestartet durch Automation {automation}, gesperrt"
+  },
+  "filter": {
+    "title": "Filter",
+    "by_zone": "Nach Zone filtern",
+    "by_zone_hint": "Bereiche auf dem Kamerabild markieren.",
+    "matches_only": "Nur Treffer",
+    "scope_camera": "Nur angezeigte Kamera",
+    "scope_all": "Alle Kameras der Ansicht"
+  }
+}

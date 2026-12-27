@@ -1,0 +1,51 @@
+{
+  "biometric": {
+    "sign_in": "Mit Face ID anmelden",
+    "reason": "Bei camera.ui anmelden",
+    "save_title": "Biometrische Anmeldung verwenden?",
+    "save_description": "Speichere deine Zugangsdaten im sicheren Speicher dieses Geräts, damit du dich beim nächsten Mal mit Face ID oder Touch ID anmelden kannst.",
+    "not_now": "Nicht jetzt",
+    "use_passcode": "Code verwenden"
+  },
+  "sign_in": {
+    "submit": "Anmelden",
+    "remember_me": "Angemeldet bleiben",
+    "home_assistant_hint": "Dieser Server läuft in Home Assistant. Melde dich mit einem camera.ui-Benutzer an: Öffne camera.ui in der Home-Assistant-Seitenleiste und lege ihn unter Einstellungen → Benutzer an.",
+    "restore_running": "Ein Backup wird gerade wiederhergestellt. Melde dich danach an.",
+    "restore_done": "Backup wiederhergestellt. Melde dich mit einem Konto aus dem Backup an."
+  },
+  "authorize": {
+    "title": "App verbinden",
+    "request": "Diese App möchte camera.ui als {user} nutzen.",
+    "tools_read": "Kann die Werkzeuge des Assistenten nutzen, die nur lesen.",
+    "tools_write": "Kann die Werkzeuge des Assistenten nutzen, auch solche, die etwas ändern.",
+    "redirect_web": "Danach geht es zurück zu dieser Adresse:",
+    "redirect_local": "Danach geht es zurück zu einer App auf diesem Gerät:",
+    "warning": "Erlaube das nur, wenn du die Verbindung gerade selbst gestartet hast.",
+    "deny": "Ablehnen",
+    "unnamed_app": "App ohne Namen",
+    "done": "Fertig. Du kannst diese Seite schließen.",
+    "denied": "Zugriff abgelehnt. Du kannst diese Seite schließen.",
+    "expired": "Diese Anfrage ist abgelaufen. Starte die Verbindung in der App neu.",
+    "unknown_client": "Diese App ist hier nicht registriert. Starte die Verbindung in der App neu.",
+    "invalid_redirect": "Die App wollte dich an eine Adresse schicken, die sie nicht registriert hat. Die Verbindung wurde abgebrochen.",
+    "mcp_disabled": "MCP ist auf diesem Server aus. Ein Admin kann es in den Assistent-Einstellungen einschalten.",
+    "invalid_request": "Die App hat eine unvollständige Anmeldung geschickt. Starte die Verbindung in der App neu.",
+    "busy": "Gerade warten zu viele Anmeldungen. Versuch es in ein paar Minuten noch mal."
+  },
+  "app_lock": {
+    "title": "App gesperrt",
+    "description": "Authentifiziere dich, um camera.ui zu entsperren.",
+    "unlock": "Entsperren",
+    "unlock_reason": "camera.ui entsperren"
+  },
+  "two_factor": {
+    "use_backup_code": "Backup-Code verwenden",
+    "backup_description": "Gib einen deiner 8-stelligen Backup-Codes ein.",
+    "backup_code": "Backup-Code",
+    "use_app": "Authenticator-App verwenden",
+    "description": "Gib den 6-stelligen Code aus deiner Authenticator-App ein.",
+    "invalid_code": "Ungültiger Code, versuche es noch einmal",
+    "verify": "Verifizieren"
+  }
+}

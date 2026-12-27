@@ -1,0 +1,187 @@
+{
+  "tap_to_view": "Tap to view.",
+  "subject": {
+    "named": "{name} Seen",
+    "plate": "Plate {plate} Seen",
+    "plates": {
+      "one": "{count} Plate Detected",
+      "other": "{count} Plates Detected"
+    },
+    "people": {
+      "one": "Person Detected",
+      "other": "{count} People Detected"
+    },
+    "vehicles": {
+      "one": "Vehicle Detected",
+      "other": "{count} Vehicles Detected"
+    },
+    "animals": {
+      "one": "Animal Detected",
+      "other": "{count} Animals Detected"
+    },
+    "other": {
+      "one": "{label} Detected",
+      "other": "{count} {label}s Detected"
+    },
+    "activity": "Activity Detected"
+  },
+  "trigger": {
+    "motion": "Motion Detected",
+    "doorbell": "Doorbell Rang",
+    "audio": "{label} Detected",
+    "contact": "Contact Triggered",
+    "siren": "Siren Triggered",
+    "security_system": "Security System Triggered",
+    "smoke": "Smoke Detected",
+    "gas": "Gas Detected",
+    "carbon_monoxide": "Carbon Monoxide Detected",
+    "heat": "Heat Detected",
+    "leak": "Leak Detected",
+    "cold": "Cold Detected",
+    "vibration": "Vibration Detected",
+    "tamper": "Tamper Detected",
+    "problem": "Problem Detected",
+    "lock": "Lock Unlocked",
+    "garage": "Garage Door Opened",
+    "occupancy": "Occupancy Detected",
+    "switch": "Switch Turned On",
+    "light": "Light Turned On",
+    "power": "Power On",
+    "glass_break": "Glass Break Detected",
+    "access": "Access Granted",
+    "presence": "Arrived Home",
+    "cover": "Cover Opened",
+    "valve": "Valve Opened",
+    "fan": "Fan Turned On",
+    "humidifier": "Humidifier Turned On",
+    "air_purifier": "Air Purifier Turned On",
+    "thermostat": "Thermostat Running",
+    "water_heater": "Water Heater Turned On",
+    "vacuum": "Robot Vacuum Started",
+    "lawn_mower": "Lawn Mower Started",
+    "media_player": "Media Player Turned On",
+    "scene": "Scene Activated",
+    "chime": "Chime Rang",
+    "button": "Button Pressed",
+    "battery": "Battery Low",
+    "air_quality": "Poor Air Quality"
+  },
+  "audio": {
+    "doorbell": "Doorbell",
+    "glass_break": "Glass break",
+    "siren": "Siren",
+    "speaking": "Speaking",
+    "gunshot": "Gunshot",
+    "dog_bark": "Dog bark",
+    "baby_cry": "Baby cry",
+    "alarm": "Alarm",
+    "scream": "Scream",
+    "cat": "Cat",
+    "car_alarm": "Car alarm",
+    "smoke_alarm": "Smoke alarm"
+  },
+  "camera": {
+    "offline_title": "Camera offline",
+    "offline_body": "{camera} stopped recording",
+    "online_title": "Camera online",
+    "online_body": "{camera} is recording again"
+  },
+  "storage": {
+    "full_title": "Storage full",
+    "full_strict": "Recording paused, {percent}% disk left. Free up space, shorten retention or use 'overwrite' mode.",
+    "full_overwrite": "Recording paused, {percent}% disk left and no old recordings to delete. Free up space to resume.",
+    "recovered_title": "Storage recovered",
+    "recovered_body": "Disk space recovered, recording resumed.",
+    "unreachable_title": "Storage unreachable",
+    "unreachable_body": "Recording paused, {path} can't be reached. Connect its disk or choose another storage path.",
+    "reachable_title": "Storage reachable",
+    "reachable_body": "The storage path is back, recording resumed.",
+    "rejected_title": "Storage path not changed",
+    "rejected_body": "{path} can't be used ({cause}). Recording stays in {current}."
+  },
+  "text_alert": {
+    "matched": "\"{text}\" matched at {percent}%.",
+    "matched_label": "\"{text}\" matched at {percent}% ({label}).",
+    "ended_empty": "Watch \"{title}\" ended, nothing seen.",
+    "ended": {
+      "one": "Watch \"{title}\" ended, {count} hit: {hits}.",
+      "other": "Watch \"{title}\" ended, {count} hits: {hits}."
+    }
+  },
+  "kind": {
+    "motion": "Motion",
+    "person": "Person",
+    "vehicle": "Vehicle",
+    "animal": "Animal",
+    "audio": "Audio",
+    "face": "Face",
+    "license_plate": "License plate",
+    "classifier": "Classifier",
+    "sensor": "Sensor",
+    "alarm_sound": "Alarm sound",
+    "other_sound": "Other sound",
+    "contact": "Contact",
+    "doorbell": "Doorbell",
+    "switch": "Switch",
+    "light": "Light",
+    "siren": "Siren",
+    "security_system": "Security system",
+    "line-crossing": "Line crossing",
+    "smoke": "Smoke",
+    "gas": "Gas",
+    "carbonMonoxide": "Carbon monoxide",
+    "heat": "Heat",
+    "leak": "Leak",
+    "cold": "Cold",
+    "vibration": "Vibration",
+    "tamper": "Tamper",
+    "problem": "Problem",
+    "occupancy": "Occupancy",
+    "power": "Power",
+    "lock": "Lock",
+    "garage": "Garage",
+    "glassBreak": "Glass break",
+    "access": "Access",
+    "presence": "Presence",
+    "cover": "Cover",
+    "valve": "Valve",
+    "fan": "Fan",
+    "humidifier": "Humidifier",
+    "airPurifier": "Air purifier",
+    "thermostat": "Thermostat",
+    "waterHeater": "Water heater",
+    "vacuum": "Robot vacuum",
+    "lawnMower": "Lawn mower",
+    "mediaPlayer": "Media player",
+    "scene": "Scene",
+    "chime": "Chime",
+    "button": "Button",
+    "battery": "Low battery",
+    "airQuality": "Poor air quality",
+    "package": "Package",
+    "other": "Other"
+  },
+  "day_summary": {
+    "line": "{events} on {cameras}, {episodes}, {system_events}",
+    "events": {
+      "one": "{count} event",
+      "other": "{count} events"
+    },
+    "events_more": {
+      "one": "more than {count} event",
+      "other": "more than {count} events"
+    },
+    "cameras": {
+      "one": "{count} camera",
+      "other": "{count} cameras"
+    },
+    "episodes": {
+      "one": "{count} episode",
+      "other": "{count} episodes"
+    },
+    "system_events": {
+      "one": "{count} system event",
+      "other": "{count} system events"
+    }
+  }
+}

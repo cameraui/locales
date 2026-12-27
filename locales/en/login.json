@@ -1,0 +1,51 @@
+{
+  "biometric": {
+    "sign_in": "Sign in with Face ID",
+    "reason": "Sign in to camera.ui",
+    "save_title": "Use biometric sign-in?",
+    "save_description": "Save your credentials in this device's secure storage so you can sign in with Face ID or Touch ID next time.",
+    "not_now": "Not now",
+    "use_passcode": "Use passcode"
+  },
+  "sign_in": {
+    "submit": "Sign in",
+    "remember_me": "Remember me",
+    "home_assistant_hint": "This server runs in Home Assistant. Sign in with a camera.ui user: open camera.ui in the Home Assistant sidebar and add one under Settings → Users.",
+    "restore_running": "A backup is being restored. Sign in once it is done.",
+    "restore_done": "Backup restored. Sign in with an account from the backup."
+  },
+  "authorize": {
+    "title": "Connect app",
+    "request": "This app wants to use camera.ui as {user}.",
+    "tools_read": "Can use the assistant tools that only read.",
+    "tools_write": "Can use the assistant tools, also those that change something.",
+    "redirect_web": "Afterwards you go back to this address:",
+    "redirect_local": "Afterwards you go back to an app on this device:",
+    "warning": "Only allow this if you just started the connection yourself.",
+    "deny": "Deny",
+    "unnamed_app": "App without a name",
+    "done": "Done. You can close this page.",
+    "denied": "Access denied. You can close this page.",
+    "expired": "This request expired. Start the connection in the app again.",
+    "unknown_client": "This app is not registered here. Start the connection in the app again.",
+    "invalid_redirect": "The app wanted to send you to an address it did not register. The connection was stopped.",
+    "mcp_disabled": "MCP is turned off on this server. An admin can turn it on in the assistant settings.",
+    "invalid_request": "The app sent an incomplete sign-in request. Start the connection in the app again.",
+    "busy": "Too many sign-ins are waiting right now. Try again in a few minutes."
+  },
+  "app_lock": {
+    "title": "App locked",
+    "description": "Authenticate to unlock camera.ui.",
+    "unlock": "Unlock",
+    "unlock_reason": "Unlock camera.ui"
+  },
+  "two_factor": {
+    "use_backup_code": "Use a backup code",
+    "backup_description": "Enter one of your 8-character backup codes.",
+    "backup_code": "Backup code",
+    "use_app": "Use your authenticator app",
+    "description": "Enter the 6-digit code from your authenticator app.",
+    "invalid_code": "Invalid code, try again",
+    "verify": "Verify"
+  }
+}

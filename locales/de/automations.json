@@ -1,0 +1,203 @@
+{
+  "step": {
+    "upload_image": "Bild hochladen",
+    "variable_name": "Variablenname",
+    "variable": "Variable",
+    "variable_placeholder": "Variable auswählen oder eingeben",
+    "connected_to": "Verbunden mit: {source}",
+    "not_connected": "Verbinde einen Knoten, um verfügbare Variablen zu sehen.",
+    "suggested_values": "Vorgeschlagene Werte:",
+    "detections": "Erkennen",
+    "detections_placeholder": "Jede Erkennung",
+    "sensor_properties": "Eigenschaften",
+    "mqtt_topic": "Topic",
+    "mqtt_payload": "Payload",
+    "confidence": "Konfidenzschwelle",
+    "mqtt_recent_topics": "Letzte Topics",
+    "select_camera": "Kamera auswählen",
+    "select_plugin": "Plugin wählen",
+    "select_sensor": "Sensor auswählen",
+    "all_cameras": "Alle Kameras",
+    "cameras_hint": "Leer beobachtet jede Kamera, auch später hinzugefügte.",
+    "camera_of_event": "Kamera des Ereignisses",
+    "variables": "Variablen",
+    "alias": "Alias",
+    "alias_placeholder": "myNode",
+    "alias_hint": "Stellt den Ausgabe-Variablen ein Präfix voran, z. B. cam1.plugin.result.",
+    "repeat": "Wiederholen",
+    "repeat_count": "Wiederholungen",
+    "repeat_concurrency": "Parallele Aufrufe pro Durchlauf",
+    "repeat_concurrency_hint": "Anzahl gleichzeitiger Aufrufe pro Durchlauf. Gesamt = Durchläufe × Parallelität.",
+    "repeat_delay": "Pause zwischen Durchläufen",
+    "sensor_property": "Eigenschaft",
+    "value_placeholder": "z. B. 0.8, true, person",
+    "value_state": "Zustand",
+    "value_variable": "Variable verwenden",
+    "value_fixed": "Fester Wert",
+    "value_variable_placeholder": "Variable unten einfügen"
+  },
+  "blueprint": {
+    "title": "Automation importieren",
+    "import": "Importieren",
+    "intro": "Verknüpfe die Referenzen dieses Blueprints mit deinen Kameras, Plugins und Benutzern. Prüfe vorausgefüllte Werte.",
+    "no_inputs": "Dieser Blueprint enthält keine Referenzen zum Verknüpfen. Du kannst ihn direkt importieren.",
+    "missing_plugins": "Diese Plugins fehlen: {plugins}. Installiere sie vor dem Import.",
+    "open_plugin_store": "Plugin-Store öffnen",
+    "no_plugin_for_interface": "Kein installiertes Plugin bietet die Schnittstelle \"{interface}\".",
+    "select_recipients": "Empfänger auswählen",
+    "enter_target_id": "Ziel-ID eingeben",
+    "import_file": "Blueprint importieren",
+    "imported": "Blueprint importiert",
+    "invalid_file": "Ungültige Blueprint-Datei",
+    "export": "Blueprint exportieren",
+    "camera_number": "Kamera {number}",
+    "sensor_number": "Sensor {number}",
+    "target_number": "Ziel {number}",
+    "recipients": "Empfänger der Benachrichtigung"
+  },
+  "store": {
+    "search": "Community-Automationen suchen…",
+    "category": "Kategorie",
+    "all_categories": "Alle Kategorien",
+    "sort_by": "Sortieren nach",
+    "featured": "Empfohlen",
+    "empty": "Keine Community-Automationen verfügbar",
+    "needs": "Benötigt:",
+    "required_plugins": "Benötigte Plugins",
+    "missing_plugins_hint": "Einige benötigte Plugins sind nicht installiert. Installiere sie vor dem Import aus dem Plugin-Store.",
+    "required_inputs": "Benötigte Eingaben",
+    "browse": "Community-Automationen durchsuchen"
+  },
+  "page": {
+    "not_found": "Automation nicht gefunden",
+    "select": "Automationen auswählen",
+    "create": "Automation erstellen",
+    "requires_update": "Diese Automation verweist auf eine Kamera, einen Sensor oder eine Automation, die es nicht mehr gibt, und wurde deaktiviert. Bearbeite den Ablauf, um das zu beheben.",
+    "empty": "Noch keine Automationen",
+    "empty_hint": "Leg eine an, um auf Kameras und Sensoren zu reagieren.",
+    "not_found_hint": "Sie wurde vielleicht gelöscht.",
+    "search": "Automationen suchen…",
+    "name_placeholder": "Name der Automation"
+  },
+  "input": {
+    "camera": {
+      "one": "{count} Kamera",
+      "other": "{count} Kameras"
+    },
+    "plugin": {
+      "one": "{count} Plugin",
+      "other": "{count} Plugins"
+    },
+    "sensor": {
+      "one": "{count} Sensor",
+      "other": "{count} Sensoren"
+    },
+    "notification-targets": "Benachrichtigungen",
+    "system-target": {
+      "one": "{count} Ziel",
+      "other": "{count} Ziele"
+    },
+    "text": {
+      "one": "{count} Wert",
+      "other": "{count} Werte"
+    }
+  },
+  "category": {
+    "notification": "Benachrichtigung",
+    "recording": "Aufnahme",
+    "presence": "Anwesenheit",
+    "detection": "Erkennung",
+    "schedule": "Zeitplan",
+    "webhook": "Webhook",
+    "mqtt": "MQTT",
+    "scene": "Szene",
+    "utility": "Werkzeug",
+    "other": "Sonstiges"
+  },
+  "editor": {
+    "triggers": "Trigger",
+    "conditions": "Bedingungen",
+    "utilities": "Hilfsmittel",
+    "saved": "Automation gespeichert",
+    "save_failed": "Die Automation konnte nicht gespeichert werden",
+    "triggered": "Automation ausgelöst",
+    "trigger_failed": "Die Automation konnte nicht ausgelöst werden",
+    "run_shown": "Lauf von {time}",
+    "hide_run": "Lauf ausblenden",
+    "unsaved_title": "Nicht gespeicherte Änderungen",
+    "unsaved_message": "Du hast nicht gespeicherte Änderungen. Möchtest du sie verwerfen?",
+    "run": "Ausführen",
+    "add_step": "Schritt hinzufügen",
+    "lock": "Ablauf sperren",
+    "unlock": "Ablauf entsperren",
+    "clear_confirm": "Alle Knoten und Verbindungen entfernen?",
+    "nodes": "Knoten",
+    "configuration": "Konfiguration",
+    "empty": "Zieh einen Knoten aus der Seitenleiste, um zu beginnen",
+    "empty_mobile": "Tippe auf +, um einen Knoten hinzuzufügen",
+    "no_node_selected": "Wähle einen Knoten zur Konfiguration",
+    "untitled": "Unbenannte Automation",
+    "sensor_notification": "Benachrichtigung {sensor}",
+    "node": "Knoten"
+  },
+  "problem": {
+    "no_trigger": "Der Ablauf hat keinen Trigger.",
+    "unreachable": "Dieser Knoten ist mit keinem Trigger verbunden.",
+    "missing_fields": "Erforderliche Einstellungen fehlen.",
+    "no_cases": "Die Verzweigung hat keine Fälle.",
+    "invalid_cron": "Der Cron-Ausdruck braucht 5 Felder.",
+    "invalid_variable_name": "Variablennamen dürfen nur Buchstaben, Ziffern, Unterstriche und Punkte enthalten.",
+    "reserved_variable_name": "{name} beginnt mit einem Namen, den camera.ui selbst nutzt. Wähle einen anderen.",
+    "automation_missing": "Die gewählte Automation gibt es nicht mehr.",
+    "no_manual_trigger": "{name} hat keinen manuellen Trigger und kann nicht ausgeführt werden.",
+    "unknown_variable": "Unbekannte Variable {name}."
+  },
+  "delete": {
+    "confirm_selected": {
+      "one": "{count} ausgewählte Automation löschen?",
+      "other": "{count} ausgewählte Automationen löschen?"
+    },
+    "failed": {
+      "one": "{count} Automation konnte nicht gelöscht werden",
+      "other": "{count} Automationen konnten nicht gelöscht werden"
+    },
+    "action": "Automation löschen",
+    "confirm": "Diese Automation löschen?"
+  },
+  "run": {
+    "empty": "Noch keine Ausführungen",
+    "success": "Erfolgreich",
+    "completed": "Abgeschlossen",
+    "skipped": "Übersprungen",
+    "restarted": "Neu gestartet",
+    "stopped": "Abgebrochen",
+    "warnings": "Warnungen",
+    "running": "Läuft",
+    "show_in_editor": "Im Editor zeigen",
+    "last_run": "Letzter Lauf: {time}"
+  },
+  "variable": {
+    "title": "Gespeicherte Werte",
+    "all_automations": "Alle Automationen",
+    "empty": "Keine gespeicherten Werte",
+    "empty_hint": "Werte erscheinen hier, wenn ein Schritt \"Variable setzen\" sie zwischen Läufen behält.",
+    "expires": "Wird {when} vergessen",
+    "forget": "Vergessen"
+  },
+  "draft": {
+    "title": "Beschreiben",
+    "placeholder": "z. B. Wenn das Garagentor nach Sonnenuntergang 10 Minuten offen ist, schick mir einen Push",
+    "hint": "Der Assistent baut die Schritte. Prüfe sie vor dem Speichern, Rückgängig entfernt sie.",
+    "create": "Schritte bauen",
+    "failed": "Der Assistent konnte diese Automation nicht bauen.",
+    "added": "Schritte eingefügt. Rückgängig entfernt sie."
+  },
+  "option": {
+    "suppress_duplicates": "Wiederholte Ereignisse ignorieren",
+    "suppress_duplicates_hint": "Identische Trigger-Ereignisse in schneller Folge überspringen.",
+    "single_execution": "Auf Abschluss warten",
+    "single_execution_hint": "Neue Trigger blockieren, solange die Automation noch läuft.",
+    "restart_on_trigger": "Bei neuem Trigger neu starten",
+    "restart_on_trigger_hint": "Ein neuer Trigger bricht die laufende Automation ab und startet sie neu."
+  }
+}

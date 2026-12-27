@@ -1,0 +1,45 @@
+{
+  "navigation": {
+    "bottom_bar_pages_hint": "From left to right. Menu always comes last and lists every page.",
+    "settings_pages_hint": "Shows the settings pages as their own group in the sidebar.",
+    "collapsible_group_hint": "This group can be collapsed in the sidebar.",
+    "bottom_bar_pages": "Pages in the bar",
+    "settings_pages": "Settings pages in the navigation",
+    "title": "Navigation",
+    "description": "What the sidebar shows and which of its groups fold away. The layout is saved with your account.",
+    "bottom_bar_description": "Which pages the bar at the bottom of the screen shows. The layout is saved with your account."
+  },
+  "interface": {
+    "start_page_hint": "The page shown after signing in and when opening camera.ui.",
+    "settings_page_hint": "The default page shown when opening settings.",
+    "table_rows_hint": "How many rows a table shows per page.",
+    "sidebar_collapsed_hint": "Keeps the sidebar collapsed, even on larger screens.",
+    "home_page_hint": "Which page Home shows first on this device.",
+    "start_page": "Start page",
+    "settings_page": "Default settings page",
+    "table_rows": "Table rows per page",
+    "sidebar_collapsed": "Keep sidebar collapsed",
+    "home_page": "Home opens with",
+    "title": "Interface",
+    "description": "Start pages, table size and sidebar of camera.ui on this device. Other devices keep their own choice."
+  },
+  "theme": {
+    "system_hint": "Follows the light or dark mode of your device.",
+    "system": "System preference",
+    "title": "Theme",
+    "description": "The colors of camera.ui on this device. With the system setting on, it follows the light or dark mode of your device.",
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "collapsible_group": {
+    "main": "\"Main\" collapsible",
+    "manage": "\"Manage\" collapsible",
+    "system": "\"System\" collapsible",
+    "settings": "\"Settings\" collapsible"
+  },
+  "language": {
+    "system": "Device language",
+    "title": "Language",
+    "description": "The language of the interface for your user. Notifications arrive in the instance language, which is in the settings under System."
+  }
+}

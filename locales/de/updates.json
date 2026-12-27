@@ -1,0 +1,84 @@
+{
+  "app": {
+    "available": "Update verfügbar",
+    "installed": "Die neue Version von camera.ui ist bereit",
+    "action": "Jetzt aktualisieren",
+    "applying": "Update wird übernommen…",
+    "version_hint": "Die Version dieser App.",
+    "beta": "Beta-Updates",
+    "beta_hint": "Versionen vor der Veröffentlichung bekommen: Server-Updates und in der mobilen App auch Updates der Oberfläche.",
+    "server_version_hint": "Die camera.ui-Version auf dem Server."
+  },
+  "page": {
+    "all_up_to_date": "Alles ist aktuell",
+    "check_now": "Nach Updates suchen",
+    "checked_at": "Zuletzt geprüft um {time}",
+    "no_changelog": "Kein Changelog verfügbar",
+    "pending": {
+      "one": "{count} Update verfügbar",
+      "other": "{count} Updates verfügbar"
+    },
+    "server_needs_node": "camera.ui v{version} braucht ein neueres Node.js",
+    "server_last_hint": "Der Server aktualisiert sich zuletzt und startet dabei neu.",
+    "up_to_date": "Aktuell",
+    "update_all": "Alle aktualisieren",
+    "update_anyway": "Trotzdem aktualisieren",
+    "updated_to": "Aktualisiert auf v{version}"
+  },
+  "blocked": {
+    "desktop": "Aktualisiert sich mit der Desktop-App",
+    "launcher": "Ohne Launcher, direkt auf seiner Maschine aktualisieren",
+    "legacy": "Einmal direkt auf seiner Maschine aktualisieren"
+  },
+  "progress": {
+    "cancelling": "Wird abgebrochen…",
+    "done": "Updates abgeschlossen",
+    "install_done": "Installation abgeschlossen",
+    "install_failed": {
+      "one": "{count} Installation fehlgeschlagen",
+      "other": "{count} Installationen fehlgeschlagen"
+    },
+    "installing_plugins": {
+      "one": "Installiere {count} Plugin…",
+      "other": "Installiere {count} Plugins…"
+    },
+    "installing_name": "Installiere {name}…",
+    "preparing_updates": "Updates werden vorbereitet…",
+    "updating_step": "Aktualisiere {name} ({done}/{total})",
+    "installing_updates": {
+      "one": "Installiere {count} Update…",
+      "other": "Installiere {count} Updates…"
+    },
+    "preparing": "Wird vorbereitet…",
+    "steps_done": "{done} von {total} erledigt",
+    "server_last": "der Server kommt zuletzt und startet neu",
+    "updating_name": "Aktualisiere {name}…"
+  },
+  "left_behind": {
+    "desktop": "aktualisiert sich mit der Desktop-App",
+    "failed": "sein Update ist fehlgeschlagen",
+    "launcher": "läuft ohne Launcher",
+    "legacy": "muss einmal direkt auf seiner Maschine aktualisiert werden",
+    "offline": "offline",
+    "pending": "noch nicht aktualisiert"
+  },
+  "confirm": {
+    "workers_description": "Diese Worker behalten ihre Version und verbinden sich danach nicht mehr mit camera.ui v{version}:",
+    "workers_title": "Worker bleiben zurück",
+    "workers_unknown": "camera.ui v{version} gibt nicht an, welche Worker es annimmt. Diese Worker behalten ihre Version und verbinden sich danach vielleicht nicht mehr:"
+  },
+  "failure": {
+    "not_back": "Kam nach dem Neustart nicht innerhalb von {minutes} min zurück",
+    "no_restart": "Hat nicht innerhalb von {minutes} min neu gestartet, der Grund steht im Log des Workers",
+    "no_word": "Seit {minutes} min keine Antwort vom Worker",
+    "too_long": "Nach {minutes} min noch nicht fertig",
+    "desktop_protocol": "Die Desktop-App kam mit Version {version} zurück, die nicht zu diesem Server passt",
+    "desktop_unchanged": "Die Desktop-App läuft nach dem Neustart noch mit {version}",
+    "still_old": "Läuft nach dem Neustart noch mit {version}",
+    "rolled_back": "Läuft noch mit {version}, das Update wurde zurückgenommen: {reason}",
+    "not_applied": "Läuft noch mit {version}, das Update ließ sich nicht einspielen: {reason}",
+    "worker_removed": "Der Worker wurde entfernt",
+    "workers_left_behind": "Übersprungen, diese Worker könnten sich nicht mehr verbinden: {workers}",
+    "server_not_applied": "Der Server hat ohne das Update neu gestartet"
+  }
+}

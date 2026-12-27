@@ -1,0 +1,128 @@
+{
+  "view": {
+    "open": "Erkennungsverlauf anzeigen",
+    "empty": "Für dieses Ereignis ist kein Verlauf gespeichert.",
+    "load_failed": "Der Verlauf konnte nicht geladen werden.",
+    "frame_count": {
+      "one": "{loaded} von {count} Bild geladen",
+      "other": "{loaded} von {count} Bildern geladen"
+    },
+    "jump_to_time": "Zu einer Uhrzeit springen",
+    "earlier_frames": "Frühere Bilder",
+    "loading_frames": "Bilder werden aus der Aufnahme geladen…",
+    "download_bundle": "Paket herunterladen",
+    "bundle_failed": "Das Support-Paket konnte nicht erstellt werden",
+    "play_event": "Ereignis abspielen",
+    "back_to_frame": "Zurück zum Bild",
+    "play": "Abspielen",
+    "objects": "Objekte",
+    "motion_boxes": "Bewegungsboxen",
+    "raw_detections": "Roherkennungen",
+    "camera_report": "Kamera-Meldung",
+    "tracker_events": "Tracker-Ereignisse",
+    "detector_idle": "Detektor lief nicht",
+    "findings": "Hinweise",
+    "zones": "Zonen zum Zeitpunkt des Ereignisses",
+    "motion": "Bewegung",
+    "raw": "roh",
+    "dropped": "verworfen",
+    "last_sure": "zuletzt sicher {value}",
+    "smaller_stream_hint": "Dieser Browser kann den Hauptstream nicht dekodieren. Die Bilder kommen aus dem kleineren Stream und sind nach Zeit zugeordnet, nicht exakt.",
+    "smaller_stream": "Bilder aus dem kleineren Stream, nach Zeit zugeordnet",
+    "frame_missing": "Kein Bild in der Aufnahme"
+  },
+  "reason": {
+    "camera_confirmed": "{label} #{id} · bestätigt durch die Meldung der Kamera",
+    "below_threshold": "{label} · unter Schwelle {min}",
+    "plate_unsure": "{label} · gelesen mit {value}, nötig {min}",
+    "plate_short": {
+      "one": "{label} · kürzer als {count} Zeichen",
+      "other": "{label} · kürzer als {count} Zeichen"
+    },
+    "name_pending": {
+      "one": "{face} · als {name} gelesen, {votes} von {count} Lesung stimmt überein, noch kein Name",
+      "other": "{face} · als {name} gelesen, {votes} von {count} Lesungen stimmen überein, noch kein Name"
+    },
+    "face_unmatched": "{face} · kein Treffer, {closest}",
+    "in_privacy_zone": "{label} · in Privatzone",
+    "outside_object_zones": "{label} · außerhalb der Objektzonen",
+    "label_not_in_zone": "{label} · in {zones} nicht freigegeben",
+    "not_confirmed": "{label} · noch nicht bestätigt",
+    "cut_off": "{label} · vom Zoomfenster angeschnitten",
+    "assist_empty": "Die Objekt-Assistenz fand nichts, die Meldung der Kamera bleibt, wie sie ist",
+    "assist_missed": "{label} · von der Kamera gemeldet, von der Objekt-Assistenz nicht gefunden",
+    "assist_other_label": "{label} · die Kamera meldete etwas anderes",
+    "tentative": "{label} #{id} · vorläufig, noch kein Segment",
+    "notifications_off": "Benachrichtigungen aus",
+    "motion_only": "nur Bewegung, keine Benachrichtigung",
+    "outside_alert_zones": "{labels} · außerhalb der Alarmzonen"
+  },
+  "scope": {
+    "frame": "Bild",
+    "event": "Ereignis"
+  },
+  "state": {
+    "tentative": "vorläufig",
+    "active": "aktiv",
+    "stationary": "stehend",
+    "lost": "verloren",
+    "departed": "gegangen",
+    "external": "Kamera-KI",
+    "assist": "Objekt-Assistenz"
+  },
+  "face": {
+    "title": "Gelesene Gesichter",
+    "no_match": "kein Treffer",
+    "closest": "am nächsten {name} {score}",
+    "undecided": "{name} {score} oder {runnerUp} {runnerUpScore}, zu nah beieinander",
+    "votes": "{name} {votes} von {reads}",
+    "named": "benannt: {name}",
+    "decided_by_camera": "Kamera-KI, entscheidet allein"
+  },
+  "status": {
+    "pending": "lädt",
+    "exact": "exakt",
+    "approx": "ungefähr",
+    "missing": "kein Bild"
+  },
+  "episode": {
+    "title": "Episode",
+    "open": "Episoden-Verlauf anzeigen",
+    "empty": "Für diese Episode ist kein Verlauf gespeichert.",
+    "picture_count": {
+      "one": "{count} Bild für das Modell",
+      "other": "{count} Bilder für das Modell"
+    },
+    "no_pictures": "Es wurden keine Bilder an das Modell gesendet.",
+    "candidates": "Kandidaten",
+    "connections": "Verbindungen",
+    "curation": "Kuration",
+    "cut": "Schnitt",
+    "property": "Grundstück",
+    "pruned_count": {
+      "one": "{count} Segment entfernt",
+      "other": "{count} Segmente entfernt"
+    },
+    "coherent": "zusammenhängend",
+    "not_coherent": "nicht zusammenhängend",
+    "call_failed": "Aufruf fehlgeschlagen, alle Mitglieder behalten",
+    "story_reused": "Story von der vorherigen Episode übernommen",
+    "kept": "Behalten",
+    "evidence": "Begründung",
+    "instructions": "Deine Anweisungen",
+    "observations": "Beobachtungen",
+    "response": "Antwort",
+    "attempt_count": {
+      "one": "{count} Versuch",
+      "other": "{count} Versuche"
+    },
+    "second_angle": "Zweiter Winkel, nicht im Schnitt"
+  },
+  "dropped": {
+    "still": "nie bewegt",
+    "prefilter": "kein gemeinsames Objekt",
+    "unconnected": "nicht verbunden",
+    "other-visit": "andere Episode",
+    "curation": "von der Kuration verworfen"
+  }
+}

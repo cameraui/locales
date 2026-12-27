@@ -1,0 +1,81 @@
+{
+  "editor": {
+    "labels": "Labels",
+    "new": "New",
+    "hint": "Without zones, the whole image counts. Motion and object zones restrict where detections count, alert zones decide what notifies you, privacy zones cover an area, and lines report objects crossing them.",
+    "empty": "No zones or lines on this camera yet.",
+    "delete_confirm": "Delete this entry?",
+    "edit": "Edit zones",
+    "color": "Color",
+    "delete_line": "Delete line",
+    "delete_zone": "Delete zone",
+    "updated": "Zone updated",
+    "incomplete": "These zones need at least 3 points: {zones}"
+  },
+  "entry": {
+    "motion": "Motion zone",
+    "object": "Object zone",
+    "privacy": "Privacy zone",
+    "alert": "Alert zone",
+    "line": "Line crossing"
+  },
+  "kind": {
+    "motion": "Motion",
+    "object": "Object",
+    "alert": "Alert"
+  },
+  "object": {
+    "base_labels": "Base",
+    "labels_hint": "Only the selected types count inside this zone. Select none and every type counts here. Faces and plates decide whether what counts here also gets a name.",
+    "identification": "Identification",
+    "recognize_faces": "Recognize faces",
+    "read_plates": "Read plates",
+    "match_hint": "Decides when an object counts for this zone. \"Touches\" accepts it as soon as any part reaches in, \"fully inside\" only once the whole box is in the zone."
+  },
+  "tab": {
+    "motion_hint": "Motion zones say where movement counts. Without one, the whole image counts.",
+    "object_hint": "Object zones say which types count where. Without one, every type counts everywhere. With one, a type counts only inside a zone that lists it, and a zone without types counts every type.",
+    "alert_hint": "Alert zones decide what notifies you, they never change detection or recording. Without one, every detected type notifies. With one, only the types selected here notify, and only from inside the zone.",
+    "privacy_hint": "Privacy zones are the areas camera.ui covers. Without one, nothing is hidden. Inside one, live view, playback and pictures are covered, and detections are dropped unless you keep them.",
+    "lines_hint": "A line reports objects crossing it in the chosen direction. Without one, nothing is reported. A line never filters detection.",
+    "motion": "Motion",
+    "object": "Objects",
+    "alert": "Alerts",
+    "privacy": "Privacy",
+    "lines": "Lines"
+  },
+  "alert": {
+    "labels_hint": "The selected types only notify while they are inside this zone. Select none and every type notifies from here.",
+    "attributes": "Who or what exactly",
+    "faces_hint": "Nothing selected means every face notifies. Pick people to limit it, \"Unknown\" covers everyone the recognition cannot name.",
+    "faces_known": "Any known face",
+    "faces_unknown": "Unknown faces",
+    "plates": "Plates",
+    "plates_hint": "Nothing entered means every plate notifies. Enter plates to limit it.",
+    "plates_placeholder": "Type a plate and press enter",
+    "conflict": "This camera does not detect {labels}, so these types never notify. Add them to an object zone or remove them here.",
+    "match_hint": "Decides when an object is inside far enough to notify. \"Stands in\" uses the point where the object meets the ground, so someone whose body reaches over the zone but whose feet are outside does not notify. \"Touches\" is the loosest, \"fully inside\" the strictest."
+  },
+  "line": {
+    "labels_hint": "Only the selected types trigger this line. Select none and every type triggers it.",
+    "direction": "Crossing direction",
+    "direction_hint": "Which way an object has to cross to be reported. Both ways reports every crossing, the one-way settings only report that direction.",
+    "direction_both": "A ↔ B, both ways"
+  },
+  "match": {
+    "title": "Counts as inside when",
+    "anchor": "The object stands in the zone",
+    "intersect": "The object touches the zone",
+    "contain": "The object is fully inside"
+  },
+  "privacy": {
+    "detections": "Detections inside",
+    "detections_hint": "What happens to objects found inside this zone. Dropped means they never become an event, still count means they are detected as usual and only the picture is covered.",
+    "detections_dropped": "Are dropped",
+    "detections_kept": "Still count",
+    "fallback": "When a picture cannot be covered",
+    "fallback_send": "Send it anyway",
+    "fallback_drop": "Send no picture",
+    "fallback_hint": "Some camera formats cannot be masked. Either the picture arrives uncovered and you delete it, or there is no picture for that moment."
+  }
+}

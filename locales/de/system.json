@@ -1,0 +1,144 @@
+{
+  "config": {
+    "go2rtc_edit_confirm": "Änderungen, die go2rtc nicht im laufenden Betrieb übernimmt, starten es neu. Live-Ansichten und Aufnahmen setzen dann ein paar Sekunden aus.",
+    "deleted": "Konfiguration gelöscht",
+    "go2rtc_deleted": "go2rtc-Konfiguration gelöscht",
+    "go2rtc_saved": "go2rtc-Konfiguration gespeichert",
+    "go2rtc_saved_restarted": "go2rtc-Konfiguration gespeichert, go2rtc wurde neu gestartet",
+    "settings_saved_restarted": "Einstellungen gespeichert, go2rtc wurde neu gestartet",
+    "go2rtc_restart_confirm": "Beim Speichern startet go2rtc neu. Live-Ansichten und Aufnahmen setzen dafür ein paar Sekunden aus.",
+    "file_description": "{file} direkt bearbeiten, für Optionen, die diese Seite nicht zeigt.",
+    "edit_file": "{file} bearbeiten",
+    "set_by_environment": "Von der Umgebungsvariable {variable} gesetzt."
+  },
+  "server": {
+    "reset_confirm": "Den Server zurücksetzen? Alle Einstellungen und Daten werden entfernt.",
+    "restart_confirm": "Den Server neu starten?",
+    "frame_worker_restarted": "Frame Worker neu gestartet",
+    "go2rtc_restarted": "go2rtc neu gestartet",
+    "was_reset": "Server zurückgesetzt",
+    "restarted": "Server neu gestartet",
+    "updated": "Server aktualisiert",
+    "reset": "Server zurücksetzen",
+    "reset_description": "Setzt camera.ui auf die Standardwerte zurück und entfernt alle Einstellungen und Daten. Das lässt sich nicht rückgängig machen.",
+    "restart": "Server neu starten",
+    "restart_description": "Startet den Server neu. Bis er wieder da ist, erscheint ein Ladebildschirm, danach lädt die Seite von selbst neu.",
+    "restart_to_version": "Neu starten (v{version})"
+  },
+  "certificate": {
+    "own": "Eigenes Zertifikat",
+    "streaming_restart_title": "Streaming-Dienst neu starten?",
+    "streaming_restart_confirm": "camera.ui liefert das neue Zertifikat sofort aus. Der Streaming-Dienst hält eine eigene Kopie und übernimmt sie erst beim Neustart, der laufende Streams kurz unterbricht.",
+    "streaming_restarted": "Streaming-Dienst neu gestartet",
+    "remove_title": "Zertifikat entfernen?",
+    "remove_confirm": "camera.ui liefert dann für jeden Namen wieder sein eigenes Zertifikat aus. Wer den Server über die Domain aufruft, bekommt eine Warnung, bis du ein neues hochlädst.",
+    "names": "Gilt für",
+    "issuer": "Ausgestellt von",
+    "valid_until": "Gültig bis",
+    "empty": "Kein eigenes Zertifikat hinterlegt",
+    "chain_missing": "Diese Datei enthält nur ein Zertifikat. Von einem öffentlichen Aussteller heißt das, die Zwischenzertifikate fehlen und Handys lehnen es ab, dann nimm fullchain.pem. Bei einer lokalen oder Firmen-CA, die direkt signiert, ist das normal.",
+    "stored": "Zertifikat gespeichert und aktiv",
+    "removed": "Zertifikat entfernt, camera.ui nutzt wieder sein eigenes",
+    "title": "Zertifikat",
+    "description": "Lade das Zertifikat dieses Servers herunter und füge es der Zertifikatsverwaltung deines Geräts hinzu. Browser vertrauen der Verbindung dann und warnen nicht mehr."
+  },
+  "certificate_upload": {
+    "title": "Zertifikat hochladen",
+    "description": "Zertifikat und Schlüssel sind Pflicht. Die Kette brauchst du nur, wenn dein Aussteller sie getrennt vom Zertifikat liefert.",
+    "certificate_hint": "fullchain.pem oder dein .crt",
+    "key_hint": "privkey.pem oder dein .key",
+    "chain_hint": "chain.pem oder ca-bundle.crt",
+    "chain_optional": "Optional, mit certbot kannst du das leer lassen.",
+    "files_missing": "Zertifikat und Schlüssel werden benötigt.",
+    "file_too_large": "Diese Datei ist zu groß für ein Zertifikat.",
+    "certificate": "Zertifikat (fullchain.pem)",
+    "key": "Privater Schlüssel (privkey.pem)",
+    "chain": "Kette (nur wenn dein Aussteller sie getrennt liefert)"
+  },
+  "certificate_problem": {
+    "key-mismatch": "Der Schlüssel gehört nicht zu diesem Zertifikat.",
+    "expired": "Dieses Zertifikat ist abgelaufen.",
+    "not-yet-valid": "Dieses Zertifikat ist noch nicht gültig.",
+    "no-key": "Der Schlüssel konnte nicht gelesen werden. Ist er verschlüsselt, entferne zuerst seine Passphrase.",
+    "no-certificate": "Diese Datei enthält kein Zertifikat.",
+    "unreadable": "Dieses Zertifikat konnte nicht gelesen werden."
+  },
+  "instance": {
+    "title": "Sprache, Einheiten & Standort",
+    "description": "Gilt für die ganze Installation. Die Sprache der Oberfläche wählt jeder selbst unter Erscheinungsbild.",
+    "language": "Instanzsprache",
+    "language_hint": "Für Benachrichtigungen und die Texte, die Plugins schreiben, etwa KI-Beschreibungen.",
+    "units": "Einheiten",
+    "units_hint": "Wie Temperaturen, Entfernungen und andere Messwerte angezeigt werden.",
+    "units_metric": "Metrisch (°C, km)",
+    "units_imperial": "Imperial (°F, mi)",
+    "location_from_device": "Dieses Gerät nutzen",
+    "location_hint": "Für Sonnenauf- und -untergang in Automationen. Zwei Nachkommastellen reichen.",
+    "location_unavailable": "Dieses Gerät hat seinen Standort nicht geteilt. Trag ihn von Hand ein."
+  },
+  "network": {
+    "https_port": "HTTPS-Port",
+    "description": "Die Ports und die Netzwerkadresse, auf denen camera.ui für die Weboberfläche und die Apps lauscht, und ob Apps im Netzwerk es von selbst finden.",
+    "https_port_hint": "Port für die Weboberfläche und die Apps.",
+    "http_port": "HTTP-Port",
+    "http_port_hint": "Zusätzlicher Port ohne Verschlüsselung. Leer lassen für keinen.",
+    "address_hint": "Netzwerkadresse, auf der camera.ui lauscht.",
+    "address_all": "Alle Adressen",
+    "address_local": "Nur dieser Computer",
+    "discovery": "Im Netzwerk auffindbar",
+    "discovery_hint": "Apps in deinem Netzwerk finden diesen Server von selbst.",
+    "restart_confirm": "Beim Speichern startet camera.ui neu. Live-Ansichten und Aufnahmen setzen aus, bis es wieder läuft.",
+    "new_address": "Diese Seite öffnet sich danach unter {url}."
+  },
+  "logging": {
+    "title": "Logging",
+    "description": "Wie ausführlich camera.ui und go2rtc ins Log schreiben. Debug und Trace sind für die Fehlersuche gedacht.",
+    "server_hint": "Wie viel camera.ui ins Log schreibt.",
+    "go2rtc_hint": "Wie viel go2rtc ins Log schreibt."
+  },
+  "proxy": {
+    "title": "Reverse-Proxy",
+    "description": "Für camera.ui hinter einem Reverse-Proxy oder genutzt von anderen Websites. camera.ui sieht dann die echten Client-Adressen und beantwortet Anfragen dieser Seiten.",
+    "trusted_proxies": "Vertrauenswürdige Proxys",
+    "trusted_proxies_hint": "Adressen deines Reverse-Proxys, als IP oder Bereich wie 10.0.0.0/24. Nach jeder Adresse Enter drücken.",
+    "allowed_websites": "Erlaubte Websites",
+    "allowed_websites_hint": "Websites, deren Seiten die camera.ui-API nutzen dürfen, etwa https://dashboard.example.com. Nach jeder Adresse Enter drücken."
+  },
+  "proxy_sign_in": {
+    "title": "Anmeldung über Proxy",
+    "description": "Für einen Login-Proxy vor camera.ui, etwa ein SSO-Gateway. camera.ui übernimmt den angemeldeten Benutzer und überspringt sein eigenes Anmeldeformular.",
+    "enabled_hint": "Übernimmt den Benutzer, den dein Login-Proxy angemeldet hat.",
+    "port_hint": "Port, mit dem sich der Proxy verbindet.",
+    "header": "Header",
+    "header_hint": "Header mit dem Benutzernamen.",
+    "addresses": "Proxy-Adressen",
+    "addresses_hint": "Adressen, von denen sich der Proxy verbindet, als IP oder Bereich. Nach jeder Adresse Enter drücken.",
+    "secret": "Geheimnis",
+    "secret_hint": "Mindestens 16 Zeichen, die der Proxy als X-Proxy-Secret mitschickt.",
+    "secret_stored_hint": "Leer lassen, um das gespeicherte Geheimnis zu behalten.",
+    "sign_out_page": "Abmeldeseite",
+    "sign_out_page_hint": "Seite des Proxys, die seine Sitzung beendet."
+  },
+  "permission": {
+    "title": "App-Berechtigungen",
+    "description": "Was dieses Gerät camera.ui erlaubt. Das sind Systemberechtigungen deines Geräts, keine Server-Einstellungen.",
+    "request": "Anfragen",
+    "browser_hint": "Ändere das in den Website-Einstellungen deines Browsers."
+  },
+  "permission_name": {
+    "microphone": "Mikrofon",
+    "location": "Standort",
+    "notifications": "Benachrichtigungen"
+  },
+  "permission_hint": {
+    "microphone": "Nötig fürs Gegensprechen.",
+    "location": "Nötig für standortbasierte Automationen.",
+    "notifications": "Nötig, um Benachrichtigungen auf diesem Gerät anzuzeigen."
+  },
+  "permission_state": {
+    "granted": "Erlaubt",
+    "denied": "Blockiert",
+    "prompt": "Noch nicht gefragt",
+    "unknown": "Unbekannt"
+  }
+}

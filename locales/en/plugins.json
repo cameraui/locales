@@ -1,0 +1,183 @@
+{
+  "card": {
+    "restart_confirm": "Restart this plugin?",
+    "nvr_settings": "NVR settings",
+    "installed": "Installed",
+    "local": "Local",
+    "local_hint": "Installed from a file, camera.ui does not update it",
+    "restart_required": "Restart required to apply the installed version",
+    "update_to": "Update to v{version}",
+    "update_queued": "Waiting in queue",
+    "update_running": "Update running, show progress",
+    "updating": "Updating {name}",
+    "select_version": "Select version",
+    "start": "Start",
+    "icon": "Plugin icon"
+  },
+  "uninstall": {
+    "confirm": "Uninstall this plugin?",
+    "remove_data": "Also delete stored data",
+    "remove_data_hint": "Permanently removes this plugin's settings, databases and caches.",
+    "selected": "Uninstall selected",
+    "selected_confirm": {
+      "one": "Uninstall {count} plugin? Its settings are kept.",
+      "other": "Uninstall {count} plugins? Their settings are kept."
+    }
+  },
+  "compatibility": {
+    "engine": "Requires {engine} {required} (installed: {current})",
+    "platform": "Not supported on this system, requires {requirement}",
+    "plugin_too_old": "Built for an older camera.ui plugin API, update the plugin",
+    "server_too_old": "Built for a newer camera.ui plugin API, update camera.ui",
+    "system": "Runs on this system",
+    "not_this_system": "Not compatible with this system",
+    "not_this_system_hint": "You can still install it and run it on a compatible worker. Assign it under Workers after installing.",
+    "incompatible": "Incompatible",
+    "newer_server": "Needs newer camera.ui",
+    "newer_server_hint": "This plugin needs a newer camera.ui version. Update camera.ui first, then install it."
+  },
+  "install": {
+    "title": "Install",
+    "version_title": "Install version",
+    "search_title": "Search plugin",
+    "allow_build_scripts": "Allow plugin build scripts",
+    "allow_build_scripts_hint": "Let plugins run install scripts and native builds when installing or updating. Only enable if you trust the plugins you install.",
+    "beta_versions": "Beta versions",
+    "beta_versions_hint": "Show pre-release versions in the plugin version picker and offer beta releases as available updates.",
+    "from_file": "Install from file (.tgz)"
+  },
+  "sign_in": {
+    "title": "Connect cloud account",
+    "description": "This plugin connects to {provider} to authorize:",
+    "enter_code": "Open the page below and enter the code:",
+    "waiting": "Waiting for authorization…",
+    "connected_as": "Connected as {email}",
+    "in_progress": "Authorizing, click to view",
+    "last_failed": "Last authorization attempt failed",
+    "denied": "Authorization was denied",
+    "code_expired": "The code expired, try again",
+    "failed": "Authorization failed",
+    "server_not_registered": "This server is not registered with camera.ui Cloud",
+    "register_first": "Register this server with your camera.ui account first. The connection continues right after."
+  },
+  "status": {
+    "disabled": "Disabled",
+    "error": "Error",
+    "incompatible": "Incompatible with this system, assign it to a compatible worker",
+    "ready": "Ready",
+    "server_update_required": "Not started, needs a newer camera.ui",
+    "started": "Started",
+    "starting": "Starting",
+    "stopped": "Stopped",
+    "stopping": "Stopping",
+    "unknown": "Unknown",
+    "update_required": "Not started, needs a plugin update"
+  },
+  "store": {
+    "report_bug": "Report a bug",
+    "downloads_per_week": "{count} / week",
+    "featured": "Featured",
+    "all_categories": "All categories",
+    "all_sources": "All sources",
+    "category": "Category",
+    "homepage": "Homepage",
+    "in_progress": "In progress",
+    "repository": "Repository",
+    "screenshots": "Screenshots",
+    "selected": "Selected",
+    "sort_by": "Sort by",
+    "sort_downloads": "Most downloaded",
+    "sort_updated": "Recently updated",
+    "updated_ago": "updated {ago}",
+    "screenshot": "Screenshot"
+  },
+  "category": {
+    "ai-model": "AI model",
+    "automation": "Automation",
+    "camera-source": "Camera source",
+    "detection": "Detection",
+    "notification": "Notification",
+    "other": "Other",
+    "recording": "Recording",
+    "utility": "Utility"
+  },
+  "trust": {
+    "title": "Trust",
+    "community": "Community",
+    "community_description": "Community plugin, not reviewed by the camera.ui team. Install at your own discretion.",
+    "official": "Official",
+    "official_description": "Official plugin published under the @camera.ui scope.",
+    "verified": "Verified",
+    "verified_description": "Community plugin reviewed and vouched for by the camera.ui team."
+  },
+  "message": {
+    "no_version_selected": "No version selected",
+    "disabled": "Plugin disabled",
+    "enabled": "Plugin enabled",
+    "installed": "Plugin installed",
+    "removed": {
+      "one": "Plugin removed",
+      "other": "{count} plugins removed"
+    },
+    "restarted": "Plugin restarted",
+    "restarting_on_worker": "Plugin restarts on its worker",
+    "started": "Plugin started",
+    "stopped": "Plugin stopped",
+    "selected_enabled": {
+      "one": "{count} plugin enabled",
+      "other": "{count} plugins enabled"
+    },
+    "selected_disabled": {
+      "one": "{count} plugin disabled",
+      "other": "{count} plugins disabled"
+    },
+    "selected_uninstalled": {
+      "one": "{count} plugin uninstalled",
+      "other": "{count} plugins uninstalled"
+    },
+    "selected_failed": {
+      "one": "{count} plugin failed",
+      "other": "{count} plugins failed"
+    }
+  },
+  "page": {
+    "disabled": "Plugin is disabled",
+    "no_changelog": "No changelog available",
+    "no_readme": "No readme available",
+    "no_settings": "No settings available",
+    "not_running": "Settings appear once the plugin is running",
+    "starting": "Plugin is starting",
+    "nvr_settings_hint": "You find the NVR settings under Settings → Recordings.",
+    "nvr_settings_open": "Open recording settings",
+    "readme": "Readme",
+    "settings": "Plugin settings",
+    "camera_assignment": "Camera assignment",
+    "empty": "No plugins available",
+    "empty_hint": "Install a plugin to add cameras, sensors or detection.",
+    "no_matches_hint": "Change the search.",
+    "search": "Search plugins…",
+    "search_store": "Search plugins",
+    "updates_run_active": "An update run is in progress. Plugins are stopped until it finishes and start again on their own.",
+    "view_cards": "Card view",
+    "view_table": "Table view",
+    "select": "Select plugins"
+  },
+  "install_status": {
+    "failed": "Installation failed",
+    "queued": "Waiting to install",
+    "running": "Installing"
+  },
+  "update": {
+    "all": "Update all ({count})",
+    "all_hint": "Update every plugin with a newer version, one after another.",
+    "done": {
+      "one": "{count} plugin updated",
+      "other": "{count} plugins updated"
+    },
+    "failed": {
+      "one": "{count} update failed",
+      "other": "{count} updates failed"
+    },
+    "selected": "Update selected"
+  }
+}

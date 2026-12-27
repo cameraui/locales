@@ -1,0 +1,56 @@
+{
+  "menu": {
+    "open_plugin": "Open plugin",
+    "open_sensors": "Show in Sensors",
+    "edit": "Edit navigation",
+    "switch_server": "Switch server",
+    "home_assistant": "Home Assistant menu"
+  },
+  "group": {
+    "main": "Main",
+    "manage": "Manage",
+    "personal": "Personal"
+  },
+  "page": {
+    "about": "About",
+    "metrics": "Metrics",
+    "appearance": "Appearance",
+    "backup": "Backup",
+    "camview": "Camview",
+    "console": "Console",
+    "logs": "Logs",
+    "home": "Home",
+    "training": "Training",
+    "menu": "Menu",
+    "mqtt": "MQTT",
+    "streaming": "Streaming",
+    "permissions": "Permissions",
+    "remote_access": "Remote access",
+    "terminal": "Terminal",
+    "users": "Users",
+    "instances": "Instances",
+    "workers": "Workers",
+    "updates": "Updates",
+    "floorplan": "Floor plan"
+  },
+  "page_description": {
+    "account": "Manage your account.",
+    "appearance": "Manage app appearance & interface.",
+    "backup": "Create, schedule and restore backups.",
+    "notifications": "Manage notification rules and devices.",
+    "permissions": "Device permissions for microphone, location and notifications.",
+    "mqtt": "Connect camera.ui to an MQTT broker.",
+    "streaming": "RTSP, ONVIF, WebRTC and ports.",
+    "assistant": "Chat with your cameras: model, tools and behavior.",
+    "recordings": "Manage recordings & storage options.",
+    "remote_access": "Manage remote access and connection settings.",
+    "system": "Manage the system and watch its status and tasks.",
+    "users": "Manage users, roles & sessions."
+  },
+  "not_found": {
+    "title": "Oops!"
+  },
+  "about": {
+    "versions": "Versions"
+  }
+}

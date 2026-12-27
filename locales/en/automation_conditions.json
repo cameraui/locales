@@ -1,0 +1,59 @@
+{
+  "sensor": {
+    "logic": "Match",
+    "add": "Add condition",
+    "logic_AND": "AND",
+    "logic_OR": "OR",
+    "title": "Sensor state",
+    "description": "Check the current state of a sensor."
+  },
+  "if_else": {
+    "title": "If / else",
+    "description": "Branch based on a condition.",
+    "operator": "Operator",
+    "operator_equals": "equals",
+    "operator_not_equals": "not equals",
+    "operator_greater": "greater than",
+    "operator_less": "less than",
+    "operator_greater_equal": "greater or equal",
+    "operator_less_equal": "less or equal",
+    "operator_contains": "contains",
+    "operator_startsWith": "starts with",
+    "operator_endsWith": "ends with"
+  },
+  "switch": {
+    "title": "Switch",
+    "description": "Branch based on multiple values.",
+    "cases": "Cases",
+    "cases_placeholder": "Add case value",
+    "cases_hint": "Press Enter to add a case. Each case creates a separate output."
+  },
+  "time": {
+    "title": "Time range",
+    "description": "Check if current time is within a range.",
+    "hint": "True while the current time is within the range. The range may run past midnight, e.g. 22:00 to 06:00.",
+    "start": "Start time",
+    "end": "End time",
+    "days": "Days",
+    "all_days": "All days",
+    "time_of_day": "Time of day",
+    "sun_hint": "Sun times use the location under Settings → System."
+  },
+  "wait": {
+    "title": "Wait for",
+    "description": "Pause until a sensor value or a detection comes, or the time runs out.",
+    "for_sensor": "Sensor value",
+    "for_detection": "Detection",
+    "detection_hint": "Only a new detection counts, not the one that started the automation.",
+    "timeout": "Wait at most",
+    "timeout_hint": "Green output: it happened. Red output: the time ran out. Up to 24 hours."
+  },
+  "cooldown": {
+    "title": "At most every",
+    "description": "Let the flow through once per period, hold it back in between.",
+    "period": "Period",
+    "period_hint": "Green output on the first run in the period, red output on every further one.",
+    "key": "Separate per",
+    "key_hint": "Optional. With {{event.cameraId}} every camera gets its own period."
+  }
+}

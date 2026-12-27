@@ -1,0 +1,120 @@
+{
+  "user": {
+    "new": "Neuer Benutzer",
+    "edit": "Benutzer bearbeiten",
+    "create": "Neuen Benutzer erstellen",
+    "role": "Rolle",
+    "added": "Benutzer hinzugefügt",
+    "signed_out": "Benutzer abgemeldet",
+    "removed": {
+      "one": "Benutzer entfernt",
+      "other": "Benutzer entfernt"
+    },
+    "title": "Registrierte Benutzer",
+    "description": "Alle, die sich an diesem Server anmelden können. Die Rolle bestimmt, was sie sehen und ändern dürfen.",
+    "remove_confirm": "{name} entfernen? {name} wird überall abgemeldet und die API-Tokens von {name} gelten nicht mehr."
+  },
+  "password": {
+    "change": "Passwort ändern",
+    "current": "Aktuelles Passwort",
+    "new": "Neues Passwort",
+    "confirm": "Neues Passwort bestätigen",
+    "updated": "Passwort aktualisiert",
+    "reset": "Passwort zurücksetzen",
+    "reset_confirm": "{name} wird überall abgemeldet und bekommt ein Startpasswort. Beim nächsten Anmelden legt {name} ein neues fest.",
+    "start": "Startpasswort",
+    "start_description": "Gib dieses Passwort an {name} weiter. Es wird nur einmal angezeigt und muss beim ersten Anmelden ersetzt werden."
+  },
+  "profile": {
+    "change_username": "Benutzernamen ändern",
+    "updated": "Profil aktualisiert",
+    "title": "Profil",
+    "description": "Dein Benutzername, Profilbild und Passwort für camera.ui. Ein Klick auf das Bild oben wählt ein neues."
+  },
+  "session": {
+    "you": "Du",
+    "all_title": "Angemeldete Benutzer",
+    "all_description": "Geräte aller Benutzer, die gerade angemeldet sind. Abmelden beendet die Sitzung auf diesem Gerät.",
+    "all_empty": "Keine angemeldeten Benutzer",
+    "title": "Aktive Sitzungen",
+    "description": "Geräte, die gerade mit deinem Konto angemeldet sind. Ein abgemeldetes Gerät muss sich neu anmelden.",
+    "empty": "Keine aktiven Sitzungen",
+    "sign_out": "Abmelden",
+    "sign_out_others": "Andere Geräte abmelden",
+    "sign_out_others_confirm": {
+      "one": "Dadurch wird {count} anderes Gerät abgemeldet. Fortfahren?",
+      "other": "Dadurch werden {count} andere Geräte abgemeldet. Fortfahren?"
+    },
+    "sign_out_count": {
+      "one": "{count} anderes Gerät abmelden",
+      "other": "{count} andere Geräte abmelden"
+    },
+    "others_signed_out": "Andere Geräte abgemeldet"
+  },
+  "role": {
+    "admin": "Admin",
+    "user": "Benutzer",
+    "master": "Master"
+  },
+  "biometric": {
+    "title": "Biometrische Anmeldung",
+    "enable": "Face ID / Touch ID verwenden",
+    "enable_hint": "Speichere deine Zugangsdaten im sicheren Speicher dieses Geräts, damit du dich beim nächsten Mal biometrisch anmelden kannst.",
+    "sign_in_again": "Melde dich ab und wieder an, um deine Zugangsdaten für die biometrische Anmeldung zu speichern",
+    "credentials_removed": "Gespeicherte Zugangsdaten entfernt"
+  },
+  "token": {
+    "title": "API-Tokens",
+    "description": "Für externe Integrationen wie Home Assistant. Tokens haben vollen Kontozugriff und bleiben gültig, bis sie widerrufen werden.",
+    "empty": "Keine API-Tokens",
+    "create": "Token erstellen",
+    "name_placeholder": "z. B. Home Assistant",
+    "name_taken": "Ein Token mit diesem Namen existiert bereits",
+    "last_used": "Zuletzt benutzt",
+    "revoke": "API-Token widerrufen",
+    "revoke_confirm": "Integrationen, die \"{name}\" verwenden, funktionieren danach nicht mehr. Fortfahren?",
+    "revoked": "API-Token widerrufen",
+    "created": "API-Token erstellt",
+    "created_warning": "Dieser Token wird nur einmal angezeigt. Kopiere ihn jetzt und bewahre ihn sicher auf."
+  },
+  "app": {
+    "title": "Verbundene Apps",
+    "description": "Apps, die du über MCP auf camera.ui zugreifen lässt. Sie handeln mit deinem Konto, bis du sie trennst.",
+    "disconnect": "App trennen",
+    "disconnect_confirm": "\"{name}\" verliert sofort den Zugriff. Fortfahren?",
+    "disconnected": "App getrennt",
+    "all_title": "Verbundene Apps aller Benutzer",
+    "all_description": "Apps, die Benutzer über MCP auf camera.ui zugreifen lassen. Trennen beendet ihren Zugriff sofort.",
+    "disconnect_unnamed_confirm": "Diese App verliert sofort den Zugriff. Fortfahren?"
+  },
+  "two_factor": {
+    "title": "Zwei-Faktor-Authentifizierung",
+    "description": "Beim Anmelden brauchst du dann zusätzlich einen Code aus einer Authenticator-App, etwa Google Authenticator oder Authy.",
+    "loading_code": "QR-Code wird generiert…",
+    "set_up": "2FA einrichten",
+    "scan_code": "Scanne diesen QR-Code mit deiner Authenticator-App oder tippe ihn auf diesem Gerät an",
+    "manual_code": "Manueller Eingabecode",
+    "enter_code": "Verifizierungscode eingeben",
+    "enable": "2FA aktivieren",
+    "disable": "2FA deaktivieren",
+    "enabled": "2FA ist aktiviert",
+    "turned_on": "Zwei-Faktor-Authentifizierung aktiviert",
+    "turned_off": "Zwei-Faktor-Authentifizierung deaktiviert",
+    "backup_codes": "Backup-Codes",
+    "backup_code_count": {
+      "one": "{count} Backup-Code verbleibend",
+      "other": "{count} Backup-Codes verbleibend"
+    },
+    "backup_codes_warning": "Speichere diese Codes an einem sicheren Ort. Jeder Code kann nur einmal verwendet werden. Falls du den Zugang zu deiner Authenticator-App verlierst, kannst du diese Codes zur Anmeldung verwenden.",
+    "backup_codes_renewed": "Backup-Codes neu generiert",
+    "renew_backup_codes": "Backup-Codes neu generieren",
+    "renew_backup_codes_confirm": "Gib deinen aktuellen 2FA-Code ein, um neue Backup-Codes zu generieren. Dadurch werden alle bestehenden Backup-Codes ungültig.",
+    "disable_confirm": "Gib deinen 2FA-Code ein, um die Zwei-Faktor-Authentifizierung zu deaktivieren.",
+    "set_up_confirm": "Gib dein aktuelles Passwort ein, um die Zwei-Faktor-Authentifizierung einzurichten."
+  },
+  "session_kind": {
+    "web": "Browser",
+    "native": "App",
+    "tv": "TV-App"
+  }
+}

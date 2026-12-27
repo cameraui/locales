@@ -1,0 +1,134 @@
+{
+  "placement": {
+    "local": "Läuft auf dem Master",
+    "pending": "Wird {worker} zugewiesen",
+    "provisioning": "Wird auf {worker} installiert",
+    "provisioning_version": "Version {version} wird auf {worker} installiert",
+    "starting": "Startet auf {worker}",
+    "adopting": "Verbindet sich wieder mit {worker}",
+    "bound": "Läuft auf {worker}",
+    "restarting": "Startet auf {worker} neu",
+    "held": "Wartet seit {time} auf {worker}",
+    "held_until": "Wartet bis {time} auf {worker}",
+    "releasing": "Wird auf {worker} gestoppt",
+    "failed": "Auf {worker} fehlgeschlagen",
+    "waiting": "Wartet auf Worker {worker}"
+  },
+  "settings": {
+    "address_required": "Keine LAN-Adresse erkannt. Trag die Master-Adresse von Hand ein, bevor du Worker aktivierst.",
+    "title": "Konfiguration",
+    "enable": "Worker aktivieren",
+    "enable_hint": "Andere Maschinen dürfen sich als Worker verbinden und Videodekodierung oder Plugins übernehmen.",
+    "connection_port": "Worker-Verbindungsport",
+    "master_address": "Master-Adresse",
+    "master_address_hint": "Die Adresse, über die Worker diesen Master erreichen (LAN-IP oder Hostname).",
+    "master_address_placeholder": "z. B. 192.168.1.10",
+    "ok": "OK",
+    "port_change_warning": "Nach einer Port-Änderung müssen gekoppelte Worker neu gekoppelt werden.",
+    "server_addresses_hint": "Welche IP-Adressen des Workers die Plugins auf ihm nutzen, zum Beispiel HomeKit. Leer heißt alle."
+  },
+  "assign": {
+    "cameras": "Kamera-Zuweisungen",
+    "cameras_description": "Lagere die Videodekodierung einer Kamera auf einen Worker aus, um CPU-Last zu verteilen. Mit \"Lokal\" bleibt sie auf diesem Master. Die Erkennung läuft dort, wo das Erkennungs-Plugin läuft.",
+    "incompatible": "inkompatibel",
+    "local": "Lokal",
+    "plugins": "Plugin-Zuweisungen",
+    "plugins_description": "Betreibe ein ganzes Plugin auf einem Worker statt auf diesem Master, z. B. einen Detektor, der Hardware braucht, die dieser Master nicht hat, oder der nur auf einer anderen Plattform verfügbar ist. Der Worker installiert und startet das Plugin; konfiguriert wird es weiterhin hier wie gewohnt. Es werden nur kompatible Worker angeboten.",
+    "local_only": "Aus einer Datei installiert, läuft nur auf diesem Master",
+    "fallback": "Ausweichen",
+    "fallback_hint": "Auf diesem Master laufen, solange der Worker weg ist",
+    "fallback_unavailable": "Dieser Master kann dieses Plugin nicht ausführen",
+    "fallback_no_worker": "Nur mit zugewiesenem Worker"
+  },
+  "page": {
+    "frame_link_hint": "Bilder gehen über das Netzwerk an {plugin} ({host}): {types}",
+    "no_workers": "Keine Worker verfügbar",
+    "platform": "Plattform",
+    "edit": "Worker bearbeiten",
+    "restart": "Worker neu starten",
+    "workloads": "Aufgaben",
+    "not_running": "Läuft nicht",
+    "connections_blocked": "Worker können sich nicht verbinden: {error}. camera.ui versucht es weiter."
+  },
+  "pairing": {
+    "generate_code": "Pairing-Code erzeugen",
+    "title": "Neuen Worker koppeln",
+    "description": "Erzeuge einen Pairing-Code und starte den Worker damit. Jeder Code gilt für einen Worker. Beim Koppeln startet der interne Message-Broker kurz neu.",
+    "code": "Pairing-Code",
+    "desktop_address": "Master-Adresse für eine Desktop-App",
+    "desktop_address_hint": "Eine Desktop-App als Worker braucht diese Adresse und den Pairing-Code.",
+    "expires": "Läuft in {duration} ab, einmalig verwendbar",
+    "snippet": "Worker-Konfiguration",
+    "snippet_hint": "In die camera.ui.yaml des Workers einfügen, dann mit \"cameraui --worker run\" starten.",
+    "replaces": "Ersetzt",
+    "replaces_none": "Neuer Worker",
+    "replaces_hint": "Nur nötig, wenn ein Gerät den Platz eines vorhandenen Workers einnimmt. Der Code übernimmt dann diesen Worker.",
+    "fingerprint": "Fingerabdruck des Masters",
+    "fingerprint_hint": "Der Worker schreibt beim Koppeln denselben Fingerabdruck ins Log.",
+    "expired": "Abgelaufen, erzeuge einen neuen Code"
+  },
+  "delete": {
+    "title": "Worker entfernen",
+    "confirm": "\"{name}\" entfernen? Er kann sich nicht mehr verbinden, und seine Kameras laufen wieder auf dieser Maschine. Der interne Message-Broker startet kurz neu."
+  },
+  "update": {
+    "needed": "Worker läuft mit {version}, aktualisiere ihn auf die Server-Version",
+    "available": "Update auf v{version} verfügbar",
+    "action": "Auf {version} aktualisieren",
+    "action_short": "Worker aktualisieren",
+    "running": "Wird aktualisiert, der Worker startet danach neu",
+    "failed": "Update fehlgeschlagen: {error}",
+    "installing": "Installiert das Update",
+    "staged": "Update installiert, startet neu",
+    "restarting": "Startet für das Update neu",
+    "rolled_back": "Das Update auf {version} wurde zurückgenommen: {reason}",
+    "not_applied": "Das Update auf {version} wurde nicht übernommen: {reason}"
+  },
+  "state": {
+    "expected": "Verbindet",
+    "unreachable": "Nicht erreichbar",
+    "restarting": "Startet neu",
+    "outdated": "Veraltet",
+    "releasing": "Wird freigegeben",
+    "released": "Deaktiviert",
+    "conflict": "Läuft doppelt"
+  },
+  "state_detail": {
+    "unreachable": "Nicht erreichbar seit {time}",
+    "no_answers": "Antworten kommen nicht an",
+    "offline": "Offline seit {time}",
+    "outdated": "Veraltet: v{version}, Update nötig",
+    "conflict": "{name} läuft auf zwei Geräten",
+    "moves_at": "Ab {time} läuft seine Arbeit woanders"
+  },
+  "workload": {
+    "provisioning": "Wird installiert",
+    "spawning": "Startet",
+    "running": "Läuft",
+    "stopping": "Stoppt",
+    "backoff": "Wartet auf Neustart",
+    "stopped": "Gestoppt",
+    "failed": "Fehlgeschlagen"
+  },
+  "move": {
+    "running": "{name} zieht auf {host} um",
+    "running_local": "{name} zieht auf diesen Master um",
+    "title": {
+      "one": "Plugin verschieben",
+      "other": "Plugins verschieben"
+    },
+    "confirm": "{plugin} von {from} nach {to} verschieben? Dateien, die es auf {from} ablegt, bleiben dort, etwa geladene Modelle. Auf {to} startet es ohne sie.",
+    "confirm_many": "Diese Plugins verschieben? Dateien, die sie auf ihrem bisherigen Host ablegen, bleiben dort, etwa geladene Modelle. Auf dem neuen Host starten sie ohne sie.",
+    "item": "{plugin} von {from} nach {to}",
+    "action": "Verschieben"
+  },
+  "state_reason": {
+    "no_answers": "Der Worker ist da, aber Antworten kommen nicht an",
+    "not_answering": "Antwortet nicht",
+    "not_connected": "Hat sich nach dem Start von camera.ui nicht verbunden",
+    "not_back": "Kam nach einem Neustart nicht zurück",
+    "updating": "Startet für ein Update neu",
+    "stopped": "Wurde gestoppt",
+    "asleep": "Ist im Ruhezustand"
+  }
+}

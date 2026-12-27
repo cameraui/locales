@@ -1,0 +1,142 @@
+{
+  "view": {
+    "delete_confirm": "Delete this view?",
+    "edit": "Edit view",
+    "new": "New view",
+    "name_required": "Enter a name",
+    "size_required": "No view selected",
+    "name_taken": "A view with this name already exists",
+    "size": "Views",
+    "added": "View added",
+    "removed": {
+      "one": "View removed",
+      "other": "{count} views removed"
+    },
+    "updated": "View updated",
+    "find_object": "Find an object",
+    "delete": "Delete view",
+    "hide_controls": "Hide controls",
+    "show_controls": "Show controls",
+    "empty": "No views configured",
+    "empty_hint": "Create a view to watch several cameras side by side."
+  },
+  "player": {
+    "detections": "Detections",
+    "detections_off": "Off",
+    "detections_on": "On",
+    "hide_timeline": "Hide timeline",
+    "two_way_audio": "Two-way audio",
+    "show_timeline": "Show timeline",
+    "ai_descriptions": "AI descriptions",
+    "capture_snapshot": "Capture snapshot",
+    "cast": "Play on another screen",
+    "cast_failed": "Cast failed",
+    "cast_started": "Playing on {name}",
+    "relay_connected": "Connected through the cameraui.com relay",
+    "relay_suggestion": "No direct connection, so the live view has more delay. The relay under Settings → Streaming can help.",
+    "expand": "Expand",
+    "fast_forward": "Fast forward 30 s",
+    "hide_pip": "Hide Picture-in-Picture",
+    "layers": "Layers",
+    "rewind": "Rewind 30 s",
+    "refresh_snapshot": "Refresh snapshot",
+    "show_pip": "Show Picture-in-Picture",
+    "speed": "Speed ({speed}×)",
+    "shrink": "Shrink",
+    "toggle_pip": "Toggle PiP",
+    "heatmap": "Heatmap",
+    "ask_assistant_prompt": "What is happening at the camera {camera} right now, and what did it see today?",
+    "ask_assistant_prompt_playback": "What happened at the camera {camera} around {time}? Show me the picture of that moment and tell me what you see."
+  },
+  "quality_info": {
+    "title": "Resolution",
+    "codec": "H.265 not supported here, showing: {quality}",
+    "coverage": "Not recorded here: {from}. Showing: {quality}",
+    "speed": "To keep this speed, showing: {quality}"
+  },
+  "quality": {
+    "auto": "Auto",
+    "low": "Low resolution",
+    "mid": "Mid resolution",
+    "high": "High resolution",
+    "snapshot": "Snapshot"
+  },
+  "streaming_mode": {
+    "auto": "Auto",
+    "mse": "MSE",
+    "webrtc": "WebRTC",
+    "webrtc_tcp": "WebRTC over TCP"
+  },
+  "error": {
+    "codec_unsupported": "Codec not supported",
+    "codec_unsupported_hint": "This device cannot play this stream.",
+    "recording_codec_unsupported_hint": "This device cannot play this recording.",
+    "license_required": "License required",
+    "license_required_hint": "Playing recordings needs an active NVR license.",
+    "no_recording": "No recording",
+    "no_recording_hint": "Nothing was recorded at this time.",
+    "playback_failed": "Playback failed",
+    "playback_failed_hint": "The recording could not be loaded.",
+    "reconnecting": "Reconnecting…",
+    "paused": "Stream paused",
+    "paused_hint": "Click the stream to resume.",
+    "unavailable": "Stream unavailable",
+    "unavailable_reason": "Stream unavailable: {reason}"
+  },
+  "shortcut": {
+    "edit": "Edit shortcuts",
+    "finish_editing": "Finish editing",
+    "title": "Shortcuts"
+  },
+  "ptz": {
+    "title": "PTZ",
+    "go_home": "Go to home",
+    "presets": "Presets"
+  },
+  "tile": {
+    "activity_like_view": "Like the view",
+    "add_camera": "Add camera",
+    "activity_like_view_hint": "The tile uses the mode from the bar.",
+    "empty": "Empty place",
+    "remove": "Remove place",
+    "in_other_tile": "In another tile",
+    "cameras": "Cameras in this tile"
+  },
+  "edit": {
+    "in_view": "In this view",
+    "drag_hint": "Drag a camera to its place, or click it to put it in the next free place.",
+    "tap_hint": "Hold a camera and drag it onto a free place, or tap it.",
+    "tab_view": "View",
+    "change_grid_size": "Change grid size",
+    "remove_all_cameras": "Remove all cameras",
+    "add_all_cameras": "Add all cameras",
+    "arrange": "Rearrange",
+    "arrange_automatically": "Auto-arrange",
+    "fit_aspect_ratios": "Fit aspect ratios"
+  },
+  "picture": {
+    "title": "Picture",
+    "live": "Live",
+    "live_hint": "Shows the stream as set by the activity mode.",
+    "snapshot_interval": "Snapshot every {duration}",
+    "fit": "Picture in the card"
+  },
+  "fit": {
+    "aspect": "Keep aspect ratio",
+    "aspect_hint": "Black bars when the card has a different shape.",
+    "contain": "Fit inside",
+    "contain_hint": "Whole picture in the card, black bars where needed.",
+    "cover": "Crop to fit",
+    "cover_hint": "Fills the card, cuts off the edges.",
+    "fill": "Stretch to fit",
+    "fill_hint": "Fills the card, distorts the picture."
+  },
+  "popup": {
+    "pin": "Keep open",
+    "unpin": "Close on its own",
+    "open_in_app": "Open in the app",
+    "close_all": "Close all",
+    "mute": "Sound off",
+    "unmute": "Sound on"
+  }
+}

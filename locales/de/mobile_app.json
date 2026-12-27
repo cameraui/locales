@@ -1,0 +1,20 @@
+{
+  "notification": {
+    "mute_camera": "Diese Kamera 1 Stunde stummschalten",
+    "mute_all": "Alle Kameras 1 Stunde stummschalten",
+    "critical_channel": "Kritische Alarme",
+    "default_channel": "Benachrichtigungen",
+    "intercom_title": "camera.ui Gegensprechen",
+    "intercom_active": "Du sprichst über die Kamera",
+    "intercom_stop": "Stoppen"
+  },
+  "permission": {
+    "camera": "camera.ui öffnet die Kamera, wenn du ein Foto zum Hochladen aufnimmst, etwa ein Gesicht zum Erkennen, ein Profilbild oder ein Bild für die Suche.",
+    "face_id": "camera.ui nutzt Face ID, um die App zu sperren und dein Konto zu schützen, wenn du die App-Sperre in den Einstellungen einschaltest.",
+    "local_network": "camera.ui verbindet sich mit deinem Server im lokalen Netzwerk, um Kameras zu zeigen und Ereignisse zu empfangen.",
+    "location": "camera.ui nutzt deinen Standort als Mittelpunkt einer Zone, wenn du eine ortsabhängige Automation anlegst.",
+    "microphone": "camera.ui nutzt das Mikrofon, um über deine Kameras zu sprechen und dem Assistenten Nachrichten zu diktieren.",
+    "photos": "camera.ui speichert Aufnahmen und Bilder, die du exportierst, auf Wunsch in deiner Fotomediathek.",
+    "speech": "camera.ui wandelt Gesprochenes in Text um, wenn du dem Assistenten eine Nachricht diktierst."
+  }
+}

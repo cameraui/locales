@@ -1,0 +1,89 @@
+{
+  "health": {
+    "buffer_share": "{percent} von {limit}",
+    "buffer_peak": "Puffer-Spitze (1 h)",
+    "title": "Zustand",
+    "status_critical": "Kritisch",
+    "status_healthy": "Gesund",
+    "reason_buffer": "Der Speicher kam nicht hinterher, der Puffer war in der letzten Stunde über die Hälfte voll.",
+    "healthy_hint": "Der Speicher kommt mit der Aufnahme mit.",
+    "reason_lost": "Der Speicher war zu langsam, in der letzten Stunde ging Aufnahme verloren.",
+    "reason_lost_high": "Der Speicher war zu langsam, in der letzten Stunde ging die hohe Qualität verloren. Die Zeitleiste blieb vollständig.",
+    "reason_slow": "Aufnahmen haben in der letzten Stunde über eine Minute auf den Speicher gewartet.",
+    "status_warning": "Warnung",
+    "longest_wait": "Längste Wartezeit (1 h)",
+    "lost_high_only": "{duration}, nur hohe Qualität",
+    "lost_nothing": "Nichts",
+    "lost_week": "Verloren (7 Tage)",
+    "warn_above": "Warnung über {limit}",
+    "write_rate": "Schreibrate (1 h)",
+    "lost_week_hint": "In den letzten 7 Tagen verloren: {duration}"
+  },
+  "storage": {
+    "cameras_title": "Kameraspeicher",
+    "free": "Frei",
+    "other": "Andere",
+    "days": "Tage",
+    "limits": "Limits",
+    "rate": "Rate",
+    "disk_critical": "Kritisch: Der Speicherplatz wird knapp. Die Aufnahme ist pausiert, damit keine Daten verloren gehen.",
+    "small_disk_hint": "Der Speicher ist klein. Alte Aufnahmen werden oft ersetzt, damit Platz bleibt.",
+    "disk_warning": "Warnung: Speicherplatz unter 8 %. Alte Aufnahmen werden nur mit Aufbewahrungsmodus \"Overwrite\" und ohne Speicherlimit automatisch gelöscht. Andernfalls pausiert die Aufnahme, wenn der Platz ausgeht.",
+    "free_of": "frei von {total} · {percent}",
+    "limits_global": "Global",
+    "mode_off": "aus",
+    "usage": "NVR-Nutzung",
+    "quota": "Kontingent",
+    "removed_camera": "Entfernte Kamera",
+    "retention": "Aufbewahrung",
+    "space": "Speicherplatz",
+    "not_available": "Nicht verfügbar",
+    "overview": "Speicherübersicht",
+    "unreachable": "Die Aufnahme ist pausiert, der Speicherpfad ist nicht erreichbar. Schließe die Platte an oder wähle einen anderen Speicherpfad.",
+    "unlimited": "Unbegrenzt"
+  },
+  "delete": {
+    "confirm": "Alle Aufnahmen von {name} löschen? Das lässt sich nicht rückgängig machen.",
+    "confirm_removed": "Alle Aufnahmen dieser entfernten Kamera löschen? Das lässt sich nicht rückgängig machen.",
+    "events": "Ereignisse auch löschen",
+    "events_hint": "Alle Ereignisse dieser Kamera bis jetzt, Favoriten eingeschlossen. Sonst bleiben sie ohne Aufnahme.",
+    "still_recording": "Schalte zuerst die Aufnahme dieser Kamera aus",
+    "running": "Aufnahmen werden gelöscht"
+  },
+  "forecast": {
+    "lasts": "Platz reicht für",
+    "needed": "Bedarf für die Aufbewahrung",
+    "per_day": "Aufnahme pro Tag",
+    "less_than_day": "Weniger als ein Tag"
+  },
+  "status": {
+    "idle": "Bereit",
+    "no_slot": "Kein Aufnahme-Slot",
+    "off": "Aus",
+    "paused": "Pausiert",
+    "recording": "Aufnahme",
+    "stopped": "Gestoppt"
+  },
+  "settings": {
+    "sign_in_hint": "Nicht bei camera.ui Cloud angemeldet. Über den grauen Cloud-Button darunter meldest du dich an und verbindest diesen NVR mit deinem Konto.",
+    "license_hint": "Dein camera.ui-Plan, die enthaltenen Aufnahme-Slots und welche Kameras gerade einen belegen.",
+    "storage_hint": "Wo Aufnahmen gespeichert werden, wie viel Platz sie belegen dürfen und wie lange sie bleiben. Wird der Platz knapp, entscheidet der Aufbewahrungsmodus zwischen Überschreiben und Pausieren.",
+    "faces_hint": "Gesichtserkennung für bekannte Personen. Der Schwellwert bestimmt, wie streng ein Treffer ist, die Limits, wie viele Trainingsbilder und Unbekannte behalten werden.",
+    "genai_hint": "Der KI-Anbieter, der die Ereignisbeschreibungen schreibt. Funktioniert mit Cloud-Anbietern oder einem lokalen Modell, die Verbindung lässt sich direkt hier testen.",
+    "moments_hint": "KI-Beschreibungen für die Momente eines Ereignisses, verschickt statt des einfachen Erkennungs-Pushs. Die Verzögerung bestimmt, wie lange ein Ereignis ruhig bleibt, bevor die Zusammenfassung rausgeht.",
+    "episodes_hint": "Fasst zusammengehörige Sichtungen mehrerer Kameras zu einer Episode zusammen, erzählt vom KI-Anbieter oder mit einem einfachen Titel. Die Zeiteinstellungen bestimmen, wann eine Episode endet."
+  },
+  "license": {
+    "title": "Lizenz & Cloud",
+    "description": "Verbinde diesen NVR mit camera.ui Cloud für Lizenz- und Cloud-Funktionen.",
+    "disconnected": "Nicht verbunden",
+    "manage_plan": "Plan verwalten",
+    "slots": "Aufnahme-Slots",
+    "slots_hint": "Bei mehr Kameras ist die Aufnahme an, als dein Plan Slots hat. Die Kameras oben nehmen auf, die übrigen warten auf einen freien Slot.",
+    "slot_used": "Hat einen Slot",
+    "slot_waiting": "Wartet auf einen Slot",
+    "move_top": "Ganz nach oben",
+    "move_up": "Nach oben",
+    "move_down": "Nach unten"
+  }
+}

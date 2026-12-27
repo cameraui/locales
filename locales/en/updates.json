@@ -1,0 +1,84 @@
+{
+  "app": {
+    "available": "Update available",
+    "installed": "The new version of camera.ui is ready",
+    "action": "Update now",
+    "applying": "Applying update…",
+    "version_hint": "The version of this app.",
+    "beta": "Beta updates",
+    "beta_hint": "Get versions before their release: server updates, and in the mobile app also updates of the interface.",
+    "server_version_hint": "The camera.ui version on the server."
+  },
+  "page": {
+    "all_up_to_date": "Everything is up to date",
+    "check_now": "Check for updates",
+    "checked_at": "Last checked at {time}",
+    "no_changelog": "No changelog available",
+    "pending": {
+      "one": "{count} update available",
+      "other": "{count} updates available"
+    },
+    "server_needs_node": "camera.ui v{version} needs a newer Node.js",
+    "server_last_hint": "The server updates last and restarts.",
+    "up_to_date": "Up to date",
+    "update_all": "Update all",
+    "update_anyway": "Update anyway",
+    "updated_to": "Updated to v{version}"
+  },
+  "blocked": {
+    "desktop": "Updates with the desktop app",
+    "launcher": "No launcher, update it on its own machine",
+    "legacy": "Update it once on its own machine"
+  },
+  "progress": {
+    "cancelling": "Cancelling…",
+    "done": "Updates finished",
+    "install_done": "Installation finished",
+    "install_failed": {
+      "one": "{count} installation failed",
+      "other": "{count} installations failed"
+    },
+    "installing_plugins": {
+      "one": "Installing {count} plugin…",
+      "other": "Installing {count} plugins…"
+    },
+    "installing_name": "Installing {name}…",
+    "preparing_updates": "Preparing updates…",
+    "updating_step": "Updating {name} ({done}/{total})",
+    "installing_updates": {
+      "one": "Installing {count} update…",
+      "other": "Installing {count} updates…"
+    },
+    "preparing": "Preparing…",
+    "steps_done": "{done} of {total} done",
+    "server_last": "the server updates last and restarts",
+    "updating_name": "Updating {name}…"
+  },
+  "left_behind": {
+    "desktop": "updates with the desktop app",
+    "failed": "its update failed",
+    "launcher": "runs without the launcher",
+    "legacy": "has to be updated once on its own machine",
+    "offline": "offline",
+    "pending": "not updated yet"
+  },
+  "confirm": {
+    "workers_description": "These workers keep their version and would no longer connect to camera.ui v{version}:",
+    "workers_title": "Workers stay behind",
+    "workers_unknown": "camera.ui v{version} does not say which workers it accepts. These workers keep their version and might no longer connect:"
+  },
+  "failure": {
+    "not_back": "It did not come back within {minutes} min after its restart",
+    "no_restart": "It did not restart within {minutes} min, the log on the worker shows why",
+    "no_word": "No word from the worker for {minutes} min",
+    "too_long": "Not finished after {minutes} min",
+    "desktop_protocol": "The desktop app came back with version {version}, which does not work with this server",
+    "desktop_unchanged": "The desktop app still runs {version} after its restart",
+    "still_old": "Still runs {version} after its restart",
+    "rolled_back": "Still runs {version}, the update was rolled back: {reason}",
+    "not_applied": "Still runs {version}, the update could not be put in place: {reason}",
+    "worker_removed": "The worker was removed",
+    "workers_left_behind": "Skipped, these workers would no longer connect: {workers}",
+    "server_not_applied": "The server restarted without the update"
+  }
+}

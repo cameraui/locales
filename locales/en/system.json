@@ -1,0 +1,144 @@
+{
+  "config": {
+    "go2rtc_edit_confirm": "Changes go2rtc cannot take while running restart it. Live views and recordings then pause for a few seconds.",
+    "deleted": "Configuration deleted",
+    "go2rtc_deleted": "go2rtc configuration deleted",
+    "go2rtc_saved": "go2rtc configuration saved",
+    "go2rtc_saved_restarted": "go2rtc configuration saved, go2rtc restarted",
+    "settings_saved_restarted": "Settings saved, go2rtc restarted",
+    "go2rtc_restart_confirm": "Saving restarts go2rtc. Live views and recordings pause for a few seconds.",
+    "file_description": "Edit {file} directly, for options this page does not show.",
+    "edit_file": "Edit {file}",
+    "set_by_environment": "Set by the environment variable {variable}."
+  },
+  "server": {
+    "reset_confirm": "Reset the server? All settings and data are removed.",
+    "restart_confirm": "Restart the server?",
+    "frame_worker_restarted": "Frame worker restarted",
+    "go2rtc_restarted": "go2rtc restarted",
+    "was_reset": "Server reset",
+    "restarted": "Server restarted",
+    "updated": "Server updated",
+    "reset": "Reset server",
+    "reset_description": "Resets camera.ui to its defaults and removes all settings and data. This cannot be undone.",
+    "restart": "Restart server",
+    "restart_description": "Restarts the server. A loading screen shows until it is back, then the page reloads by itself.",
+    "restart_to_version": "Restart (v{version})"
+  },
+  "certificate": {
+    "own": "Own certificate",
+    "streaming_restart_title": "Restart the streaming service?",
+    "streaming_restart_confirm": "camera.ui serves the new certificate right away. The streaming service keeps its own copy and picks it up on a restart, which interrupts running streams for a moment.",
+    "streaming_restarted": "Streaming service restarted",
+    "remove_title": "Remove the certificate?",
+    "remove_confirm": "camera.ui serves its own certificate again for every name. Browsers reaching the server by domain will warn until you upload a new one.",
+    "names": "Covers",
+    "issuer": "Issued by",
+    "valid_until": "Valid until",
+    "empty": "No own certificate stored",
+    "chain_missing": "This file holds a single certificate. From a public issuer that means the intermediates are missing and phones will refuse it, so upload fullchain.pem instead. From a local or company CA that signs directly, this is expected.",
+    "stored": "Certificate stored and in use",
+    "removed": "Certificate removed, camera.ui uses its own again",
+    "title": "Certificate",
+    "description": "Download the certificate of this server and add it to the certificate store of your device. Browsers then trust the connection and stop showing warnings."
+  },
+  "certificate_upload": {
+    "title": "Upload certificate",
+    "description": "Certificate and key are required. The chain is only needed when your issuer ships it separately from the certificate.",
+    "certificate_hint": "fullchain.pem or your .crt",
+    "key_hint": "privkey.pem or your .key",
+    "chain_hint": "chain.pem or ca-bundle.crt",
+    "chain_optional": "Optional, certbot users can leave this empty.",
+    "files_missing": "Certificate and key are required.",
+    "file_too_large": "That file is too large for a certificate.",
+    "certificate": "Certificate (fullchain.pem)",
+    "key": "Private key (privkey.pem)",
+    "chain": "Chain (only when your issuer ships it separately)"
+  },
+  "certificate_problem": {
+    "key-mismatch": "The key does not belong to this certificate.",
+    "expired": "This certificate has expired.",
+    "not-yet-valid": "This certificate is not valid yet.",
+    "no-key": "The key could not be read. An encrypted key needs its passphrase removed.",
+    "no-certificate": "This file holds no certificate.",
+    "unreadable": "This certificate could not be read."
+  },
+  "instance": {
+    "title": "Language, units & location",
+    "description": "These apply to the whole installation. Each user picks the language of the interface under Appearance.",
+    "language": "Instance language",
+    "language_hint": "For notifications and the texts plugins write, such as AI descriptions.",
+    "units": "Units",
+    "units_hint": "How temperatures, distances and other readings are shown.",
+    "units_metric": "Metric (°C, km)",
+    "units_imperial": "Imperial (°F, mi)",
+    "location_from_device": "Use this device",
+    "location_hint": "For sunrise and sunset in automations. Two decimal places are enough.",
+    "location_unavailable": "This device did not share its location. Enter it by hand."
+  },
+  "network": {
+    "https_port": "HTTPS port",
+    "description": "The ports and network address camera.ui listens on for the web interface and the apps, and whether apps in your network find it on their own.",
+    "https_port_hint": "Port for the web interface and the apps.",
+    "http_port": "HTTP port",
+    "http_port_hint": "Extra port without encryption. Leave empty for none.",
+    "address_hint": "Network address camera.ui listens on.",
+    "address_all": "All addresses",
+    "address_local": "Only this computer",
+    "discovery": "Local discovery",
+    "discovery_hint": "Apps in your network find this server on their own.",
+    "restart_confirm": "Saving restarts camera.ui. Live views and recordings pause until it is back.",
+    "new_address": "This page then opens at {url}."
+  },
+  "logging": {
+    "title": "Logging",
+    "description": "How much detail camera.ui and go2rtc write to the log. Debug and Trace are meant for tracking down problems.",
+    "server_hint": "How much camera.ui writes to the log.",
+    "go2rtc_hint": "How much go2rtc writes to the log."
+  },
+  "proxy": {
+    "title": "Reverse proxy",
+    "description": "For camera.ui behind a reverse proxy or used from other websites. camera.ui then sees the real client addresses and answers requests from those sites.",
+    "trusted_proxies": "Trusted proxies",
+    "trusted_proxies_hint": "Addresses of your reverse proxy, as IP or range like 10.0.0.0/24. Press Enter after each address.",
+    "allowed_websites": "Allowed websites",
+    "allowed_websites_hint": "Websites whose pages may use the camera.ui API, like https://dashboard.example.com. Press Enter after each address."
+  },
+  "proxy_sign_in": {
+    "title": "Sign-in through a proxy",
+    "description": "For a login proxy in front of camera.ui, such as an SSO gateway. camera.ui takes over the signed-in user and skips its own login form.",
+    "enabled_hint": "Takes over the user your login proxy signed in.",
+    "port_hint": "Port the proxy connects to.",
+    "header": "Header",
+    "header_hint": "Header with the username.",
+    "addresses": "Proxy addresses",
+    "addresses_hint": "Addresses the proxy connects from, as IP or range. Press Enter after each address.",
+    "secret": "Secret",
+    "secret_hint": "At least 16 characters the proxy sends as X-Proxy-Secret.",
+    "secret_stored_hint": "Leave empty to keep the stored secret.",
+    "sign_out_page": "Sign-out page",
+    "sign_out_page_hint": "Page of the proxy that ends its session."
+  },
+  "permission": {
+    "title": "App permissions",
+    "description": "What this device allows camera.ui to use. These are system permissions of your device, not server settings.",
+    "request": "Request",
+    "browser_hint": "Change this in your browser site settings."
+  },
+  "permission_name": {
+    "microphone": "Microphone",
+    "location": "Location",
+    "notifications": "Notifications"
+  },
+  "permission_hint": {
+    "microphone": "Needed for two-way audio.",
+    "location": "Needed for location-based automations.",
+    "notifications": "Needed to show notifications on this device."
+  },
+  "permission_state": {
+    "granted": "Allowed",
+    "denied": "Blocked",
+    "prompt": "Not asked yet",
+    "unknown": "Unknown"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "placement": {
+    "local": "Runs on the master",
+    "pending": "Being placed on {worker}",
+    "provisioning": "Installing on {worker}",
+    "provisioning_version": "Installing {version} on {worker}",
+    "starting": "Starting on {worker}",
+    "adopting": "Reconnecting to {worker}",
+    "bound": "Runs on {worker}",
+    "restarting": "Restarting on {worker}",
+    "held": "Waiting for {worker} since {time}",
+    "held_until": "Waiting for {worker} until {time}",
+    "releasing": "Stopping on {worker}",
+    "failed": "Failed on {worker}",
+    "waiting": "Waiting for worker {worker}"
+  },
+  "settings": {
+    "address_required": "No LAN address was detected. Set the master address by hand before you enable workers.",
+    "title": "Configuration",
+    "enable": "Enable workers",
+    "enable_hint": "Let other machines connect as workers and take over camera decoding or plugins.",
+    "connection_port": "Worker connection port",
+    "master_address": "Master address",
+    "master_address_hint": "The address workers use to reach this master (LAN IP or hostname).",
+    "master_address_placeholder": "e.g. 192.168.1.10",
+    "ok": "OK",
+    "port_change_warning": "After changing the port, paired workers have to be paired again.",
+    "server_addresses_hint": "Which of the worker's IP addresses the plugins running on it use, for example HomeKit. Empty means all of them."
+  },
+  "assign": {
+    "cameras": "Camera assignments",
+    "cameras_description": "Move a camera's video decoding to a worker to spread CPU load. Leave on \"Local\" to decode on this master. Detection runs where the detection plugin runs.",
+    "incompatible": "incompatible",
+    "local": "Local",
+    "plugins": "Plugin assignments",
+    "plugins_description": "Run an entire plugin on a worker instead of this master, e.g. a detector that needs hardware this master lacks, or one only available on another platform. The worker installs and runs the plugin; you still configure it here as usual. Only compatible workers are offered.",
+    "local_only": "Installed from a file, runs only on this master",
+    "fallback": "Fallback",
+    "fallback_hint": "Run on this master while the worker is away",
+    "fallback_unavailable": "This master cannot run this plugin",
+    "fallback_no_worker": "Only with a worker assigned"
+  },
+  "page": {
+    "frame_link_hint": "Frames go over the network to {plugin} ({host}): {types}",
+    "no_workers": "No workers available",
+    "platform": "Platform",
+    "edit": "Edit worker",
+    "restart": "Restart worker",
+    "workloads": "Workloads",
+    "not_running": "Not running",
+    "connections_blocked": "Workers cannot connect: {error}. camera.ui keeps trying."
+  },
+  "pairing": {
+    "generate_code": "Generate pairing code",
+    "title": "Pair new worker",
+    "description": "Generate a pairing code and start the worker with it. Each code works for one worker. The internal message broker restarts briefly when the worker pairs.",
+    "code": "Pairing code",
+    "desktop_address": "Master address for a desktop app",
+    "desktop_address_hint": "A desktop app as worker takes this address and the pairing code.",
+    "expires": "Expires in {duration}, one-time use",
+    "snippet": "Worker configuration",
+    "snippet_hint": "Paste into the worker's camera.ui.yaml, then start it with \"cameraui --worker run\".",
+    "replaces": "Replaces",
+    "replaces_none": "New worker",
+    "replaces_hint": "Only needed when a device takes the place of an existing worker. The code then takes over that worker.",
+    "fingerprint": "Master fingerprint",
+    "fingerprint_hint": "The worker logs the same fingerprint when it pairs.",
+    "expired": "Expired, generate a new code"
+  },
+  "delete": {
+    "title": "Remove worker",
+    "confirm": "Remove \"{name}\"? It can no longer connect, and its cameras run on this machine again. The internal message broker restarts briefly."
+  },
+  "update": {
+    "needed": "Worker runs {version}, update it to match the server",
+    "available": "Update to v{version} available",
+    "action": "Update to {version}",
+    "action_short": "Update worker",
+    "running": "Updating, the worker restarts when it is done",
+    "failed": "Update failed: {error}",
+    "installing": "Installing the update",
+    "staged": "Update installed, restarting",
+    "restarting": "Restarting for the update",
+    "rolled_back": "The update to {version} was rolled back: {reason}",
+    "not_applied": "The update to {version} did not apply: {reason}"
+  },
+  "state": {
+    "expected": "Connecting",
+    "unreachable": "Not reachable",
+    "restarting": "Restarting",
+    "outdated": "Outdated",
+    "releasing": "Releasing",
+    "released": "Disabled",
+    "conflict": "Running twice"
+  },
+  "state_detail": {
+    "unreachable": "Not reachable since {time}",
+    "no_answers": "Answers do not arrive",
+    "offline": "Offline since {time}",
+    "outdated": "Outdated: v{version}, update needed",
+    "conflict": "{name} is running on two devices",
+    "moves_at": "From {time} its work runs elsewhere"
+  },
+  "workload": {
+    "provisioning": "Installing",
+    "spawning": "Starting",
+    "running": "Running",
+    "stopping": "Stopping",
+    "backoff": "Waiting to restart",
+    "stopped": "Stopped",
+    "failed": "Failed"
+  },
+  "move": {
+    "running": "Moving {name} to {host}",
+    "running_local": "Moving {name} to this master",
+    "title": {
+      "one": "Move plugin",
+      "other": "Move plugins"
+    },
+    "confirm": "Move {plugin} from {from} to {to}? Files it keeps on {from} stay there, such as downloaded models. On {to} it starts without them.",
+    "confirm_many": "Move these plugins? Files they keep on their current host stay there, such as downloaded models. On the new host they start without them.",
+    "item": "{plugin} from {from} to {to}",
+    "action": "Move"
+  },
+  "state_reason": {
+    "no_answers": "The worker is there, but answers do not arrive",
+    "not_answering": "Does not answer",
+    "not_connected": "Did not connect after camera.ui started",
+    "not_back": "Did not come back after a restart",
+    "updating": "Restarting for an update",
+    "stopped": "Was stopped",
+    "asleep": "Went to sleep"
+  }
+}

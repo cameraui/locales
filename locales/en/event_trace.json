@@ -1,0 +1,128 @@
+{
+  "view": {
+    "open": "Show detection trace",
+    "empty": "No trace stored for this event.",
+    "load_failed": "The trace could not be loaded.",
+    "frame_count": {
+      "one": "{loaded} of {count} frame loaded",
+      "other": "{loaded} of {count} frames loaded"
+    },
+    "jump_to_time": "Jump to a time",
+    "earlier_frames": "Earlier frames",
+    "loading_frames": "Loading frames from the recording…",
+    "download_bundle": "Download bundle",
+    "bundle_failed": "The support bundle could not be created",
+    "play_event": "Play the event",
+    "back_to_frame": "Back to the frame",
+    "play": "Play",
+    "objects": "Objects",
+    "motion_boxes": "Motion boxes",
+    "raw_detections": "Raw detections",
+    "camera_report": "Camera report",
+    "tracker_events": "Tracker events",
+    "detector_idle": "detector did not run",
+    "findings": "Notes",
+    "zones": "Zones at the time of the event",
+    "motion": "motion",
+    "raw": "raw",
+    "dropped": "dropped",
+    "last_sure": "last sure {value}",
+    "smaller_stream_hint": "This browser cannot decode the main stream, so pictures come from the smaller stream and are matched by time, not exactly.",
+    "smaller_stream": "Pictures from the smaller stream, matched by time",
+    "frame_missing": "No frame in the recording"
+  },
+  "reason": {
+    "camera_confirmed": "{label} #{id} · confirmed by the camera's own report",
+    "below_threshold": "{label} · under threshold {min}",
+    "plate_unsure": "{label} · read at {value}, needs {min}",
+    "plate_short": {
+      "one": "{label} · shorter than {count} character",
+      "other": "{label} · shorter than {count} characters"
+    },
+    "name_pending": {
+      "one": "{face} · read as {name}, {votes} of {count} read agrees, no name yet",
+      "other": "{face} · read as {name}, {votes} of {count} reads agree, no name yet"
+    },
+    "face_unmatched": "{face} · no match, {closest}",
+    "in_privacy_zone": "{label} · in privacy zone",
+    "outside_object_zones": "{label} · outside object zones",
+    "label_not_in_zone": "{label} · not allowed in {zones}",
+    "not_confirmed": "{label} · not confirmed yet",
+    "cut_off": "{label} · cut off by a zoom window",
+    "assist_empty": "Object assist found nothing, the camera report stays as it is",
+    "assist_missed": "{label} · reported by the camera, not found by object assist",
+    "assist_other_label": "{label} · the camera reported something else",
+    "tentative": "{label} #{id} · tentative, no segment yet",
+    "notifications_off": "notifications off",
+    "motion_only": "motion only, no notification",
+    "outside_alert_zones": "{labels} · outside alert zones"
+  },
+  "scope": {
+    "frame": "Frame",
+    "event": "Event"
+  },
+  "state": {
+    "tentative": "tentative",
+    "active": "active",
+    "stationary": "stationary",
+    "lost": "lost",
+    "departed": "departed",
+    "external": "camera AI",
+    "assist": "object assist"
+  },
+  "face": {
+    "title": "Face reads",
+    "no_match": "no match",
+    "closest": "closest {name} {score}",
+    "undecided": "{name} {score} or {runnerUp} {runnerUpScore}, too close to tell apart",
+    "votes": "{name} {votes} of {reads}",
+    "named": "named {name}",
+    "decided_by_camera": "camera AI, decides alone"
+  },
+  "status": {
+    "pending": "loading",
+    "exact": "exact",
+    "approx": "approx.",
+    "missing": "no frame"
+  },
+  "episode": {
+    "title": "Episode",
+    "open": "Show episode trace",
+    "empty": "This episode kept no trace.",
+    "picture_count": {
+      "one": "{count} picture for the model",
+      "other": "{count} pictures for the model"
+    },
+    "no_pictures": "No pictures were sent to the model.",
+    "candidates": "Candidates",
+    "connections": "Connections",
+    "curation": "Curation",
+    "cut": "Cut",
+    "property": "Property",
+    "pruned_count": {
+      "one": "{count} segment cut",
+      "other": "{count} segments cut"
+    },
+    "coherent": "coherent",
+    "not_coherent": "not coherent",
+    "call_failed": "call failed, all members kept",
+    "story_reused": "story taken over from the episode before",
+    "kept": "Kept",
+    "evidence": "Evidence",
+    "instructions": "Your instructions",
+    "observations": "Observations",
+    "response": "Response",
+    "attempt_count": {
+      "one": "{count} attempt",
+      "other": "{count} attempts"
+    },
+    "second_angle": "Second angle, not in the cut"
+  },
+  "dropped": {
+    "still": "never moved",
+    "prefilter": "no shared subject",
+    "unconnected": "not connected",
+    "other-visit": "other episode",
+    "curation": "rejected by curation"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "page": {
+    "edit": "Edit floor plan",
+    "saved": "Floor plan saved",
+    "lock": "Lock the plan",
+    "unlock": "Unlock the plan",
+    "note": "Note",
+    "note_hint": "What the plan cannot show. The AI reads this when it describes an event.",
+    "palette": "Add to the plan",
+    "north_hint": "Drag to set north.",
+    "north": "North at {angle}"
+  },
+  "camera": {
+    "blind_spots": "Blind spots",
+    "all_placed": "All cameras are placed",
+    "view": "View",
+    "remove": "Remove from plan",
+    "room_hint": "Drop the camera into a room and this follows along.",
+    "direction": "Direction ({angle})",
+    "field_of_view": "Field of view ({angle})",
+    "range": "Range ({value})"
+  },
+  "level": {
+    "empty": "No levels yet",
+    "label": "Level",
+    "add": "Add level",
+    "up": "One floor up",
+    "down": "One floor down",
+    "rename": "Rename level",
+    "remove": "Remove level",
+    "name_placeholder": "e.g. Ground floor",
+    "clear": "Clear this level",
+    "required": "Add a level first."
+  },
+  "room": {
+    "new": "New room",
+    "not_drawn": "This room is not on the plan yet.",
+    "belongs_to": "Belongs to",
+    "kind": "Kind",
+    "detached": "The rectangle stands alone now and became \"{name}\"",
+    "belongs_to_hint": "Several rectangles can form one room, an L-shaped yard for example.",
+    "part_count": {
+      "one": "Drawn as {count} rectangle.",
+      "other": "Drawn as {count} rectangles."
+    },
+    "size": "Size",
+    "none": "No room",
+    "delete": "Delete room",
+    "name": "Room name"
+  },
+  "conflict": {
+    "unsaved_title": "Unsaved changes",
+    "unsaved_message": "Your changes to the floor plan are not saved yet.",
+    "changed_elsewhere": "The floor plan was changed on another device",
+    "title": "Floor plan changed elsewhere",
+    "message": "Saving overwrites the other changes. Discard yours to load them instead.",
+    "rooms_message": "The rooms were changed on another device. Discard your changes to load them.",
+    "save_anyway": "Save anyway"
+  },
+  "connection": {
+    "title": "Connection",
+    "type": "Type",
+    "type_hint": "Rooms that only share a wall are not connected.",
+    "level_hint": "Between two levels the connection is always stairs.",
+    "width": "Width ({value})",
+    "width_hint": "Drag it along the wall, drag the dots to widen it.",
+    "remove": "Remove connection"
+  },
+  "connection_type": {
+    "door": "Door",
+    "opening": "Open passage",
+    "stairs": "Stairs"
+  },
+  "room_kind": {
+    "indoor": "Inside",
+    "outdoor": "Outside, on the property",
+    "public": "Outside world"
+  },
+  "room_kind_hint": {
+    "indoor": "A room in the building.",
+    "outdoor": "Part of the property, but out in the open.",
+    "public": "Street, sidewalk, a neighbor. People come from here without having been seen before. Draw a gate where they get in."
+  },
+  "sensor": {
+    "all_placed": "All sensors are placed",
+    "room_hint": "A camera's sensor stays in its camera's room.",
+    "camera_room_missing": "Draw the room of this sensor's camera first. A camera's sensor stays in its camera's room.",
+    "connection": "Belongs to passage",
+    "connection_hint": "A contact or a lock says something about this one door.",
+    "remove": "Remove sensor"
+  }
+}

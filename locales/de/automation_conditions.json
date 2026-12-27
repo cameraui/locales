@@ -1,0 +1,59 @@
+{
+  "sensor": {
+    "logic": "Verknüpfung",
+    "add": "Bedingung hinzufügen",
+    "logic_AND": "UND",
+    "logic_OR": "ODER",
+    "title": "Sensorstatus",
+    "description": "Aktuellen Status eines Sensors prüfen."
+  },
+  "if_else": {
+    "title": "Wenn / Sonst",
+    "description": "Verzweigt je nach Bedingung.",
+    "operator": "Operator",
+    "operator_equals": "gleich",
+    "operator_not_equals": "ungleich",
+    "operator_greater": "größer als",
+    "operator_less": "kleiner als",
+    "operator_greater_equal": "größer oder gleich",
+    "operator_less_equal": "kleiner oder gleich",
+    "operator_contains": "enthält",
+    "operator_startsWith": "beginnt mit",
+    "operator_endsWith": "endet mit"
+  },
+  "switch": {
+    "title": "Verzweigung",
+    "description": "Verzweigt nach mehreren Werten.",
+    "cases": "Fälle",
+    "cases_placeholder": "Fallwert hinzufügen",
+    "cases_hint": "Enter drücken, um einen Fall hinzuzufügen. Jeder Fall erzeugt einen eigenen Ausgang."
+  },
+  "time": {
+    "title": "Zeitraum",
+    "description": "Prüft, ob die aktuelle Uhrzeit in einem Bereich liegt.",
+    "hint": "Trifft zu, wenn die aktuelle Uhrzeit im Bereich liegt. Der Bereich darf über Mitternacht gehen, z. B. 22:00 bis 06:00.",
+    "start": "Startzeit",
+    "end": "Endzeit",
+    "days": "Tage",
+    "all_days": "Alle Tage",
+    "time_of_day": "Uhrzeit",
+    "sun_hint": "Sonnenzeiten nutzen den Standort unter Einstellungen → System."
+  },
+  "wait": {
+    "title": "Warten auf",
+    "description": "Pausiert, bis ein Sensorwert oder eine Erkennung kommt oder die Zeit abläuft.",
+    "for_sensor": "Sensorwert",
+    "for_detection": "Erkennung",
+    "detection_hint": "Nur eine neue Erkennung zählt, nicht die, die die Automation gestartet hat.",
+    "timeout": "Höchstens warten",
+    "timeout_hint": "Grüner Ausgang: ist eingetreten. Roter Ausgang: Zeit abgelaufen. Bis zu 24 Stunden."
+  },
+  "cooldown": {
+    "title": "Höchstens alle",
+    "description": "Lässt den Ablauf einmal pro Zeitraum durch, dazwischen nicht.",
+    "period": "Zeitraum",
+    "period_hint": "Grüner Ausgang beim ersten Lauf im Zeitraum, roter bei jedem weiteren.",
+    "key": "Getrennt nach",
+    "key_hint": "Optional. Mit {{event.cameraId}} hat jede Kamera ihren eigenen Zeitraum."
+  }
+}

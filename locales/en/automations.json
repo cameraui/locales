@@ -1,0 +1,203 @@
+{
+  "step": {
+    "upload_image": "Upload image",
+    "variable_name": "Variable name",
+    "variable": "Variable",
+    "variable_placeholder": "Select or type a variable",
+    "connected_to": "Connected to: {source}",
+    "not_connected": "Connect a node to see available variables.",
+    "suggested_values": "Suggested values:",
+    "detections": "Detect",
+    "detections_placeholder": "Any detection",
+    "sensor_properties": "Properties",
+    "mqtt_topic": "Topic",
+    "mqtt_payload": "Payload",
+    "confidence": "Confidence threshold",
+    "mqtt_recent_topics": "Recent topics",
+    "select_camera": "Select camera",
+    "select_plugin": "Select plugin",
+    "select_sensor": "Select sensor",
+    "all_cameras": "All cameras",
+    "cameras_hint": "Empty watches every camera, also ones you add later.",
+    "camera_of_event": "Camera of the event",
+    "variables": "Variables",
+    "alias": "Alias",
+    "alias_placeholder": "myNode",
+    "alias_hint": "Scope output variables with a prefix, e.g. cam1.plugin.result",
+    "repeat": "Repeat",
+    "repeat_count": "Iterations",
+    "repeat_concurrency": "Parallel calls per iteration",
+    "repeat_concurrency_hint": "Number of concurrent calls per iteration. Total = iterations × concurrency.",
+    "repeat_delay": "Delay between iterations",
+    "sensor_property": "Property",
+    "value_placeholder": "e.g. 0.8, true, person",
+    "value_state": "State",
+    "value_variable": "Use a variable",
+    "value_fixed": "Fixed value",
+    "value_variable_placeholder": "Insert a variable from below"
+  },
+  "blueprint": {
+    "title": "Import automation",
+    "import": "Import",
+    "intro": "Connect the references in this blueprint to your cameras, plugins and users. Check any pre-filled values.",
+    "no_inputs": "This blueprint has no references to connect. You can import it directly.",
+    "missing_plugins": "Missing required plugins: {plugins}. Install them before importing.",
+    "open_plugin_store": "Open plugin store",
+    "no_plugin_for_interface": "No installed plugin provides the \"{interface}\" interface.",
+    "select_recipients": "Select recipients",
+    "enter_target_id": "Enter target ID",
+    "import_file": "Import blueprint",
+    "imported": "Blueprint imported",
+    "invalid_file": "Invalid blueprint file",
+    "export": "Export blueprint",
+    "camera_number": "Camera {number}",
+    "sensor_number": "Sensor {number}",
+    "target_number": "Target {number}",
+    "recipients": "Notification recipients"
+  },
+  "store": {
+    "search": "Search community automations…",
+    "category": "Category",
+    "all_categories": "All categories",
+    "sort_by": "Sort by",
+    "featured": "Featured",
+    "empty": "No community automations available",
+    "needs": "Needs:",
+    "required_plugins": "Required plugins",
+    "missing_plugins_hint": "Some required plugins are not installed. Install them from the plugin store before importing.",
+    "required_inputs": "Required inputs",
+    "browse": "Browse community automations"
+  },
+  "page": {
+    "not_found": "Automation not found",
+    "select": "Select automations",
+    "create": "Create automation",
+    "requires_update": "This automation references a deleted camera, sensor or automation and was disabled. Edit the flow to fix it.",
+    "empty": "No automations yet",
+    "empty_hint": "Create one to react to cameras and sensors.",
+    "not_found_hint": "It may have been deleted.",
+    "search": "Search automations…",
+    "name_placeholder": "Automation name"
+  },
+  "input": {
+    "camera": {
+      "one": "{count} camera",
+      "other": "{count} cameras"
+    },
+    "plugin": {
+      "one": "{count} plugin",
+      "other": "{count} plugins"
+    },
+    "sensor": {
+      "one": "{count} sensor",
+      "other": "{count} sensors"
+    },
+    "notification-targets": "notifications",
+    "system-target": {
+      "one": "{count} target",
+      "other": "{count} targets"
+    },
+    "text": {
+      "one": "{count} value",
+      "other": "{count} values"
+    }
+  },
+  "category": {
+    "notification": "Notification",
+    "recording": "Recording",
+    "presence": "Presence",
+    "detection": "Detection",
+    "schedule": "Schedule",
+    "webhook": "Webhook",
+    "mqtt": "MQTT",
+    "scene": "Scene",
+    "utility": "Utility",
+    "other": "Other"
+  },
+  "editor": {
+    "triggers": "Triggers",
+    "conditions": "Conditions",
+    "utilities": "Utilities",
+    "saved": "Automation saved",
+    "save_failed": "Could not save the automation",
+    "triggered": "Automation triggered",
+    "trigger_failed": "Could not trigger the automation",
+    "run_shown": "Run from {time}",
+    "hide_run": "Hide run",
+    "unsaved_title": "Unsaved changes",
+    "unsaved_message": "You have unsaved changes. Do you want to discard them?",
+    "run": "Run",
+    "add_step": "Add step",
+    "lock": "Lock the flow",
+    "unlock": "Unlock the flow",
+    "clear_confirm": "Remove all nodes and connections?",
+    "nodes": "Nodes",
+    "configuration": "Configuration",
+    "empty": "Drag a node from the sidebar to get started",
+    "empty_mobile": "Tap the + button to add a node",
+    "no_node_selected": "Select a node to configure it",
+    "untitled": "Untitled automation",
+    "sensor_notification": "{sensor} notification",
+    "node": "Node"
+  },
+  "problem": {
+    "no_trigger": "The flow has no trigger.",
+    "unreachable": "This node is not connected to a trigger.",
+    "missing_fields": "Required settings are missing.",
+    "no_cases": "The switch has no cases.",
+    "invalid_cron": "The cron expression needs 5 fields.",
+    "invalid_variable_name": "Variable names may only contain letters, digits, underscores and dots.",
+    "reserved_variable_name": "{name} starts with a name camera.ui uses itself, pick another one.",
+    "automation_missing": "The selected automation no longer exists.",
+    "no_manual_trigger": "{name} has no manual trigger and cannot be run.",
+    "unknown_variable": "Unknown variable {name}."
+  },
+  "delete": {
+    "confirm_selected": {
+      "one": "Delete {count} selected automation?",
+      "other": "Delete {count} selected automations?"
+    },
+    "failed": {
+      "one": "{count} automation could not be deleted",
+      "other": "{count} automations could not be deleted"
+    },
+    "action": "Delete automation",
+    "confirm": "Delete this automation?"
+  },
+  "run": {
+    "empty": "No runs yet",
+    "success": "Success",
+    "completed": "Completed",
+    "skipped": "Skipped",
+    "restarted": "Restarted",
+    "stopped": "Stopped",
+    "warnings": "Warnings",
+    "running": "Running",
+    "show_in_editor": "Show in editor",
+    "last_run": "Last run: {time}"
+  },
+  "variable": {
+    "title": "Stored values",
+    "all_automations": "All automations",
+    "empty": "No stored values",
+    "empty_hint": "Values appear here when a \"Set variable\" step keeps them between runs.",
+    "expires": "Forgotten {when}",
+    "forget": "Forget"
+  },
+  "draft": {
+    "title": "Describe it",
+    "placeholder": "e.g. When the garage door is open for 10 minutes after sunset, send me a push",
+    "hint": "The assistant builds the steps. Check them before you save, Undo removes them.",
+    "create": "Build steps",
+    "failed": "The assistant could not build this automation.",
+    "added": "Steps added. Undo removes them."
+  },
+  "option": {
+    "suppress_duplicates": "Ignore repeated events",
+    "suppress_duplicates_hint": "Skip identical trigger events that fire in quick succession.",
+    "single_execution": "Wait for completion",
+    "single_execution_hint": "Block new triggers while the automation is still running.",
+    "restart_on_trigger": "Restart on new trigger",
+    "restart_on_trigger_hint": "A new trigger stops the running automation and starts it again."
+  }
+}

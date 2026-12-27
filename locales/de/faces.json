@@ -1,0 +1,110 @@
+{
+  "page": {
+    "known": "Bekannte Gesichter",
+    "unknown": "Unbekannte Gesichter",
+    "empty": "Noch keine Gesichter registriert",
+    "empty_hint": "Gesichter erscheinen hier, sobald eine Kamera mit Gesichtserkennung jemanden sieht.",
+    "unavailable": "Gesichter nicht verfügbar",
+    "known_empty": "Noch keine bekannten Gesichter registriert.",
+    "unknown_empty": "Keine unbekannten Gesichter erkannt.",
+    "unknown_deleted": "Alle unbekannten Gesichter gelöscht",
+    "select_pictures": "Bilder auswählen"
+  },
+  "person": {
+    "empty": "Noch keine Bilder.",
+    "picture_count": {
+      "one": "{count} Bild",
+      "other": "{count} Bilder"
+    },
+    "training_picture_count": {
+      "one": "{count} Trainingsbild",
+      "other": "{count} Trainingsbilder"
+    },
+    "few_pictures_hint": {
+      "one": "Empfohlen ist mindestens {count} Bild. Mit weniger wird diese Person oft nicht erkannt.",
+      "other": "Empfohlen sind mindestens {count} Bilder. Mit weniger wird diese Person oft nicht erkannt."
+    },
+    "delete": "Person löschen",
+    "delete_confirm": "Löscht {name} mit allen Bildern dieser Person.",
+    "name_placeholder": "Name eingeben",
+    "choose_name": "Name wählen oder eingeben",
+    "enter_name": "Name der Person eingeben",
+    "deleted": "Person gelöscht",
+    "picture_removed": "Trainingsbild entfernt"
+  },
+  "upload": {
+    "invalid_format": "Nimm ein JPEG-, PNG- oder WebP-Bild.",
+    "file_too_large": "Die Datei ist größer als {maxSize} MB.",
+    "title": "Gesicht hinzufügen",
+    "drop_hint": "Bild hierher ziehen oder klicken",
+    "action": "Registrieren",
+    "enrolled": "Gesicht registriert",
+    "picture": "Bild"
+  },
+  "assign": {
+    "action": "Zuordnen",
+    "filed_under": "Schon bei {names} hinterlegt.",
+    "filed_under_count": {
+      "one": "Schon bei {names} hinterlegt: {affected} von {count} Gesicht.",
+      "other": "Schon bei {names} hinterlegt: {affected} von {count} Gesichtern."
+    },
+    "partly_visible": "Dieses Gesicht ist nur teilweise sichtbar.",
+    "partly_visible_count": {
+      "one": "Nur teilweise sichtbar: {affected} von {count} Gesicht.",
+      "other": "Nur teilweise sichtbar: {affected} von {count} Gesichtern."
+    },
+    "assigned": "Gesicht zugeordnet",
+    "group_count": {
+      "one": "{count} Gesicht in Gruppe",
+      "other": "{count} Gesichter in Gruppe"
+    },
+    "group": "Gruppe zuordnen",
+    "ungrouped": "Ungruppiert",
+    "remove_from_group": "Aus Gruppe entfernen",
+    "ungrouped_hint": "Sichtungen, die noch zu keiner Gruppe passen."
+  },
+  "mark": {
+    "hint": "Markierte Bilder können die Erkennung verschlechtern. Tippe auf eine Markierung, um den Grund zu sehen.",
+    "harmful_count": {
+      "one": "{count} Bild kann die Erkennung verschlechtern",
+      "other": "{count} Bilder können die Erkennung verschlechtern"
+    },
+    "to_check_count": {
+      "one": "{count} zu prüfen",
+      "other": "{count} zu prüfen"
+    },
+    "filed_under": "Auch bei {names} hinterlegt, nur bei einer Person behalten",
+    "unclear": "Kein klares Gesicht, besser entfernen",
+    "unlike": "Die Erkennung kann es den anderen Bildern nicht zuordnen und nutzt es nicht",
+    "partly_visible": "Gesicht nur teilweise sichtbar, nur behalten, wenn bessere Bilder fehlen",
+    "same_as": "Doppelt vorhanden, ein Bild reicht"
+  },
+  "index": {
+    "rescan": "Bestehende Ereignisse erneut scannen",
+    "title": "Gesichter neu einbetten",
+    "description": "Bettet die hinterlegten Bilder für das aktuelle Erkennungsmodell neu ein. Bilder, die schon einen Vektor haben, werden übersprungen.",
+    "up_to_date": "Alle hinterlegten Bilder sind aktuell. Es musste nichts eingebettet werden.",
+    "running_hint": "Die hinterlegten Bilder werden eingebettet. Bis das durch ist, erkennt camera.ui nicht alles.",
+    "checking": "Hinterlegte Bilder werden geprüft…",
+    "progress": "{done}/{total} eingebettet",
+    "result": {
+      "one": "{done} von {count} Bild eingebettet.",
+      "other": "{done} von {count} Bildern eingebettet."
+    },
+    "skipped_hint": "Auf einzelnen Bildern von {names} findet das Modell kein Gesicht, die wurden entfernt. Über ihre anderen Bilder werden sie weiter erkannt.",
+    "unusable_hint": "Kein brauchbares Bild für {names}. Leg ein näheres nach, sonst bleiben sie unerkannt.",
+    "rescanned_count": {
+      "one": "{count} Gesicht in bestehenden Ereignissen aktualisiert",
+      "other": "{count} Gesichter in bestehenden Ereignissen aktualisiert"
+    },
+    "rescan_empty": "Keine neuen Übereinstimmungen gefunden"
+  },
+  "ignore": {
+    "action": "Ignorieren",
+    "group": "Gruppe ignorieren",
+    "title": "Ignorierte Gesichter",
+    "hint": "Diese Gesichter werden nicht mehr gesammelt. Zum Anzeigen wiederherstellen.",
+    "ignored": "Gesicht wird ignoriert",
+    "restored": "Gesicht wiederhergestellt"
+  }
+}

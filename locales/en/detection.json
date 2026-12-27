@@ -1,0 +1,69 @@
+{
+  "test": {
+    "no_sound": "No sound detected",
+    "action": "Detect",
+    "settings": "Interface configuration",
+    "nothing_detected": "Nothing detected in this image",
+    "no_settings": "No interface configuration available",
+    "query_placeholder": "Describe what you see…",
+    "no_vector": "No vector for this picture",
+    "find_similar": "Find people who look alike",
+    "picture_without_outline": "No outline for this picture",
+    "no_outline": "No outline",
+    "whole_picture": "Whole picture",
+    "embeddings": {
+      "one": "{count} embedding",
+      "other": "{count} embeddings"
+    },
+    "dimensions": {
+      "one": "{count} dimension",
+      "other": "{count} dimensions"
+    },
+    "score_match": "Match",
+    "score_possible": "Possible",
+    "score_no_match": "No match",
+    "picture_alt": "Test picture",
+    "video_unsupported": "This browser cannot play the video",
+    "audio_unsupported": "This browser cannot play the audio"
+  },
+  "file": {
+    "required_audio": "Audio required",
+    "too_large": "File too large",
+    "required_image": "Image required",
+    "only_one_audio": "Only one audio allowed",
+    "only_one_image": "Only one image allowed",
+    "only_one_video": "Only one video allowed",
+    "required_video": "Video required"
+  },
+  "drop": {
+    "audioDetection": "Drop or select audio to detect",
+    "clipDetection": "Drop or select image for semantic search",
+    "classifierDetection": "Drop or select image to classify",
+    "faceDetection": "Drop or select image to detect faces",
+    "faceRecognition": "Drop or select image to recognize a face",
+    "personEmbedding": "Drop or select a picture of one person",
+    "segmentation": "Drop or select image to outline its objects",
+    "licensePlateDetection": "Drop or select image to detect license plates",
+    "objectDetection": "Drop or select image to detect objects",
+    "motionDetection": "Drop or select video to detect motion"
+  },
+  "face": {
+    "landmark_confidence": "Landmark confidence {percent}",
+    "recognize": "Match",
+    "nobody_recognized": "Nobody recognized",
+    "none_found": "No face found in this image",
+    "needs_nvr": "Recognition needs the NVR plugin, it holds the enrolled people"
+  },
+  "tab": {
+    "motion_detection": "Motion detection",
+    "object_detection": "Object detection",
+    "audio_detection": "Audio detection",
+    "face_detection": "Face detection",
+    "face_recognition": "Face recognition",
+    "person_embedding": "Person Re-ID",
+    "segmentation": "Segmentation",
+    "license_plate_detection": "License plate detection",
+    "classifier_detection": "Image classification",
+    "clip_detection": "CLIP semantic search"
+  }
+}

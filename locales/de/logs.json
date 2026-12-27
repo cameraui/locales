@@ -1,0 +1,46 @@
+{
+  "level": {
+    "info": "Info",
+    "warn": "Warnung",
+    "error": "Fehler",
+    "debug": "Debug",
+    "log": "Log",
+    "fatal": "Schwerer Fehler",
+    "trace": "Trace"
+  },
+  "page": {
+    "clear_confirm": "Das Log leeren?",
+    "cleared": "Log geleert",
+    "beginning": "Anfang des Logs",
+    "jump_to_end": "Zum Ende springen",
+    "new_lines": {
+      "one": "{count} neue Zeile",
+      "other": "{count} neue Zeilen"
+    },
+    "gone_since": "Dieser Teil des Logs ist nicht mehr vorhanden, es beginnt am {time}.",
+    "gone": "Dieser Teil des Logs ist nicht mehr vorhanden.",
+    "not_found": "Log-Quelle nicht gefunden.",
+    "load_failed": "Das Log konnte nicht geladen werden",
+    "all_sources": "Alle"
+  },
+  "console": {
+    "export": "Exportieren / Teilen",
+    "source_logs": "Logs",
+    "empty": "Noch keine Log-Einträge",
+    "empty_hint": "Neue Einträge erscheinen hier, sobald sie eintreffen.",
+    "logging_off": "Protokollierung ist aus",
+    "logging_off_hint": "Starte sie mit dem Knopf unten rechts.",
+    "start": "Protokollierung starten",
+    "stop": "Protokollierung stoppen",
+    "copied": "Logs kopiert",
+    "cleared": "Logs geleert",
+    "levels": "Level"
+  },
+  "terminal": {
+    "new_tab": "Neuer Tab",
+    "tab_name": "Tab-Name",
+    "session_kept": "Sitzung läuft nach dem Verlassen weiter",
+    "session_not_kept": "Sitzung endet beim Verlassen",
+    "default_name": "Terminal {number}"
+  }
+}

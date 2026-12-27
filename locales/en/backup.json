@@ -1,0 +1,180 @@
+{
+  "restore": {
+    "undo_confirm": "This puts back the setup from before the last restore. Changes since then are lost.",
+    "undo": "Undo restore",
+    "running_title": "Restoring backup",
+    "confirm_title": "Restore this backup?",
+    "undo_title": "Undoing the restore",
+    "replaces_setup": "This replaces the current setup, recordings stay. You can undo it for 7 days.",
+    "title": "Restore backup",
+    "description": "Restores configuration, database and user accounts from a camera.ui backup. The recordings on this server stay, and you see what the backup holds before anything changes.",
+    "last_restore": "Last restore",
+    "waiting": "A backup is waiting to be confirmed.",
+    "running": "A restore is running.",
+    "missing_plugins": "Plugins from the backup that are missing",
+    "previous_setup": "The setup from before the last restore is kept until {date}.",
+    "from_server": "Or fetch the backup directly from another camera.ui server with its move code."
+  },
+  "move": {
+    "run_here_confirm": "camera.ui restarts and runs its cameras and plugins on this server again. If the new server took over already, turn one of them off.",
+    "cancel_confirm": "The move stops and camera.ui runs its cameras and plugins on this server again. The new server can no longer fetch the backup.",
+    "create_code": "Create move code",
+    "new_code": "New code",
+    "withdraw_code": "Withdraw",
+    "run_here": "Run here again",
+    "cancel": "Cancel move",
+    "receive_title": "Moving from another server",
+    "from_source": "From {source}",
+    "code": "Move code",
+    "code_hint": "Create it on the old server under Settings → Backup.",
+    "old_address": "Address of the old server",
+    "old_address_hint": "Only needed if the code does not find it.",
+    "fetch": "Fetch backup",
+    "code_offered": "This server offers a move code itself. Withdraw it to fetch a backup here.",
+    "moved_away": "This server moved to a new one. Its cameras and plugins are stopped here.",
+    "title": "Move this server",
+    "description": "Moves this server with all its settings to a new one. The new server fetches everything from here, then this server stops its cameras, plugins and workers.",
+    "code_instructions": "Enter this code on the new server, in the welcome screen or under Settings → Backup. It is valid until {time}.",
+    "code_hidden": "A move code is valid until {time}. It is shown only once, create a new one if you need it again.",
+    "taking_over": "The new server at {target} takes over. Cameras, plugins and workers are stopped here.",
+    "moved": "This server moved to {target} on {date}. Cameras, plugins and workers are stopped here."
+  },
+  "list": {
+    "delete_confirm": "Delete \"{filename}\"?",
+    "deleted": "Backup deleted",
+    "encrypted": "Encrypted",
+    "other_key": "Key of another server",
+    "not_encrypted": "Not encrypted",
+    "title": "Available backups",
+    "empty": "No backups yet",
+    "description": "The archives of the scheduled backups in the destination folder. Download, restore or remove one from its menu.",
+    "created": "Created",
+    "encryption": "Encryption"
+  },
+  "schedule": {
+    "saved": "Backup scheduler saved",
+    "saved_in": "Saved in {path}",
+    "title": "Backup scheduler",
+    "description": "Creates encrypted backups on a schedule and keeps only the newest archives. Like manual backups, they leave out your recordings.",
+    "enabled_hint": "Creates backups on the schedule below.",
+    "interval": "Frequency",
+    "interval_daily": "Daily",
+    "interval_weekly": "Weekly",
+    "interval_monthly": "Monthly",
+    "weekday": "Weekday",
+    "day_of_month": "Day of month",
+    "keep": "Keep backups",
+    "keep_hint": "Number of archives to keep. Older ones are deleted automatically.",
+    "destination": "Destination folder",
+    "destination_hint": "Absolute path on the server, a NAS mount for example. Leave empty for the default folder.",
+    "last_run": "Last run: {date}",
+    "last_run_failed": "Last run failed: {date}",
+    "never_run": "Not run yet"
+  },
+  "create": {
+    "created": "Backup created",
+    "title": "Create backup",
+    "description": "Backs up the camera.ui storage folder, encrypted with the backup key. Recordings and their event history are not included, copy the recordings folder yourself.",
+    "copying_databases": "Copying the databases…",
+    "packing": "Packing the backup…",
+    "interrupted": "The backup stopped because the server restarted.",
+    "last_backup": "Last backup",
+    "no_backup": "No backup yet",
+    "last_backup_hint": "When the last backup was created.",
+    "last_backup_ago": "Last backup {ago}"
+  },
+  "progress": {
+    "uploading": "Uploading backup…",
+    "checking": "Checking backup…",
+    "restoring": "Restoring…",
+    "restarting": "Restarting server…",
+    "installing_plugins": "Installing plugins…",
+    "starting": "Starting camera.ui…",
+    "keep_open": "Please don't close this window."
+  },
+  "move_progress": {
+    "connecting": "Connecting to the old server…",
+    "stopping": "The old server stops its cameras and plugins…",
+    "packing": "The old server packs its backup…",
+    "receiving": "Receiving the backup…",
+    "checking": "Checking backup…"
+  },
+  "summary": {
+    "version": "camera.ui {version} on {platform}",
+    "accounts": "Sign in with",
+    "notes": "Notes",
+    "setting_changed": "Set to {to} for this system, was {from}.",
+    "setting_dropped": "Not carried over, was {from}.",
+    "workers_stay": {
+      "one": "{count} worker of the old server stays with it.",
+      "other": "{count} workers of the old server stay with it."
+    },
+    "excluded_folders": "Folders not in the backup",
+    "excluded_folders_hint": "Copy them yourself if you need them here."
+  },
+  "mode": {
+    "title": "How should this server take over the backup?",
+    "suggested": "suggested",
+    "pair_again": "Apps and workers have to be paired again after this move.",
+    "old_server_running": "The old server still runs at {address}. Turn it off before the move, or choose Copy.",
+    "local_network_blocked": "camera.ui is not allowed to use the local network, so it could not check whether the old server still runs. Allow it under System Settings → Privacy & Security → Local Network.",
+    "old_server_unchecked": "camera.ui could not check whether the old server still runs. Turn it off before the move, or choose Copy."
+  },
+  "mode_name": {
+    "move": "Move",
+    "copy": "Copy"
+  },
+  "mode_hint": {
+    "move": "This server takes the place of the old one. Turn the old server off.",
+    "copy": "Both keep running, as two separate servers."
+  },
+  "result": {
+    "done": "Backup restored.",
+    "undone": "The setup from before the restore is back.",
+    "plugins_missing": "Backup restored. Some plugins could not be installed.",
+    "plugins_missing_hint": "You can retry them under Settings → Backup.",
+    "cloud_hint": "Sign this server in to cameraui.com under Settings → Remote access.",
+    "nvr_hint": "If the NVR has a license, connect it to cameraui.com again in its settings afterwards.",
+    "failed": "The backup could not be restored.",
+    "rolled_back": "camera.ui did not start with the backup. The previous setup is back.",
+    "unknown": "camera.ui is running again. Sign in to check the result."
+  },
+  "key": {
+    "required_title": "Backup key needed",
+    "required": "This backup is encrypted. Enter the backup key of the server it comes from.",
+    "wrong": "This key does not open the backup.",
+    "find_hint": "You find it on the old server under Settings → Backup, or in the key file you saved.",
+    "open_file": "Open key file",
+    "file_invalid": "This file has no backup key.",
+    "open_backup": "Open backup",
+    "title": "Backup key",
+    "description": "Downloaded and scheduled backups are encrypted with this key. Another server can only open them with it, so keep a copy in a safe place.",
+    "save_file": "Save key file",
+    "saved_on": "Saved on {date}.",
+    "not_saved_hint": "Keep the key outside this server, for example in a password manager.",
+    "reminder_title": "Keep your backup key",
+    "reminder": "Backups of this server are encrypted. If this server is lost, you need this key to open them on another one. Save it in a password manager or keep the key file.",
+    "confirm_saved": "I saved the key",
+    "file_text": "This key opens the encrypted backups of your camera.ui server. Keep it outside the server."
+  },
+  "plugin": {
+    "other_version": "Gets version {version}, {saved} does not run on this camera.ui.",
+    "unsupported": "Does not run on this system, its cameras keep their settings.",
+    "unavailable": "Cannot be installed.",
+    "stays_on_worker": "Keeps running on the worker {worker}.",
+    "left_on_worker": "Ran on the worker {worker}, which stays with the old server. Its data there does not come along.",
+    "not_in_backup": "Not in the backup. It stays installed but starts without its settings.",
+    "no_other_version": "No other version runs on this camera.ui."
+  },
+  "plugin_issue": {
+    "not-in-registry": "It is not in the plugin registry.",
+    "gone": "Version {version} is gone from the registry.",
+    "blocked": "Version {version} is blocked: {detail}",
+    "withdrawn": "Version {version} was withdrawn by its author.",
+    "needs-newer-server": "Version {version} needs a newer camera.ui.",
+    "built-for-older-server": "Version {version} was built for an older camera.ui.",
+    "engine": "Version {version} needs {engine} {required}.",
+    "platform": "It needs {platform}.",
+    "local": "It was installed from a file. Install it from the file again."
+  }
+}

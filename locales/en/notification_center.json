@@ -1,0 +1,107 @@
+{
+  "send": {
+    "title": "Notification template",
+    "subtitle": "Subtitle",
+    "severity": "Severity",
+    "tag": "Tag",
+    "image_url": "Image URL",
+    "data": "Data",
+    "data_key": "Key",
+    "add_field": "Add field",
+    "targets": "Targets",
+    "targets_hint": "Pick which devices receive this test. Leave empty to send to all registered devices.",
+    "all_devices": "All devices",
+    "no_devices": "No devices registered for this plugin",
+    "plugin_settings": "Plugin settings",
+    "send_test": "Send test",
+    "sent": "Test notification sent",
+    "test_title": "Test notification",
+    "test_body": "This is a test notification from camera.ui"
+  },
+  "send_severity": {
+    "info": "Info",
+    "warn": "Warning",
+    "error": "Error",
+    "critical": "Critical (bypasses quiet hours)"
+  },
+  "list": {
+    "clear_bell": "Clear the bell",
+    "mark_all_read": "Mark all as read",
+    "mark_read": "Mark as read",
+    "alarm": "Alarm",
+    "disabled": "Notifications are turned off",
+    "disabled_hint": "Turn them on to receive alerts here.",
+    "show_all": "Show all",
+    "app_update_title": "App update",
+    "app_update_body": "A new version of the camera.ui app is available",
+    "settings": "Notification settings",
+    "search": "Search notifications",
+    "select": "Select notifications",
+    "mark_selected_read": "Mark selected as read",
+    "delete_all": "Delete all",
+    "delete_all_confirm": "Delete all notifications?",
+    "empty": "No notifications",
+    "empty_hint": "Notifications from your cameras and plugins show up here.",
+    "no_matches_hint": "Change the filter or the search.",
+    "mark_unread": "Mark as unread",
+    "reported_once": "Once at {time}",
+    "reported_repeatedly": {
+      "one": "{count} time, last at {time}",
+      "other": "{count} times, last at {time}"
+    },
+    "other_messages": {
+      "one": "{count} other message",
+      "other": "{count} other messages"
+    },
+    "more_of_series": {
+      "one": "+{count} more",
+      "other": "+{count} more"
+    },
+    "new_count": {
+      "one": "{count} new",
+      "other": "{count} new"
+    }
+  },
+  "detail": {
+    "show_in_list": "Show in notifications",
+    "recording": "Recording",
+    "live_view": "Live view",
+    "open_log": "Open log",
+    "messages": "Messages",
+    "source": "Source",
+    "received": "Received",
+    "first_seen": "First seen",
+    "last_seen": "Last seen",
+    "occurrences": "Occurrences"
+  },
+  "prompt": {
+    "message_once": "The plugin {source} reported this at {date}: \"{message}\". Look at its log from that time and tell me what it means and what I can do about it.",
+    "message_repeated": {
+      "one": "The plugin {source} reported this {count} time between {first} and {last}: \"{message}\". Look at its log from that time and tell me what it means and what I can do about it.",
+      "other": "The plugin {source} reported this {count} times between {first} and {last}: \"{message}\". Look at its log from that time and tell me what it means and what I can do about it."
+    },
+    "camera_message_once": "The plugin {source} reported this for the camera {camera} at {date}: \"{message}\". Look at the camera's log from that time and tell me what it means and what I can do about it.",
+    "camera_message_repeated": {
+      "one": "The plugin {source} reported this {count} time for the camera {camera} between {first} and {last}: \"{message}\". Look at the camera's log from that time and tell me what it means and what I can do about it.",
+      "other": "The plugin {source} reported this {count} times for the camera {camera} between {first} and {last}: \"{message}\". Look at the camera's log from that time and tell me what it means and what I can do about it."
+    },
+    "messages": "The plugin {source} reported these messages between {first} and {last}:\n{messages}\nLook at its log from that time and tell me what they mean and what I can do about them.",
+    "camera_messages": "The plugin {source} reported these messages for the camera {camera} between {first} and {last}:\n{messages}\nLook at the camera's log from that time and tell me what they mean and what I can do about them.",
+    "line_once": "- \"{text}\", once",
+    "line_repeated": {
+      "one": "- \"{text}\", {count} time",
+      "other": "- \"{text}\", {count} times"
+    },
+    "notification": "I got this notification from {source} ({time}): \"{text}\". What does it mean, and is there anything I should do?"
+  },
+  "filter": {
+    "all": "All",
+    "unread": "Unread",
+    "problems": "Warnings and errors",
+    "cameras": "Cameras",
+    "plugins": "Plugins",
+    "system": "System",
+    "automations": "Automations",
+    "sensors": "Sensors"
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "time": {
+    "ago": "vor {time}",
+    "hours_minutes": "{hours} Std. {minutes} Min.",
+    "minutes": "{minutes} Min.",
+    "seconds": {
+      "one": "{count} Sekunde",
+      "other": "{count} Sekunden"
+    },
+    "earlier": "FRÜHER",
+    "earlier_this_week": "Früher in dieser Woche",
+    "just_now": "GERADE EBEN",
+    "now": "JETZT",
+    "yesterday_at": "Gestern {time}"
+  },
+  "home": {
+    "more_offline": "{camera} und {count} weitere offline",
+    "camera_offline": "{camera} offline",
+    "events": {
+      "one": "{count} Ereignis",
+      "other": "{count} Ereignisse"
+    },
+    "cameras_of": "{count} von {total} Kameras",
+    "online_of": "{count} von {total} online",
+    "persons": {
+      "one": "{count} Person",
+      "other": "{count} Personen"
+    },
+    "recording": {
+      "one": "{count} zeichnet auf",
+      "other": "{count} zeichnen auf"
+    },
+    "vehicles": {
+      "one": "{count} Fahrzeug",
+      "other": "{count} Fahrzeuge"
+    },
+    "attention": "ACHTUNG",
+    "all_quiet": "Alles ruhig.",
+    "camera_back": "Kamera wieder online",
+    "all_normal": "Alles sieht normal aus.",
+    "notice": "HINWEIS",
+    "no_activity": "Keine Aktivität seit {time}.",
+    "recent_activity": "LETZTE AKTIVITÄT",
+    "resolved": "BEHOBEN",
+    "watch": "Ansehen",
+    "happening_now": "läuft gerade"
+  },
+  "update": {
+    "server_too_old": "{server} läuft mit einer älteren Version, als diese App unterstützt.",
+    "or_newer": "{version} oder neuer",
+    "other_server": "Anderer Server",
+    "description": "Aktualisiere camera.ui und versuch es noch einmal.",
+    "title": "Update nötig"
+  },
+  "player": {
+    "lost": "{duration} verloren",
+    "position": "{count} VON {total}",
+    "quality_lost": "Speicher zu langsam, ohne Qualität {qualities}",
+    "live": "LIVE",
+    "no_recording": "Keine Aufnahme zu dieser Zeit",
+    "playback": "WIEDERGABE",
+    "again": "Nochmal abspielen",
+    "exit": "Zum Beenden Menü drücken",
+    "requested": "Aufnahme auf Anfrage in Qualität {qualities}",
+    "quality_missing": "Aufnahme ohne Qualität {qualities}",
+    "by_automation": "durch Automation {automation}",
+    "locked": "gesperrt"
+  },
+  "sensors": {
+    "in_use": "{state} · In Benutzung",
+    "waiting": "{state} · wartet auf das Gerät",
+    "privacy_failed": "Privatsphäre-Modus konnte nicht umgeschaltet werden",
+    "loading": "Sensoren werden geladen",
+    "modes": "Modi",
+    "empty": "Keine Sensoren",
+    "privacy": "PRIVATSPHÄRE",
+    "power": "Ein/Aus",
+    "security_off": "Aus"
+  },
+  "events": {
+    "more": "{count}+ Ereignisse",
+    "all_sounds": "Alle Geräusche",
+    "animals": "Tiere",
+    "any_color": "Jede Farbe",
+    "any_type": "Jeder Typ",
+    "and_episodes": "Ereignisse und Episoden",
+    "load_failed": "Ereignisse konnten nicht geladen werden",
+    "favorites": "Favoriten",
+    "filter_count": "Filter · {count}",
+    "loading": "Ereignisse werden geladen",
+    "empty": "Keine Ereignisse",
+    "no_matches": "Keine Ereignisse passen zum Filter",
+    "persons": "Personen",
+    "vehicle_color": "Fahrzeugfarbe",
+    "vehicle_type": "Fahrzeugtyp"
+  },
+  "sign_in": {
+    "address_example": "192.168.1.10 oder https://cam.example.com",
+    "add_server": "Server hinzufügen",
+    "choose_server": "Server auswählen",
+    "manual": "Manuell verbinden",
+    "welcome": "Verbinde dieses Apple TV mit deinem camera.ui Server, um deine Kameras live zu sehen.",
+    "unreachable": "{server} ist nicht erreichbar.",
+    "token_description": "Erstell in camera.ui unter Einstellungen, Konto, API-Tokens ein Token und gib es hier ein.",
+    "address_invalid": "Gib eine gültige Serveradresse ein.",
+    "code_description": "Gib den Code aus deiner Authenticator-App ein oder einen deiner Backup-Codes.",
+    "found": "In deinem Netzwerk gefunden",
+    "address_description": "IP oder Hostname in deinem Netzwerk, oder die volle Adresse eines entfernten Servers.",
+    "code_invalid": "Ungültiger Code.",
+    "address": "Serveradresse",
+    "server_error": "Server meldet Fehler {status}",
+    "title": "Bei {server} anmelden",
+    "with_token": "Mit API-Token anmelden",
+    "with_token_instead": "Stattdessen mit API-Token anmelden",
+    "token_rejected": "Der Server hat dieses Token abgelehnt.",
+    "code": "Zwei-Faktor-Code",
+    "verify": "Bestätigen"
+  },
+  "settings": {
+    "app_version": "App-Version",
+    "open_at_launch": "Beim Start öffnen",
+    "reconnecting": "Verbindet neu",
+    "server_picker": "Serverauswahl",
+    "server_version": "Serverversion",
+    "signed_out": "Abgemeldet",
+    "this_server": "Dieser Server",
+    "not_allowed": "nicht erlaubt",
+    "not_installed": "nicht installiert",
+    "signed_out_short": "abgemeldet"
+  },
+  "layout": {
+    "custom": "Eigenes",
+    "edit": "Layout bearbeiten",
+    "hold_to_move": "Zum Bewegen gedrückt halten",
+    "narrower": "Schmaler",
+    "no_camera": "Keine Kamera",
+    "no_cameras": "Keine Kameras",
+    "shorter": "Niedriger",
+    "tile": "KACHEL",
+    "taller": "Höher",
+    "wider": "Breiter"
+  },
+  "top_shelf": {
+    "description": "Ereignisse dieser Kameras erscheinen im Top Shelf.",
+    "name": "Top Shelf",
+    "title": "Neueste Ereignisse"
+  },
+  "picture": {
+    "fill": "Randlos",
+    "low_quality": "Hier niedrige Qualität",
+    "mid_quality": "Hier mittlere Qualität",
+    "no_signal": "Kein Signal",
+    "whole": "Ganzes Bild",
+    "connecting": "verbindet",
+    "loading": "lädt",
+    "no_signal_for": "seit {duration} kein Signal",
+    "reconnecting": "verbindet neu"
+  },
+  "permission": {
+    "local_network": "camera.ui sucht in deinem lokalen Netzwerk nach camera.ui-Servern.",
+    "microphone": "camera.ui nutzt ein verbundenes iPhone als Mikrofon, um über deine Kamera zu sprechen."
+  }
+}

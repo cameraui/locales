@@ -1,0 +1,95 @@
+{
+  "editor": {
+    "hint": "Drag to draw a box, tap a box or its label to edit it, double tap to zoom. Label everything you see, parked and cut-off vehicles too.",
+    "correct_hint": "Correct or remove wrong boxes and verify anyway, a person on a poster or screen is not a person. Verify with no boxes to mark a false alarm.",
+    "plate_text": "Plate text",
+    "show_previous_boxes": "Show boxes of this camera's previous picture",
+    "hide_boxes": "Hide boxes",
+    "show_boxes": "Show boxes",
+    "take_box": "Take over",
+    "take_suggestion": "Add unsure detection",
+    "verify": "Verify",
+    "remove_box": "Remove box",
+    "picture_removed": "This picture was removed in the meantime."
+  },
+  "shortcut": {
+    "select_next": "Select next box",
+    "move": "Move box",
+    "resize": "Resize box",
+    "change_label": "Cycle label",
+    "delete": "Delete box",
+    "deselect": "Deselect",
+    "verify": "Verify & next",
+    "navigate": "Previous / next picture (no selection)",
+    "previous_boxes": "Boxes of this camera's previous picture",
+    "take_previous_boxes": "Take over all of them",
+    "toggle_boxes": "Hide or show all boxes"
+  },
+  "submission": {
+    "empty": "No contributions yet. Pictures you submit stay listed here.",
+    "load_failed": "Contributions could not be loaded. Check the cloud connection.",
+    "in_training": "In training",
+    "delete": "Delete contribution",
+    "count": {
+      "one": "{count} contribution",
+      "other": "{count} contributions"
+    },
+    "all_servers": "All servers",
+    "this_server": "{name} (this server)",
+    "removed_servers": "Removed servers",
+    "removed_server": "Removed server",
+    "title": "My contributions"
+  },
+  "page": {
+    "empty": "No training candidates yet",
+    "empty_hint": "Pictures with detections collect here. If you submit some, they help train the next models. Nothing is uploaded on its own.",
+    "no_matches_hint": "Change the search or the filter.",
+    "search": "Search by camera…",
+    "select": "Select candidates",
+    "delete_selected": "Delete selected candidates",
+    "delete_selected_confirm": {
+      "one": "Delete {count} candidate?",
+      "other": "Delete {count} candidates?"
+    },
+    "deleted": {
+      "one": "{count} candidate deleted",
+      "other": "{count} candidates deleted"
+    },
+    "hint": "Help improve detection: open a picture, correct its boxes, verify it and submit it at the bottom right. It's voluntary, nothing is uploaded on its own."
+  },
+  "status": {
+    "all": "All",
+    "new": "New",
+    "verified": "Verified"
+  },
+  "submit": {
+    "action": "Submit",
+    "selected": "Submit selected to the community pool",
+    "ready": {
+      "one": "Submit {count} verified picture",
+      "other": "Submit {count} verified pictures"
+    },
+    "verify_first": "Verify pictures first",
+    "progress": "Uploading {done} of {total}…",
+    "failed_count": {
+      "one": "{count} failed",
+      "other": "{count} failed"
+    },
+    "queued": "Queued",
+    "uploading": "Uploading",
+    "failed": "Upload failed",
+    "confirm": {
+      "one": "Submit {count} verified picture to the community training pool? Pictures and boxes are tied to your cameraui.com account and can be deleted again at any time.",
+      "other": "Submit {count} verified pictures to the community training pool? Pictures and boxes are tied to your cameraui.com account and can be deleted again at any time."
+    },
+    "submitted": {
+      "one": "{count} picture submitted",
+      "other": "{count} pictures submitted"
+    }
+  },
+  "collect": {
+    "title": "Collection",
+    "enabled": "Collect candidates",
+    "enabled_hint": "Saves pictures with detections so you can label them."
+  }
+}

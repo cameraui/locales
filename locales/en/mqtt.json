@@ -1,0 +1,51 @@
+{
+  "connection": {
+    "test_succeeded": "Connected to the MQTT broker",
+    "test_failed": "Connection failed: {message}",
+    "host": "Host",
+    "client_id": "Client ID",
+    "topic_prefix": "Topic prefix",
+    "topic_prefix_hint": "All camera.ui topics start with this prefix.",
+    "verify_certificate": "Verify server certificate",
+    "verify_certificate_hint": "Turn this off only for brokers with a self-signed certificate.",
+    "ca_certificate": "CA certificate (PEM)",
+    "client_certificate": "Client certificate (PEM)",
+    "client_key": "Client key (PEM)"
+  },
+  "broker": {
+    "title": "MQTT broker",
+    "description": "Connects camera.ui to an MQTT broker, the built-in one or one you already run. Home Assistant picks up cameras and sensors through discovery.",
+    "status_hint": "Whether camera.ui is connected to the MQTT broker right now.",
+    "enabled_hint": "Sends camera.ui events, camera and sensor states to your MQTT broker.",
+    "external": "External broker",
+    "embedded": "Built-in broker"
+  },
+  "state": {
+    "connected": "Connected",
+    "connecting": "Connecting…",
+    "reconnecting": "Reconnecting…",
+    "disabled": "Disabled",
+    "error": "Error"
+  },
+  "embedded": {
+    "description": "camera.ui runs its own MQTT broker. Connect your MQTT devices with the address and the login below.",
+    "address": "Broker address",
+    "address_hint": "Enter this address and the login in your MQTT devices.",
+    "running": "Built-in broker running on port {port}",
+    "running_with_tls": "Built-in broker running on ports {port} and {tlsPort} (TLS)",
+    "tls_failed": "TLS port could not be opened: {message}",
+    "tls": "TLS",
+    "tls_hint": "Encrypted connections on a second port.",
+    "tls_port": "TLS port",
+    "unencrypted": "Unencrypted from the network",
+    "unencrypted_hint": "Turn this off once all your devices use TLS.",
+    "tls_address": "Broker address (TLS)",
+    "tls_address_hint": "Devices need the camera.ui certificate from Settings → System."
+  },
+  "home_assistant": {
+    "discovery": "Home Assistant discovery",
+    "discovery_hint": "Creates the devices and entities in Home Assistant on their own.",
+    "prefix": "Discovery prefix",
+    "prefix_hint": "Has to match the discovery prefix set in Home Assistant (default: homeassistant)."
+  }
+}

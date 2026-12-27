@@ -1,0 +1,55 @@
+{
+  "page": {
+    "fine_scrubbing": "Fine scrubbing",
+    "from_to": "{from} to {to}",
+    "since": "since {time}",
+    "jump_to_event": "Jump to event",
+    "choose_date": "Choose date",
+    "jump": "Jump",
+    "views": "Views",
+    "trim_start": "Start: {time}",
+    "trim_end": "End: {time}"
+  },
+  "notice": {
+    "camera_offline": "No recording",
+    "storage_paused": "Recording paused",
+    "recording_error": "Recording failed",
+    "recording_lost": "Recording lost",
+    "privacy_mode": "Privacy mode",
+    "recorded_elsewhere": "On another host",
+    "mixed": "Disruption"
+  },
+  "quality": {
+    "high": "High",
+    "mid": "Mid",
+    "low": "Low"
+  },
+  "notice_text": {
+    "plugin_started": "NVR plugin started",
+    "storage_missing": "Storage path missing, recording to the default folder",
+    "camera_offline": "Camera offline, no recording",
+    "server_offline": "No recording, camera.ui not reachable",
+    "quality_missing": "Recording without quality: {qualities}",
+    "storage_full": "Storage full, recording paused",
+    "storage_unreachable": "Storage path not reachable, recording paused",
+    "lost": "Disk too slow, no recording",
+    "quality_lost": "Disk too slow, without quality: {qualities}",
+    "lost_duration": "Disk too slow, {duration} not recorded",
+    "recorded_on_worker": "Recorded on worker {worker}, not shown here",
+    "recorded_on_server": "Recorded on the camera.ui server, not shown here",
+    "requested": "Recording on request ({qualities})",
+    "requested_automation": "Recording on request ({qualities}), started by automation {automation}",
+    "requested_locked": "Recording on request ({qualities}), locked",
+    "recording_error": "Recording failed: {error}",
+    "quality_lost_duration": "Disk too slow, {duration} without quality: {qualities}",
+    "requested_automation_locked": "Recording on request ({qualities}), started by automation {automation}, locked"
+  },
+  "filter": {
+    "title": "Filter",
+    "by_zone": "Filter by zone",
+    "by_zone_hint": "Mark areas on the camera picture.",
+    "matches_only": "Matches only",
+    "scope_camera": "Shown camera only",
+    "scope_all": "All cameras in view"
+  }
+}

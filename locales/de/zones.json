@@ -1,0 +1,81 @@
+{
+  "editor": {
+    "labels": "Labels",
+    "new": "Neu",
+    "hint": "Ohne Zonen zählt das gesamte Bild. Bewegungs- und Objektzonen beschränken, wo Erkennungen zählen, Alarmzonen entscheiden, was dich benachrichtigt, Privatzonen verdecken einen Bereich, und Linien melden Objekte, die sie überqueren.",
+    "empty": "Noch keine Zonen oder Linien an dieser Kamera.",
+    "delete_confirm": "Diesen Eintrag löschen?",
+    "edit": "Zonen bearbeiten",
+    "color": "Farbe",
+    "delete_line": "Linie löschen",
+    "delete_zone": "Zone löschen",
+    "updated": "Zone aktualisiert",
+    "incomplete": "Diese Zonen brauchen mindestens 3 Punkte: {zones}"
+  },
+  "entry": {
+    "motion": "Bewegungszone",
+    "object": "Objektzone",
+    "privacy": "Privatzone",
+    "alert": "Alarmzone",
+    "line": "Linienüberquerung"
+  },
+  "kind": {
+    "motion": "Bewegung",
+    "object": "Objekt",
+    "alert": "Alarm"
+  },
+  "object": {
+    "base_labels": "Basis",
+    "labels_hint": "Nur die gewählten Typen zählen in dieser Zone. Wähle keinen, dann zählt hier jeder Typ. Gesichter und Kennzeichen entscheiden, ob das, was hier zählt, auch einen Namen bekommt.",
+    "identification": "Identifizierung",
+    "recognize_faces": "Gesichter erkennen",
+    "read_plates": "Kennzeichen lesen",
+    "match_hint": "Legt fest, wann ein Objekt für diese Zone zählt. \"Berührt\" zählt es, sobald ein Teil hineinreicht, \"ganz drin\" erst, wenn die ganze Box in der Zone liegt."
+  },
+  "tab": {
+    "motion_hint": "Bewegungszonen legen fest, wo Bewegung zählt. Ohne eine zählt das ganze Bild.",
+    "object_hint": "Objektzonen sagen, welche Typen wo zählen. Ohne Zone zählt jeder Typ überall. Mit Zone zählt ein Typ nur in einer Zone, die ihn listet, und eine Zone ohne Typen zählt jeden Typ.",
+    "alert_hint": "Alarmzonen entscheiden, was dich benachrichtigt, an Erkennung und Aufnahme ändern sie nichts. Ohne Zone meldet jeder erkannte Typ. Mit Zone melden nur die hier gewählten Typen, und nur aus der Zone heraus.",
+    "privacy_hint": "Privatzonen sind die Bereiche, die camera.ui verdeckt. Ohne eine wird nichts verdeckt. In einer werden Live-Bild, Aufnahme und Bilder verdeckt, und Erkennungen verworfen, sofern du sie nicht behältst.",
+    "lines_hint": "Eine Linie meldet Objekte, die sie in der gewählten Richtung überqueren. Ohne eine wird nichts gemeldet. Eine Linie filtert die Erkennung nie.",
+    "motion": "Bewegung",
+    "object": "Objekte",
+    "alert": "Alarme",
+    "privacy": "Privat",
+    "lines": "Linien"
+  },
+  "alert": {
+    "labels_hint": "Die gewählten Typen melden nur, solange sie in dieser Zone sind. Wähle keinen, dann meldet hier jeder Typ.",
+    "attributes": "Wer oder was genau",
+    "faces_hint": "Nichts ausgewählt heißt, jedes Gesicht meldet. Wähle Personen, um es einzugrenzen, \"Unbekannt\" deckt alle ab, die die Erkennung nicht benennen kann.",
+    "faces_known": "Jedes bekannte Gesicht",
+    "faces_unknown": "Unbekannte Gesichter",
+    "plates": "Kennzeichen",
+    "plates_hint": "Nichts eingetragen heißt, jedes Kennzeichen meldet. Trage Kennzeichen ein, um es einzugrenzen.",
+    "plates_placeholder": "Kennzeichen eingeben und Enter drücken",
+    "conflict": "Diese Kamera erkennt {labels} nicht, diese Typen melden also nie. Nimm sie in eine Objektzone auf oder entferne sie hier.",
+    "match_hint": "Legt fest, wann ein Objekt weit genug drin ist, um zu benachrichtigen. \"Steht in\" nimmt den Bodenpunkt, wer also mit dem Körper über die Zone ragt, aber mit den Füßen daneben steht, löst nichts aus. \"Berührt\" ist am lockersten, \"ganz drin\" am strengsten."
+  },
+  "line": {
+    "labels_hint": "Nur die gewählten Typen lösen diese Linie aus. Wähle keinen, dann löst jeder Typ sie aus.",
+    "direction": "Überquerungsrichtung",
+    "direction_hint": "In welche Richtung ein Objekt die Linie überqueren muss, damit es gemeldet wird. Beide Richtungen meldet jede Überquerung, die Einbahn-Einstellungen nur diese eine.",
+    "direction_both": "A ↔ B, beide Richtungen"
+  },
+  "match": {
+    "title": "Gilt als drin, wenn",
+    "anchor": "Das Objekt in der Zone steht",
+    "intersect": "Das Objekt die Zone berührt",
+    "contain": "Das Objekt ganz drin ist"
+  },
+  "privacy": {
+    "detections": "Erkennungen darin",
+    "detections_hint": "Was mit Objekten passiert, die in dieser Zone gefunden werden. Verworfen heißt, sie werden nie zu einem Ereignis. Zählen weiter heißt, sie werden normal erkannt und nur das Bild wird abgedeckt.",
+    "detections_dropped": "Werden verworfen",
+    "detections_kept": "Zählen weiter",
+    "fallback": "Wenn ein Bild nicht verdeckt werden kann",
+    "fallback_send": "Trotzdem senden",
+    "fallback_drop": "Kein Bild senden",
+    "fallback_hint": "Manche Kameraformate lassen sich nicht maskieren. Entweder kommt das Bild unverdeckt an und du löschst es, oder es gibt für den Moment kein Bild."
+  }
+}

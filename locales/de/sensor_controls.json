@@ -1,0 +1,102 @@
+{
+  "tile": {
+    "more_options": {
+      "one": "{count} weitere",
+      "other": "{count} weitere"
+    },
+    "remove_from_image": "Vom Bild entfernen",
+    "toggle": "Ein- oder ausschalten",
+    "target": "Ziel",
+    "show_live": "Live zeigen",
+    "show_snapshot": "Snapshot zeigen",
+    "controls": "Steuerung"
+  },
+  "lock": {
+    "more_locks": {
+      "one": "{count} weiteres Schloss",
+      "other": "{count} weitere Schlösser"
+    },
+    "hold_to_unlock": "Zum Entriegeln halten",
+    "tap_to_lock": "Zum Verriegeln tippen",
+    "lock": "Verriegeln",
+    "unlock": "Entriegeln"
+  },
+  "doorbell": {
+    "ring": "Klingeln"
+  },
+  "cover": {
+    "open": "Öffnen",
+    "close": "Schließen",
+    "slats": "Lamellen",
+    "stop": "Stoppen",
+    "hold_to_open": "Zum Öffnen halten",
+    "tap_to_close": "Zum Schließen tippen"
+  },
+  "valve": {
+    "open": "Öffnen",
+    "close": "Schließen",
+    "hold_to_open": "Zum Öffnen halten"
+  },
+  "thermostat": {
+    "colder": "Kälter",
+    "warmer": "Wärmer"
+  },
+  "humidifier": {
+    "drier": "Trockener",
+    "more_humid": "Feuchter"
+  },
+  "chime": {
+    "play": "Abspielen",
+    "stop": "Stoppen"
+  },
+  "display": {
+    "message": "Nachricht",
+    "show": "Anzeigen",
+    "clear": "Leeren",
+    "until_cleared": "Bis zum Leeren"
+  },
+  "securitySystem": {
+    "disarm": "Deaktivieren",
+    "hold_to_disarm": "Zum Deaktivieren halten"
+  },
+  "siren": {
+    "hold_to_sound": "Zum Auslösen halten",
+    "tap_to_silence": "Zum Ausschalten tippen",
+    "sound": "Auslösen",
+    "silence": "Ausschalten",
+    "silence_short": "Aus"
+  },
+  "result": {
+    "waiting": "wartet auf das Gerät",
+    "failed": "Gerät meldet einen Fehler",
+    "unconfirmed": "Nicht übernommen"
+  },
+  "light": {
+    "warm": "Warm",
+    "neutral": "Neutral",
+    "cool": "Kalt"
+  },
+  "scene": {
+    "run": "Ausführen"
+  },
+  "vacuum": {
+    "start": "Starten",
+    "pause": "Pausieren",
+    "stop": "Stoppen",
+    "dock": "Zur Station",
+    "locate": "Orten",
+    "spot": "Punktreinigung"
+  },
+  "lawnMower": {
+    "start": "Starten",
+    "pause": "Pausieren",
+    "dock": "Zur Station"
+  },
+  "mediaPlayer": {
+    "play": "Abspielen",
+    "pause": "Pausieren",
+    "stop": "Stoppen",
+    "next": "Weiter",
+    "previous": "Zurück"
+  }
+}

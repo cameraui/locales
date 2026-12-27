@@ -1,0 +1,310 @@
+{
+  "outlet": {
+    "in_use": "In Benutzung",
+    "on": "An",
+    "off": "Aus"
+  },
+  "thermostat": {
+    "heating_to": "Heizt auf {value}",
+    "cooling_to": "Kühlt auf {value}",
+    "keeping": "Hält {value}",
+    "humidity": "Feuchte {value}",
+    "off": "Aus",
+    "heat": "Heizen",
+    "cool": "Kühlen",
+    "heat_cool": "Heizen und Kühlen",
+    "auto": "Automatisch",
+    "dry": "Entfeuchten",
+    "fan_only": "Nur Lüfter",
+    "idle": "Leerlauf",
+    "heating": "Heizt",
+    "cooling": "Kühlt",
+    "drying": "Entfeuchtet",
+    "fan": "Lüftet",
+    "preheating": "Heizt vor",
+    "defrosting": "Taut ab"
+  },
+  "humidifier": {
+    "keeping": "Hält {value}",
+    "humidifying_to": "Befeuchtet auf {value}",
+    "drying_to": "Entfeuchtet auf {value}",
+    "off": "Aus",
+    "idle": "Leerlauf",
+    "humidifying": "Befeuchtet",
+    "drying": "Entfeuchtet",
+    "on": "An"
+  },
+  "shared": {
+    "current": "Aktuell",
+    "current_value": "Aktuell {value}",
+    "all_clear": "Alles in Ordnung",
+    "ready": "Bereit",
+    "camera_disabled": "Kamera deaktiviert",
+    "on": "An",
+    "off": "Aus"
+  },
+  "valve": {
+    "closes_in": "Schließt in {duration}",
+    "open": "Offen",
+    "closed": "Geschlossen",
+    "opening": "Öffnet",
+    "closing": "Schließt",
+    "on": "An",
+    "off": "Aus"
+  },
+  "chime": {
+    "playing": "Spielt",
+    "rang": "Geklingelt",
+    "off": "Aus",
+    "ringing": "Klingelt",
+    "ready": "Bereit"
+  },
+  "ptz": {
+    "moving": "Bewegt sich",
+    "ready": "Bereit"
+  },
+  "fan": {
+    "speed_step": "Stufe {step} von {total}",
+    "oscillating": "Schwenkt",
+    "forward": "Vorwärts",
+    "reverse": "Rückwärts",
+    "on": "An",
+    "off": "Aus"
+  },
+  "mediaPlayer": {
+    "muted": "Stumm",
+    "off": "Aus",
+    "on": "An",
+    "idle": "Bereit",
+    "playing": "Spielt",
+    "paused": "Pausiert",
+    "buffering": "Lädt",
+    "tv": "Fernseher",
+    "speaker": "Lautsprecher",
+    "receiver": "Receiver",
+    "projector": "Projektor"
+  },
+  "scene": {
+    "ran": "Ausgeführt",
+    "ran_ago": "Ausgeführt {ago}",
+    "ready": "Bereit",
+    "running": "Läuft"
+  },
+  "doorbell": {
+    "rang": "Geklingelt",
+    "ringing": "Klingelt",
+    "ready": "Bereit",
+    "idle": "Ruhig"
+  },
+  "lock": {
+    "secured": "Verriegelt",
+    "unsecured": "Entriegelt",
+    "unknown": "Unbekannt",
+    "jammed": "Blockiert",
+    "locking": "Wird verriegelt…",
+    "unlocking": "Wird entriegelt…"
+  },
+  "garage": {
+    "open": "Offen",
+    "closed": "Geschlossen",
+    "opening": "Öffnet",
+    "closing": "Schließt",
+    "stopped": "Gestoppt",
+    "obstructed": "Hindernis"
+  },
+  "securitySystem": {
+    "stay_arm": "Zuhause",
+    "away_arm": "Abwesend",
+    "night_arm": "Nacht",
+    "disarmed": "Deaktiviert",
+    "alarm_triggered": "Alarm ausgelöst",
+    "arming": "Wird aktiviert…",
+    "disarming": "Wird deaktiviert…"
+  },
+  "battery": {
+    "not_chargeable": "Nicht aufladbar",
+    "not_charging": "Lädt nicht",
+    "charging": "Lädt",
+    "full": "Voll geladen",
+    "low": "Schwach"
+  },
+  "button": {
+    "single": "Einmal gedrückt",
+    "double": "Zweimal gedrückt",
+    "long": "Lang gedrückt",
+    "idle": "Ruhig"
+  },
+  "access": {
+    "granted": "Zutritt gewährt",
+    "denied": "Zutritt verweigert",
+    "fingerprint": "Fingerabdruck",
+    "nfc": "NFC",
+    "pin": "PIN",
+    "face": "Gesicht",
+    "app": "App",
+    "idle": "Ruhig"
+  },
+  "airQuality": {
+    "excellent": "Ausgezeichnet",
+    "good": "Gut",
+    "fair": "Mäßig",
+    "inferior": "Schlecht",
+    "poor": "Sehr schlecht"
+  },
+  "light": {
+    "temperature": "Weiß",
+    "color": "Farbe",
+    "on": "An",
+    "off": "Aus"
+  },
+  "cover": {
+    "open": "Offen",
+    "closed": "Geschlossen",
+    "opening": "Öffnet",
+    "closing": "Schließt",
+    "stopped": "Gestoppt",
+    "obstructed": "Hindernis"
+  },
+  "airPurifier": {
+    "inactive": "Aus",
+    "idle": "Leerlauf",
+    "purifying": "Reinigt",
+    "on": "An",
+    "off": "Aus",
+    "change_filter": "Filter wechseln"
+  },
+  "waterHeater": {
+    "off": "Aus",
+    "eco": "Eco",
+    "electric": "Elektrisch",
+    "gas": "Gas",
+    "heat_pump": "Wärmepumpe",
+    "high_demand": "Hoher Bedarf",
+    "performance": "Leistung",
+    "auto": "Automatisch",
+    "heat": "Heizen",
+    "on": "An",
+    "away": "Abwesend"
+  },
+  "vacuum": {
+    "cleaning": "Saugt",
+    "docked": "In der Station",
+    "idle": "Bereit",
+    "paused": "Pausiert",
+    "returning": "Fährt zurück",
+    "error": "Fehler"
+  },
+  "lawnMower": {
+    "mowing": "Mäht",
+    "docked": "In der Station",
+    "paused": "Pausiert",
+    "returning": "Fährt zurück",
+    "error": "Fehler"
+  },
+  "humidity": {
+    "dry": "Trocken",
+    "comfortable": "Angenehm",
+    "humid": "Feucht"
+  },
+  "illuminance": {
+    "dark": "Dunkel",
+    "dim": "Dämmrig",
+    "bright": "Hell"
+  },
+  "carbonDioxide": {
+    "good": "Gut",
+    "fair": "Mäßig",
+    "poor": "Schlecht"
+  },
+  "contact": {
+    "open": "Offen",
+    "closed": "Geschlossen"
+  },
+  "switch": {
+    "on": "An",
+    "off": "Aus"
+  },
+  "siren": {
+    "on": "An",
+    "off": "Aus"
+  },
+  "power": {
+    "on": "An",
+    "off": "Aus"
+  },
+  "occupancy": {
+    "occupied": "Belegt",
+    "empty": "Leer"
+  },
+  "display": {
+    "empty": "Leer"
+  },
+  "motion": {
+    "detected": "Erkannt",
+    "idle": "Ruhig"
+  },
+  "object": {
+    "detected": "Erkannt",
+    "idle": "Ruhig"
+  },
+  "audio": {
+    "detected": "Erkannt",
+    "idle": "Ruhig"
+  },
+  "face": {
+    "detected": "Erkannt",
+    "idle": "Ruhig"
+  },
+  "licensePlate": {
+    "detected": "Erkannt",
+    "idle": "Ruhig"
+  },
+  "classifier": {
+    "detected": "Erkannt",
+    "idle": "Ruhig"
+  },
+  "gas": {
+    "detected": "Erkannt",
+    "clear": "Inaktiv"
+  },
+  "carbonMonoxide": {
+    "detected": "Erkannt",
+    "clear": "Inaktiv"
+  },
+  "heat": {
+    "detected": "Erkannt",
+    "clear": "Inaktiv"
+  },
+  "cold": {
+    "detected": "Erkannt",
+    "clear": "Inaktiv"
+  },
+  "vibration": {
+    "detected": "Erkannt",
+    "clear": "Inaktiv"
+  },
+  "tamper": {
+    "detected": "Erkannt",
+    "clear": "Inaktiv"
+  },
+  "problem": {
+    "detected": "Erkannt",
+    "clear": "Inaktiv"
+  },
+  "glassBreak": {
+    "clear": "Inaktiv",
+    "detected": "Glasbruch"
+  },
+  "smoke": {
+    "detected": "Rauch erkannt",
+    "clear": "Kein Rauch"
+  },
+  "leak": {
+    "detected": "Leck erkannt",
+    "clear": "Kein Leck"
+  },
+  "presence": {
+    "home": "Zuhause",
+    "away": "Unterwegs"
+  }
+}

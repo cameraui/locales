@@ -1,0 +1,46 @@
+{
+  "level": {
+    "info": "Info",
+    "warn": "Warning",
+    "error": "Error",
+    "debug": "Debug",
+    "log": "Log",
+    "fatal": "Fatal error",
+    "trace": "Trace"
+  },
+  "page": {
+    "clear_confirm": "Clear the log?",
+    "cleared": "Log cleared",
+    "beginning": "Beginning of the log",
+    "jump_to_end": "Jump to the end",
+    "new_lines": {
+      "one": "{count} new line",
+      "other": "{count} new lines"
+    },
+    "gone_since": "This part of the log is no longer available, it starts at {time}.",
+    "gone": "This part of the log is no longer available.",
+    "not_found": "Log source not found.",
+    "load_failed": "The log could not be loaded",
+    "all_sources": "All"
+  },
+  "console": {
+    "export": "Export / share",
+    "source_logs": "Logs",
+    "empty": "No log entries yet",
+    "empty_hint": "New entries show up here as they come in.",
+    "logging_off": "Logging is off",
+    "logging_off_hint": "Start it with the button at the bottom right.",
+    "start": "Start logging",
+    "stop": "Stop logging",
+    "copied": "Logs copied",
+    "cleared": "Logs cleared",
+    "levels": "Levels"
+  },
+  "terminal": {
+    "new_tab": "New tab",
+    "tab_name": "Tab name",
+    "session_kept": "Session keeps running when you leave",
+    "session_not_kept": "Session ends when you leave",
+    "default_name": "Terminal {number}"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "send": {
+    "title": "Benachrichtigungsvorlage",
+    "subtitle": "Untertitel",
+    "severity": "Wichtigkeit",
+    "tag": "Tag",
+    "image_url": "Bild-URL",
+    "data": "Daten",
+    "data_key": "Schlüssel",
+    "add_field": "Feld hinzufügen",
+    "targets": "Zielgeräte",
+    "targets_hint": "Wähle, welche Geräte diesen Test bekommen. Leer lassen, um an alle registrierten Geräte zu senden.",
+    "all_devices": "Alle Geräte",
+    "no_devices": "Für dieses Plugin sind keine Geräte registriert",
+    "plugin_settings": "Plugin-Einstellungen",
+    "send_test": "Test senden",
+    "sent": "Testbenachrichtigung gesendet",
+    "test_title": "Testbenachrichtigung",
+    "test_body": "Das ist eine Testbenachrichtigung von camera.ui"
+  },
+  "send_severity": {
+    "info": "Info",
+    "warn": "Warnung",
+    "error": "Fehler",
+    "critical": "Kritisch (umgeht Ruhezeiten)"
+  },
+  "list": {
+    "clear_bell": "Glocke leeren",
+    "mark_all_read": "Alle als gelesen markieren",
+    "mark_read": "Als gelesen markieren",
+    "alarm": "Alarm",
+    "disabled": "Benachrichtigungen sind deaktiviert",
+    "disabled_hint": "Schalte sie ein, um hier Hinweise zu bekommen.",
+    "show_all": "Alle anzeigen",
+    "app_update_title": "App-Update",
+    "app_update_body": "Eine neue Version der camera.ui-App ist verfügbar",
+    "settings": "Benachrichtigungseinstellungen",
+    "search": "Benachrichtigungen durchsuchen",
+    "select": "Benachrichtigungen auswählen",
+    "mark_selected_read": "Auswahl als gelesen markieren",
+    "delete_all": "Alle löschen",
+    "delete_all_confirm": "Alle Benachrichtigungen löschen?",
+    "empty": "Keine Benachrichtigungen",
+    "empty_hint": "Benachrichtigungen deiner Kameras und Plugins erscheinen hier.",
+    "no_matches_hint": "Ändere den Filter oder die Suche.",
+    "mark_unread": "Als ungelesen markieren",
+    "reported_once": "Einmal um {time}",
+    "reported_repeatedly": {
+      "one": "{count}-mal, zuletzt um {time}",
+      "other": "{count}-mal, zuletzt um {time}"
+    },
+    "other_messages": {
+      "one": "{count} weitere Meldung",
+      "other": "{count} weitere Meldungen"
+    },
+    "more_of_series": {
+      "one": "+{count} weitere",
+      "other": "+{count} weitere"
+    },
+    "new_count": {
+      "one": "{count} neue",
+      "other": "{count} neue"
+    }
+  },
+  "detail": {
+    "show_in_list": "In Benachrichtigungen anzeigen",
+    "recording": "Aufnahme",
+    "live_view": "Live-Ansicht",
+    "open_log": "Log öffnen",
+    "messages": "Meldungen",
+    "source": "Quelle",
+    "received": "Empfangen",
+    "first_seen": "Zuerst gemeldet",
+    "last_seen": "Zuletzt gemeldet",
+    "occurrences": "Anzahl"
+  },
+  "prompt": {
+    "message_once": "Das Plugin {source} hat das am {date} gemeldet: \"{message}\". Schau dir sein Log aus der Zeit an und sag mir, was das bedeutet und was ich tun kann.",
+    "message_repeated": {
+      "one": "Das Plugin {source} hat das {count}-mal zwischen {first} und {last} gemeldet: \"{message}\". Schau dir sein Log aus der Zeit an und sag mir, was das bedeutet und was ich tun kann.",
+      "other": "Das Plugin {source} hat das {count}-mal zwischen {first} und {last} gemeldet: \"{message}\". Schau dir sein Log aus der Zeit an und sag mir, was das bedeutet und was ich tun kann."
+    },
+    "camera_message_once": "Das Plugin {source} hat das für die Kamera {camera} am {date} gemeldet: \"{message}\". Schau dir das Log der Kamera aus der Zeit an und sag mir, was das bedeutet und was ich tun kann.",
+    "camera_message_repeated": {
+      "one": "Das Plugin {source} hat das {count}-mal für die Kamera {camera} zwischen {first} und {last} gemeldet: \"{message}\". Schau dir das Log der Kamera aus der Zeit an und sag mir, was das bedeutet und was ich tun kann.",
+      "other": "Das Plugin {source} hat das {count}-mal für die Kamera {camera} zwischen {first} und {last} gemeldet: \"{message}\". Schau dir das Log der Kamera aus der Zeit an und sag mir, was das bedeutet und was ich tun kann."
+    },
+    "messages": "Das Plugin {source} hat zwischen {first} und {last} Folgendes gemeldet:\n{messages}\nSchau dir sein Log aus der Zeit an und sag mir, was das bedeutet und was ich tun kann.",
+    "camera_messages": "Das Plugin {source} hat für die Kamera {camera} zwischen {first} und {last} Folgendes gemeldet:\n{messages}\nSchau dir das Log der Kamera aus der Zeit an und sag mir, was das bedeutet und was ich tun kann.",
+    "line_once": "- \"{text}\", einmal",
+    "line_repeated": {
+      "one": "- \"{text}\", {count}-mal",
+      "other": "- \"{text}\", {count}-mal"
+    },
+    "notification": "Ich habe diese Benachrichtigung von {source} bekommen ({time}): \"{text}\". Was bedeutet das, und muss ich etwas tun?"
+  },
+  "filter": {
+    "all": "Alle",
+    "unread": "Ungelesen",
+    "problems": "Warnungen und Fehler",
+    "cameras": "Kameras",
+    "plugins": "Plugins",
+    "system": "System",
+    "automations": "Automationen",
+    "sensors": "Sensoren"
+  }
+}

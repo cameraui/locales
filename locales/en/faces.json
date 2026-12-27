@@ -1,0 +1,110 @@
+{
+  "page": {
+    "known": "Known faces",
+    "unknown": "Unknown faces",
+    "empty": "No faces enrolled yet",
+    "empty_hint": "Faces show up here once a camera with face recognition sees someone.",
+    "unavailable": "Faces unavailable",
+    "known_empty": "No known faces enrolled yet.",
+    "unknown_empty": "No unknown faces detected.",
+    "unknown_deleted": "All unknown faces deleted",
+    "select_pictures": "Select pictures"
+  },
+  "person": {
+    "empty": "No pictures yet.",
+    "picture_count": {
+      "one": "{count} picture",
+      "other": "{count} pictures"
+    },
+    "training_picture_count": {
+      "one": "{count} training picture",
+      "other": "{count} training pictures"
+    },
+    "few_pictures_hint": {
+      "one": "At least {count} picture is recommended. With fewer, this person is often missed.",
+      "other": "At least {count} pictures are recommended. With fewer, this person is often missed."
+    },
+    "delete": "Delete person",
+    "delete_confirm": "Deletes {name} with all pictures of this person.",
+    "name_placeholder": "Enter name",
+    "choose_name": "Pick or enter a name",
+    "enter_name": "Enter person name",
+    "deleted": "Person deleted",
+    "picture_removed": "Training picture removed"
+  },
+  "upload": {
+    "invalid_format": "Use a JPEG, PNG or WebP picture.",
+    "file_too_large": "The file is larger than {maxSize} MB.",
+    "title": "Add face",
+    "drop_hint": "Drop a picture here or click to browse",
+    "action": "Enroll",
+    "enrolled": "Face enrolled",
+    "picture": "Picture"
+  },
+  "assign": {
+    "action": "Assign",
+    "filed_under": "Already filed under {names}.",
+    "filed_under_count": {
+      "one": "Already filed under {names}: {affected} of {count} face.",
+      "other": "Already filed under {names}: {affected} of {count} faces."
+    },
+    "partly_visible": "This face is only partly visible.",
+    "partly_visible_count": {
+      "one": "Only partly visible: {affected} of {count} face.",
+      "other": "Only partly visible: {affected} of {count} faces."
+    },
+    "assigned": "Face assigned",
+    "group_count": {
+      "one": "{count} face in group",
+      "other": "{count} faces in group"
+    },
+    "group": "Assign group",
+    "ungrouped": "Ungrouped",
+    "remove_from_group": "Remove from group",
+    "ungrouped_hint": "Sightings that don't fit a group yet."
+  },
+  "mark": {
+    "hint": "Marked pictures can hurt recognition. Tap a mark to see why.",
+    "harmful_count": {
+      "one": "{count} picture can hurt recognition",
+      "other": "{count} pictures can hurt recognition"
+    },
+    "to_check_count": {
+      "one": "{count} to check",
+      "other": "{count} to check"
+    },
+    "filed_under": "Also filed under {names}, keep it for one person",
+    "unclear": "No clear face, better remove it",
+    "unlike": "Recognition can't link it to the other pictures and doesn't use it",
+    "partly_visible": "Face partly visible, keep it only if better pictures are missing",
+    "same_as": "Same as another picture, one is enough"
+  },
+  "index": {
+    "rescan": "Rescan existing events",
+    "title": "Re-embed faces",
+    "description": "Embeds the enrolled pictures again for the recognition model in use. Pictures that already have a vector are skipped.",
+    "up_to_date": "Every enrolled picture is current. Nothing had to be embedded.",
+    "running_hint": "The enrolled pictures are being embedded. Recognition is patchy until it finishes.",
+    "checking": "Checking the enrolled pictures…",
+    "progress": "Embedding {done}/{total}",
+    "result": {
+      "one": "{done} of {count} picture embedded.",
+      "other": "{done} of {count} pictures embedded."
+    },
+    "skipped_hint": "Some pictures of {names} show no face this model can read and were removed. They are still recognized from their other pictures.",
+    "unusable_hint": "No usable picture for {names}. Add a closer one, otherwise they stay unrecognized.",
+    "rescanned_count": {
+      "one": "{count} face updated in existing events",
+      "other": "{count} faces updated in existing events"
+    },
+    "rescan_empty": "No new matches found"
+  },
+  "ignore": {
+    "action": "Ignore",
+    "group": "Ignore group",
+    "title": "Ignored faces",
+    "hint": "These faces are no longer collected. Restore one to see it again.",
+    "ignored": "Face ignored",
+    "restored": "Face restored"
+  }
+}

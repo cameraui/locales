@@ -1,0 +1,202 @@
+{
+  "library": {
+    "groups": "Gruppen",
+    "scenes": "Szenen",
+    "drag_hint": "Zieh ein Widget an seinen Platz oder klick es an, dann kommt es ans Ende.",
+    "tap_hint": "Halte ein Widget und zieh es an seinen Platz, oder tipp es an.",
+    "title": "Widgets",
+    "search": "Widgets suchen",
+    "on_page": "Auf der Seite"
+  },
+  "scene": {
+    "kind": "Szene",
+    "run": "{name} starten",
+    "started": "Gestartet",
+    "failed": "Fehlgeschlagen {ago}"
+  },
+  "floorplan": {
+    "open": "Grundriss von {level} öffnen",
+    "empty": "Auf dieser Ebene gibt es noch keine Räume.",
+    "lit_count": {
+      "one": "{count} Raum mit Licht",
+      "other": "{count} Räume mit Licht"
+    },
+    "motion_rooms": "Bewegung: {rooms}",
+    "open_rooms": "Offen: {rooms}",
+    "more_rooms": {
+      "one": "Ein weiterer Raum",
+      "other": "{count} weitere Räume"
+    },
+    "motion_count": {
+      "one": "Bewegung in {count} Raum",
+      "other": "Bewegung in {count} Räumen"
+    },
+    "open_count": {
+      "one": "{count} Raum offen",
+      "other": "{count} Räume offen"
+    }
+  },
+  "camera": {
+    "options": "Kamera-Optionen",
+    "actions": "Kamera-Aktionen",
+    "disable": "Kamera deaktivieren",
+    "enable": "Kamera aktivieren",
+    "members": "Kameras in dieser Karte",
+    "rotate": "Kameras wechseln",
+    "rotate_off": "Von Hand",
+    "rotate_seconds": {
+      "one": "Jede Sekunde",
+      "other": "Alle {count} Sekunden"
+    },
+    "rotate_minutes": {
+      "one": "Jede Minute",
+      "other": "Alle {count} Minuten"
+    },
+    "follow": "Zu einer Kamera springen",
+    "follow_off": "Nie",
+    "follow_motion": "Bei Bewegung",
+    "follow_detection": "Bei einer Erkennung",
+    "empty": "Keine Kameras auf dieser Seite",
+    "empty_hint": "Bearbeite die Seite, um sie wieder anzuzeigen.",
+    "watch_live": "Live ansehen",
+    "back_to_snapshot": "Zurück zum Snapshot",
+    "talk": "Sprechen",
+    "stop_talking": "Sprechen beenden",
+    "fullscreen": "Vollbild"
+  },
+  "page": {
+    "house": "Zuhause",
+    "tabs": "Seiten",
+    "empty": "Hier ist noch nichts",
+    "empty_hint": "Bearbeite die Seite, um Dinge aus allen Räumen hinzuzufügen.",
+    "edit": "Seite bearbeiten",
+    "kiosk": "Kioskmodus",
+    "exit_kiosk": "Kioskmodus beenden",
+    "show_device": "{name} zeigen",
+    "number": "Seite {number}",
+    "loading": "Dashboard wird geladen"
+  },
+  "room": {
+    "empty": "Dieser Raum ist leer",
+    "empty_hint": "Kameras und Sensoren erscheinen hier, sobald du sie hinzufügst.",
+    "none": "Ohne Raum",
+    "arrange_hint": "Zieh am Griff, um die Reihenfolge zu ändern.",
+    "arrange": "Räume anordnen",
+    "all": "Alle Räume",
+    "current": "Raum: {name}",
+    "hidden": "Ausgeblendet",
+    "move": "{name} verschieben",
+    "earlier": "Vorherige Räume",
+    "more": "Weitere Räume",
+    "hide": "{name} ausblenden",
+    "show": "{name} einblenden"
+  },
+  "edit": {
+    "remove_widget": "Widget entfernen",
+    "change_size": "Größe ändern",
+    "page": "Seite",
+    "new_devices": "Neue Geräte zeigen",
+    "new_devices_hint": "Neue Kameras und Geräte dieses Raums kommen von selbst dazu.",
+    "show_categories": "Kategorien zeigen",
+    "show_categories_hint": "Die Leiste mit Licht, Klima, Sicherheit und mehr.",
+    "clear_page": "Seite leeren",
+    "reset_page": "Seite zurücksetzen",
+    "arrange_hint": "Lücken schließen und die Seite aufräumen"
+  },
+  "size": {
+    "small": "Klein",
+    "mini": "Mini",
+    "row": "Zeile",
+    "tile": "Kachel",
+    "widget": "Widget",
+    "medium": "Mittel",
+    "large": "Groß",
+    "full": "Volle Breite"
+  },
+  "note": {
+    "title": "Hinweise",
+    "empty": "Alles in Ordnung",
+    "count": {
+      "one": "{count} Hinweis",
+      "other": "{count} Hinweise"
+    }
+  },
+  "note_kind": {
+    "alarm": "Alarm",
+    "open": "Offen",
+    "unlocked": "Entriegelt",
+    "battery": "Batterie schwach",
+    "offline": "Nicht erreichbar"
+  },
+  "dock": {
+    "title": "Kategorien",
+    "add": "Kategorie hinzufügen",
+    "remove": "{name} entfernen",
+    "none": "Noch keine",
+    "empty": "Hier gibt es noch nichts."
+  },
+  "dock_category": {
+    "light": "Licht",
+    "climate": "Klima",
+    "security": "Sicherheit",
+    "locks": "Schlösser",
+    "openings": "Türen und Fenster",
+    "media": "Medien"
+  },
+  "profile": {
+    "default": "Standard",
+    "numbered": "Profil {number}",
+    "current_automatic": "Profil: {name}, automatisch",
+    "current_kept": "Profil: {name}, fest auf diesem Gerät",
+    "automatic": "Automatisch",
+    "automatic_shows": "Zeigt gerade {name}",
+    "default_hint": "Wenn keine Regel passt",
+    "no_rule": "Nur von Hand",
+    "new": "Neues Profil",
+    "edit": "Profil bearbeiten",
+    "delete": "Profil löschen",
+    "delete_confirm": "Profil {name} löschen? Geräte, die es zeigen, wechseln auf ein anderes.",
+    "start": "Beginnen mit",
+    "start_empty": "Leer",
+    "start_copy": "Kopie von {name}",
+    "rule": "Automatisch zeigen",
+    "rule_hint": "Leere Felder zählen nicht. Ohne Regel wählst du das Profil von Hand.",
+    "orientation_any": "Egal",
+    "orientation_portrait": "Hochformat",
+    "orientation_landscape": "Querformat",
+    "range_min": "von",
+    "range_max": "bis",
+    "window_portrait": "Dieses Fenster: {width} × {height} px, hochkant",
+    "window_landscape": "Dieses Fenster: {width} × {height} px, quer",
+    "use_window": "Dieses Fenster übernehmen",
+    "rule_width_range": "{min} bis {max} px breit",
+    "rule_width_from": "ab {min} px breit",
+    "rule_width_to": "bis {max} px breit",
+    "rule_height_range": "{min} bis {max} px hoch",
+    "rule_height_from": "ab {min} px hoch",
+    "rule_height_to": "bis {max} px hoch"
+  },
+  "group": {
+    "default_name": "Gruppe",
+    "count_on_of": {
+      "one": "{count} von {total} an",
+      "other": "{count} von {total} an"
+    },
+    "name": "Name der Gruppe",
+    "take_out": "{name} aus der Gruppe nehmen",
+    "device": {
+      "one": "Gerät mit {count} Sensor",
+      "other": "Gerät mit {count} Sensoren"
+    },
+    "create": "Gruppe bilden",
+    "join": "Zu {name} hinzufügen",
+    "dissolve": "Gruppe auflösen",
+    "create_as": "Als {name} gruppieren",
+    "members": "Mitglieder",
+    "join_actions": "Zu Kameras hinzufügen"
+  },
+  "clock": {
+    "title": "Uhr",
+    "week": "KW {week}"
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "event": {
+    "empty": "No recent events",
+    "unavailable": "Events unavailable, the NVR plugin is not running",
+    "filter": "Filter recent events",
+    "filter_hint": "Select the cameras whose events show up here. Hidden events are still detected and recorded.",
+    "filter_shown": {
+      "one": "Shown on {shown} of {count} camera",
+      "other": "Shown on {shown} of {count} cameras"
+    },
+    "filter_hidden": "Hidden on all cameras"
+  },
+  "page": {
+    "all": "All cameras",
+    "view_detections": "Detections",
+    "view_find": "Find",
+    "recordings_filter": "Filter recordings",
+    "recordings_filter_hint": "Narrows down what the timeline filter of this camera shows.",
+    "view_timeline": "Timeline",
+    "get_started": "Get started",
+    "empty": "No cameras available",
+    "empty_hint": "Add your first camera to start monitoring and recording.",
+    "remove_selected": "Remove selected cameras",
+    "open": "Open camera",
+    "count": {
+      "one": "{count} camera",
+      "other": "{count} cameras"
+    },
+    "options": "Camera options",
+    "select": "Select cameras"
+  },
+  "source": {
+    "title": "Sources",
+    "remove": "Remove source",
+    "remove_confirm": "Remove the source \"{name}\"? The change applies when you save.",
+    "label": "Source",
+    "audio": "Audio",
+    "named": "Source: {name}",
+    "protocol_info": "Information about the selected protocol",
+    "remove_url": "Remove URL",
+    "name_hint": "Name of the stream, unique per camera.",
+    "number": "Source {number}",
+    "test": "Test camera source",
+    "add_url": "Add URL",
+    "audio_codec_hint": "The audio codec detected for this stream.",
+    "connections_hint": "Number of active connections currently using this stream.",
+    "hot_mode_hint": "Keeps the connection to the camera active to minimize delay.",
+    "pip_source_hint": "Select a camera source to display as Picture-in-Picture overlay.",
+    "preload_hint": "Loads the camera stream ahead, so the camera view opens faster.",
+    "audio_track_hint": "Keeps the audio track of this source.",
+    "two_way_audio_hint": "Keeps the talk channel of this source and its microphone button.",
+    "stream_timeout_hint": "Seconds without video before the stream is reconnected. Empty keeps the default: 5 for cameras, 60 for plugin sources.",
+    "connection_timeout_hint": "Seconds the camera gets to answer each connection step. Raise it for cameras that wake up slowly. Empty means 5.",
+    "role_hint": "What this source is used for: high, mid or low resolution for streaming, snapshot for still images.",
+    "url_hint": "Paste the full stream URL including the protocol.",
+    "detected_protocol": "Detected protocol: {protocol}",
+    "urls_hint": "Add more than one URL to combine codecs, e.g. video from one and audio from another, for better playback.",
+    "use_for_snapshot_hint": "Snapshots come from this source, otherwise from the lowest resolution one. A source with the Snapshot role comes first.",
+    "video_codec_hint": "The video codec detected for this stream.",
+    "audio_codec": "Audio codec",
+    "stream_status": "Stream status",
+    "hot_mode": "Hot mode",
+    "pip_source": "PiP source",
+    "preload": "Preload",
+    "audio_track": "Audio track",
+    "two_way_audio": "Two-way audio",
+    "stream_timeout": "Stream timeout",
+    "connection_timeout": "Connection timeout",
+    "name": "Source name",
+    "role": "Source role",
+    "urls": "URLs",
+    "use_for_snapshot": "Use for snapshot",
+    "video_codec": "Video codec",
+    "copy_details": "Copy stream details",
+    "probe_failed": "Failed to probe the source, please try again",
+    "managed_hint": "This source is managed by camera.ui and cannot be edited.",
+    "preview": "Preview",
+    "pip_none": "None"
+  },
+  "overview": {
+    "last_motion": "Last motion",
+    "motion_active": "Active",
+    "no_motion": "No motion detected"
+  },
+  "plugin": {
+    "categories": "Categories",
+    "manage": "Manage plugins",
+    "more": "More plugins",
+    "no_settings": "This plugin has no camera-specific settings",
+    "none_enabled": "No plugins enabled",
+    "none_found": "No plugins found",
+    "object_assist": "Object assist",
+    "settings": "Plugin settings"
+  },
+  "plugin_category": {
+    "cameraController": "Camera",
+    "hub": "Hub",
+    "more": "More",
+    "detection": "Detection",
+    "core": "Core",
+    "accessories": "Accessories"
+  },
+  "sensor": {
+    "types": "Sensor types",
+    "empty": "No sensors available",
+    "assign": "Assign sensor",
+    "adopt_first": "Add a sensor on the Sensors page first",
+    "open_list": "Open Sensors",
+    "no_settings": "This sensor has no settings",
+    "settings": "Sensor settings",
+    "select_to_use": "Select again to use it on this camera",
+    "select_to_release": "Select again to stop using it",
+    "select_to_replace": "Select again to use it instead of {name}",
+    "event_source": "Source",
+    "event_source_hint": "Starts events on this camera."
+  },
+  "state": {
+    "idle": "Idle",
+    "connecting": "Connecting",
+    "partial": "Partial",
+    "disabled": "This camera is disabled",
+    "disabled_hint": "Enable this camera to start the live stream and detection."
+  },
+  "add": {
+    "action": "Add camera",
+    "another_source": "Another source",
+    "camera_hint": "How the camera shows up in camera.ui.",
+    "connection_cloud": "Cloud",
+    "connection_local": "Local",
+    "keep_ready": "Keep streams ready",
+    "keep_ready_hint": "Hot mode and preload for every source, so the live view starts without delay.",
+    "operation_hint": "Power and connection set the values below, each one can be changed.",
+    "hub_plugin_hint": "Passes the camera on to another system.",
+    "plugins_hint": "Choose the plugins for this camera.",
+    "power": "Power",
+    "power_battery": "Battery",
+    "power_mains": "Mains",
+    "source_role_hint": "What camera.ui uses this stream for.",
+    "sources_hint": "Where camera.ui gets the video from.",
+    "sources_adopted_hint": "Filled in by the plugin, usually nothing to change here."
+  },
+  "delete": {
+    "confirm": {
+      "one": "Remove this camera?",
+      "other": "Remove these {count} cameras?"
+    },
+    "with_recordings": "Delete recordings and events too",
+    "with_recordings_hint": "Favorites included. Otherwise they stay until retention removes them."
+  },
+  "room": {
+    "delete_confirm": "Delete the room \"{name}\"? Its cameras and their sensors move to \"Default\", other sensors lose their room, and it leaves the floor plan.",
+    "new": "New room",
+    "create": "Create new room",
+    "delete": "Delete room",
+    "assign_hint": "Assign this camera to a room for grouping.",
+    "name_placeholder": "Name of the new room",
+    "default": "Default",
+    "name_new": "{name} (new)",
+    "no_level": "No level"
+  },
+  "message": {
+    "added": "Camera added",
+    "recordings_not_deleted": "Camera removed, its recordings could not be deleted",
+    "removed": {
+      "one": "Camera removed",
+      "other": "{count} cameras removed"
+    },
+    "updated": "Camera updated"
+  },
+  "share": {
+    "code": "Access code",
+    "action": "Share camera",
+    "code_hint": "Save this code, it cannot be retrieved later.",
+    "copy_link": "Copy link",
+    "created": "Created",
+    "expires": "Expires",
+    "label": "Label",
+    "label_placeholder": "Optional label",
+    "link": "Share link",
+    "max_viewers": "Max viewers",
+    "needs_cloud": "Share links only work with cloud access. Turn it on under Settings → Remote access.",
+    "empty": "No active share links",
+    "link_created": "Share link created",
+    "link_revoked": "Share link revoked",
+    "share_link": "Share",
+    "message_title": "Camera stream",
+    "expires_after": "Expires after",
+    "turn": "Share TURN server",
+    "turn_hint": "Helps viewers whose network blocks direct connections. They get the TURN password and keep it after the link expires.",
+    "unlimited": "Unlimited",
+    "viewers": "Viewers",
+    "title": "Shares"
+  },
+  "device": {
+    "confirm": "Confirm camera",
+    "hidden": {
+      "one": "Device hidden",
+      "other": "{count} devices hidden"
+    },
+    "unhidden": "Device unhidden",
+    "hide_hidden": "Hide hidden devices",
+    "native_id": "Native ID",
+    "no_settings": "No additional settings required for this device.",
+    "empty": "No devices found",
+    "empty_hint": "Make sure your cameras are powered on and connected to the same network.",
+    "provider": "Provider",
+    "rescan": "Rescan",
+    "rescan_finished": "Rescan finished",
+    "scanning": "Scanning…",
+    "scanning_hint": "Looking for cameras on your network. This may take a moment.",
+    "show_hidden": {
+      "one": "Show {count} hidden device",
+      "other": "Show {count} hidden devices"
+    },
+    "status_added": "Added",
+    "adopted": "Adopted cameras",
+    "status_adopting": "Connecting…",
+    "status_discovered": "Discovered",
+    "none_discovered": "No devices discovered yet",
+    "none_adopted": "No cameras adopted yet",
+    "unknown": "Unknown",
+    "select": "Select devices",
+    "hide_selected": "Hide selected devices",
+    "bulk_failed": {
+      "one": "{count} failed",
+      "other": "{count} failed"
+    },
+    "connect_to": "Connect {name}"
+  }
+}

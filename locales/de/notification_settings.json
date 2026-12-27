@@ -1,0 +1,131 @@
+{
+  "push": {
+    "broken": "Push-Benachrichtigungen kommen nicht mehr an",
+    "repair": "Beheben",
+    "dismiss": "Ausblenden",
+    "description": "Der Hauptschalter schaltet alle Benachrichtigungen ein oder aus. In den Ruhezeiten bleiben deine Geräte still, außer bei kritischen Ereignissen, die Liste in der App bleibt aktuell.",
+    "enabled": "Benachrichtigungen aktivieren",
+    "enabled_hint": "Schalte das ein, um Benachrichtigungen für dein Konto zu bekommen.",
+    "critical_channel": "Kritische Meldungen",
+    "mute_buttons": "Stumm-Knöpfe",
+    "mute_buttons_hint": "Pushes dieses Servers zeigen Knöpfe, um die Kamera oder alle Kameras eine Stunde stummzuschalten."
+  },
+  "this_device": {
+    "blocked_by_system": "Dein Gerät blockiert Benachrichtigungen von camera.ui.",
+    "open_permissions": "Berechtigungen öffnen",
+    "browser_not_asked": "Dieser Browser darf noch keine Benachrichtigungen zeigen.",
+    "blocked_by_brave": "Brave blockiert Push. Schalte unter brave://settings/privacy die Google-Dienste für Push-Nachrichten ein und versuche es dann noch einmal.",
+    "blocked_by_browser": "Dieser Browser blockiert Benachrichtigungen von camera.ui. Ändere das in den Website-Einstellungen deines Browsers.",
+    "synced_hint": "Dieses Gerät ist für Benachrichtigungen eingerichtet.",
+    "notices_only_hint": "Ohne Abo kommen hier nur Gefahrenmeldungen an, etwa Rauch oder Wasser, und Hinweise zum Fernzugriff.",
+    "not_synced_hint": "Dieses Gerät ist noch nicht eingerichtet. Synchronisiere es, um hier Benachrichtigungen zu bekommen.",
+    "desktop_hint": "Zeigt Desktop-Benachrichtigungen auf diesem Computer, solange die App läuft.",
+    "cloud_required_hint": "Push auf diesem Handy braucht die Anmeldung mit der camera.ui Cloud.",
+    "browser_hint": "Push-Benachrichtigungen in diesem Browser, auch wenn kein camera.ui-Tab offen ist.",
+    "https_required_hint": "Push in diesem Browser braucht eine HTTPS-Adresse mit gültigem Zertifikat.",
+    "home_screen_hint": "Auf iPhone und iPad geht Push, sobald camera.ui zum Home-Bildschirm hinzugefügt ist.",
+    "sync": "Dieses Gerät synchronisieren",
+    "sync_again": "Erneut synchronisieren"
+  },
+  "popup": {
+    "title": "Live-Bild bei Ereignissen",
+    "description": "Zeigt die Kamera live in einer Bildschirmecke, wenn eine Benachrichtigung für sie kommt und die App läuft. Über das Tray-Symbol kannst du es pausieren.",
+    "enabled": "Live-Bild zeigen",
+    "enabled_hint": "Diese Einstellungen gelten nur für diesen Computer.",
+    "corner": "Position",
+    "corner_hint": "Bildschirmecke, in der das erste Fenster erscheint.",
+    "size": "Größe",
+    "size_hint": "Größe jedes Fensters auf dem Bildschirm.",
+    "display": "Bildschirm",
+    "display_hint": "Bildschirm, auf dem die Fenster erscheinen.",
+    "sound": "Ton",
+    "sound_hint": "Wann ein Fenster mit Ton startet.",
+    "windows": "Fenster",
+    "windows_hint": "Wie viele Fenster nebeneinander erscheinen, weitere Kameras stapeln sich im letzten.",
+    "cameras_hint": "Kameras, die ein Fenster öffnen dürfen, ohne Auswahl alle.",
+    "show_preview": "Vorschau zeigen",
+    "preview": "Vorschau",
+    "paused_until": "Pausiert bis {time}"
+  },
+  "popup_corner": {
+    "top-left": "Oben links",
+    "top-right": "Oben rechts",
+    "bottom-left": "Unten links",
+    "bottom-right": "Unten rechts"
+  },
+  "popup_size": {
+    "small": "Klein",
+    "medium": "Mittel",
+    "large": "Groß"
+  },
+  "popup_display": {
+    "primary": "Hauptbildschirm",
+    "app": "Bildschirm des App-Fensters"
+  },
+  "popup_sound": {
+    "off": "Aus",
+    "doorbell": "Nur Türklingel",
+    "all": "Bei jedem Ereignis"
+  },
+  "quiet_hours": {
+    "title": "Ruhezeiten",
+    "description": "In dieser Zeit bleiben deine Geräte jeden Tag still, außer bei kritischen Benachrichtigungen.",
+    "from": "Von",
+    "to": "Bis",
+    "time_zone": "Zeitzone"
+  },
+  "bell": {
+    "title": "Glocke",
+    "description": "Was die Glocke auflistet und zählt. Warnungen und Fehler folgen nur ihrem eigenen Schalter. Ausgeschaltetes kommt weiter auf deinen Geräten an und bleibt in der ganzen Liste."
+  },
+  "bell_hint": {
+    "problems": "Von Kameras, Plugins, Automationen und camera.ui selbst",
+    "cameras": "Alles, was zu einer Kamera gehört, etwa Erkennungen",
+    "plugins": "Nachrichten zu einem Plugin, die zu keiner Kamera gehören",
+    "system": "Hinweise von camera.ui selbst, etwa eine neue Server-Version",
+    "automations": "Benachrichtigungen, die deine Automationen senden",
+    "sensors": "Was deine Sensoren ohne Kamera melden"
+  },
+  "system": {
+    "title": "Systembenachrichtigungen",
+    "description": "Hinweise von camera.ui selbst, etwa ein abgestürztes Plugin oder eine neue Server-Version. Schalte ab, was du nicht brauchst.",
+    "empty": "Keine Systembenachrichtigungen verfügbar"
+  },
+  "plugin": {
+    "title": "Plugin-Benachrichtigungen",
+    "description": "Plugins, die über eigene Ereignisse benachrichtigen dürfen. Nachrichten eines abgeschalteten Plugins werden verworfen.",
+    "empty": "Zurzeit sendet kein Plugin Benachrichtigungen.",
+    "search": "Nach Name oder Paket suchen",
+    "no_matches": "Kein Plugin passt zur Suche.",
+    "package": "Paket"
+  },
+  "sensor": {
+    "title": "Sensor-Benachrichtigungen",
+    "description": "Sensoren, die dich ohne Kamera benachrichtigen. Alarmsensoren, Schlösser und Klingeln sind von Anfang an eingeschaltet.",
+    "empty": "Noch keiner deiner Sensoren kann dich benachrichtigen.",
+    "no_matches": "Kein Sensor passt zur Suche.",
+    "search": "Nach Name, Typ oder Raum suchen",
+    "through_camera": "Meldet über {camera}"
+  },
+  "device": {
+    "description": "Die Geräte, an die Benachrichtigungen gehen. Mit dem Schalter pausierst du ein Gerät, oder du entfernst es aus der Liste.",
+    "empty": "Noch keine Geräte registriert",
+    "sent_through": "Über",
+    "web_push": "Web Push",
+    "active": "Aktiv",
+    "removed": "Gerät entfernt"
+  },
+  "system_type": {
+    "plugin_update_available": "Plugin-Updates verfügbar",
+    "plugin_crashed": "Plugin abgestürzt / wiederhergestellt",
+    "plugin_incompatible": "Plugin nicht mit dem Server kompatibel",
+    "update_available": "Server-Update verfügbar",
+    "app_update_available": "App-Update verfügbar",
+    "worker_update_available": "Worker-Updates verfügbar",
+    "cloud_reauth_required": "Cloud-Anmeldung erforderlich",
+    "backup_failed": "Geplantes Backup fehlgeschlagen",
+    "worker_offline": "Worker offline / wieder online",
+    "remote_offline": "Fernzugriff ausgefallen / wieder da",
+    "update_failed": "Update fehlgeschlagen"
+  }
+}

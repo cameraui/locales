@@ -1,0 +1,103 @@
+{
+  "picture": {
+    "detecting": "Finding the object",
+    "reading": "Reading",
+    "no_detector": "This camera's object detection cannot read a picture",
+    "read_failed": "The picture could not be read",
+    "find_object": "Find this object",
+    "select_hint": "Select a person or a vehicle",
+    "select_in_picture_hint": "Select a person or a vehicle in the picture",
+    "no_object_detection": "No object detection",
+    "empty": "No person or vehicle here",
+    "unknown_face": "Unknown face",
+    "no_face": "No face",
+    "nothing_stored": "Nothing stored",
+    "person_unreadable": "Neither the face nor the clothing of this person could be read",
+    "vehicle_unreadable": "Nothing was stored about this vehicle to search by",
+    "title": "Search by picture",
+    "unavailable": "No camera has an object detection that can read a picture",
+    "drop_hint": "Drop a picture of a person or vehicle here, or choose one",
+    "drop_now": "Drop the picture to find the person or vehicle in it"
+  },
+  "similar": {
+    "searching": "Searching",
+    "more_precise": "More precise",
+    "broader": "Broader",
+    "show_all": "Show all in Recordings",
+    "failed": "Search failed",
+    "face": "Moments with {name}",
+    "unknown_face": "Moments with this face",
+    "person": "Similar people",
+    "plate": "Moments with plate {plate}",
+    "appearance": "Similar vehicles",
+    "several": {
+      "one": "Matches for {count} object",
+      "other": "Matches for {count} objects"
+    },
+    "count": {
+      "one": "{count} match",
+      "other": "{count} matches"
+    },
+    "best_first": "best first",
+    "surest_first": "surest first",
+    "license_required": "Search needs an active NVR license",
+    "empty": "No other moments found",
+    "empty_hint": "Try another picture.",
+    "end": "End search"
+  },
+  "index": {
+    "title": "Reindex search",
+    "start": "Start",
+    "description": "Rebuilds the search index for events whose embeddings came from an older detection model. Events that are already current are skipped.",
+    "up_to_date": "The search index is up to date. Nothing had to be reindexed.",
+    "running_hint": "Events are being reindexed. Search keeps working while this runs.",
+    "checking": "Checking the search index…",
+    "progress": "Reindexing {done}/{total}",
+    "failed": {
+      "one": "{count} failed",
+      "other": "{count} failed"
+    },
+    "result": {
+      "one": "{done} of {count} event reindexed.",
+      "other": "{done} of {count} events reindexed."
+    },
+    "result_failed": {
+      "one": "{done} of {count} event reindexed, {failed} failed.",
+      "other": "{done} of {count} events reindexed, {failed} failed."
+    }
+  },
+  "text": {
+    "title": "Search",
+    "placeholder": "Search faces, plates, labels…",
+    "semantic": "AI search",
+    "semantic_placeholder": "Describe what you're looking for…",
+    "assistant_placeholder": "e.g. people at the front door this week",
+    "assistant_failed": "The assistant could not read the search",
+    "minimum_match": "Minimum match",
+    "grid": "Grid search",
+    "grid_clear": "Clear selection",
+    "semantic_count": {
+      "one": "{count} AI match",
+      "other": "{count} AI matches"
+    }
+  },
+  "vehicle": {
+    "title": "Vehicles",
+    "hint": "Color and type are read from the picture and can be wrong.",
+    "license_required": "Filtering by vehicle color or type needs an active NVR license.",
+    "color_white": "White",
+    "color_gray": "Gray",
+    "color_yellow": "Yellow",
+    "color_red": "Red",
+    "color_green": "Green",
+    "color_blue": "Blue",
+    "color_black": "Black",
+    "color": "Color",
+    "type_car": "Car",
+    "type_van": "Van",
+    "type_truck": "Truck",
+    "type_bus": "Bus",
+    "type_motorcycle": "Motorcycle",
+    "type_bicycle": "Bicycle"
+  }
+}

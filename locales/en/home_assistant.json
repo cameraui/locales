@@ -1,0 +1,137 @@
+{
+  "card": {
+    "camera": "camera.ui Camera",
+    "camera_description": "The camera.ui camera card: snapshot tile or live player, and the camera.ui dialog with timeline.",
+    "view": "camera.ui View",
+    "view_description": "A saved camera.ui view as a widget: the camera grid with drag and drop.",
+    "events": "camera.ui Events",
+    "events_description": "Recent camera.ui events with pictures, a click opens the camera.ui dialog.",
+    "sensor": "camera.ui Sensor",
+    "sensor_description": "A camera.ui sensor tile that picks its design from the card size."
+  },
+  "editor": {
+    "server": "camera.ui server",
+    "camera": "Camera",
+    "cameras": "Cameras",
+    "sensor": "camera.ui sensor",
+    "view": "camera.ui view",
+    "size": "Size",
+    "appearance": "Appearance",
+    "mode": "Picture",
+    "click": "Click on the picture",
+    "fit": "Fit",
+    "controls": "Player controls",
+    "toolbar": "Toolbar",
+    "detection_indicator": "Show detections",
+    "rearrange": "Rearrange button",
+    "activity_mode": "Activity mode"
+  },
+  "appearance": {
+    "default": "Standard",
+    "glass": "Glass"
+  },
+  "mode": {
+    "snapshot": "Snapshot",
+    "live": "Live player"
+  },
+  "fit": {
+    "contain": "Fit inside (black bars)",
+    "cover": "Crop to fill"
+  },
+  "click": {
+    "popup": "camera.ui dialog",
+    "ha": "Open in camera.ui",
+    "none": "Nothing"
+  },
+  "size": {
+    "auto": "Follow the card size",
+    "mini": "Icon",
+    "small": "Row",
+    "medium": "Tile",
+    "widget": "Widget",
+    "large": "Large"
+  },
+  "activity_mode": {
+    "per-camera": "Per camera",
+    "always-on": "Always on",
+    "activity": "Activity",
+    "standby": "Standby"
+  },
+  "problem": {
+    "unreachable": "camera.ui is not reachable",
+    "not_our_entity": "Not a camera.ui entity",
+    "cards_differ": "This camera.ui server needs an update, its dashboard cards do not match the ones already loaded",
+    "card_unknown": "This camera.ui server needs an update for this card",
+    "not_loaded": "The camera.ui cards of this server did not load. The server may be too old.",
+    "no_entity": "Pick a camera in the card settings",
+    "not_our_camera": "Not a camera.ui camera: {entity}",
+    "no_sensor": "Pick a sensor in the card settings",
+    "sensor_gone": "This sensor no longer exists",
+    "sensor_unsupported": "This sensor has no card in camera.ui",
+    "no_views": "No camera.ui views yet, create one in camera.ui under Camview",
+    "no_view": "Pick a view in the card settings",
+    "view_gone": "View not found: {view}"
+  },
+  "setup": {
+    "flow_title": "camera.ui ({host})",
+    "title": "Connect to camera.ui",
+    "description": "Create an API token in camera.ui under Settings > Account > API tokens.",
+    "host": "Host",
+    "port": "Port",
+    "token": "API token",
+    "found": "camera.ui was found at {host}. Create an API token in camera.ui under Settings > Account > API tokens and enter it here.",
+    "reauth_title": "Re-authenticate camera.ui",
+    "reauth_description": "The API token for {host} was rejected. Create a new one in camera.ui under Settings > Account > API tokens and enter it here.",
+    "reconfigure_title": "Reconfigure camera.ui",
+    "reconfigure_description": "Update the connection details for this camera.ui server.",
+    "cannot_connect": "Cannot connect to the server.",
+    "token_rejected": "The API token was rejected.",
+    "already_configured": "This camera.ui server is already configured.",
+    "reauth_done": "Re-authentication was successful.",
+    "reconfigure_done": "Reconfiguration was successful.",
+    "wrong_server": "The token belongs to a different camera.ui server."
+  },
+  "entity": {
+    "classification": "Classification",
+    "assistant_cost": "Assistant cost this month",
+    "assistant_tokens": "Assistant tokens this month"
+  },
+  "trigger": {
+    "detection_started": "Detection started",
+    "detection_ended": "Detection ended",
+    "detection_recognized": "Object recognized"
+  },
+  "ptz": {
+    "name": "PTZ",
+    "description": "Control a camera's pan, tilt and zoom.",
+    "action": "Action",
+    "action_description": "continuous = keep moving, stop = halt, move = relative nudge, absolute = go to a position, preset = go to a named preset, home = go to home.",
+    "pan": "Pan",
+    "pan_description": "Horizontal amount. Speed for continuous, delta for move, position for absolute (-1 to 1, positive = right).",
+    "tilt": "Tilt",
+    "tilt_description": "Vertical amount. Speed for continuous, delta for move, position for absolute (-1 to 1, positive = up).",
+    "zoom": "Zoom",
+    "zoom_description": "Zoom amount. Speed for continuous, delta for move, position for absolute (-1 to 1, positive = in).",
+    "preset": "Preset",
+    "preset_description": "Preset name, for the preset action."
+  },
+  "options": {
+    "title": "camera.ui options",
+    "description": "Who may use the camera.ui dashboard cards and the sidebar panel. Administrators use the integration's API token, everyone else the viewer token below. The clip quality applies to recordings played from the media browser.",
+    "card_access": "Cards and panel",
+    "viewer_token": "Viewer token (optional)",
+    "clip_quality": "Clip quality (media browser)",
+    "allow_updates": "Allow updates from Home Assistant",
+    "viewer_token_description": "Token of a camera.ui user for everyone who isn't an administrator. Without it, the cards use the integration's token and only administrators see the panel.",
+    "allow_updates_description": "Installs camera.ui server and plugin updates from the update entities. Off keeps them visible without an install button.",
+    "viewer_token_rejected": "The viewer token was rejected.",
+    "access_admins": "Administrators only",
+    "access_all": "All Home Assistant users",
+    "clip_low": "Sub stream, small and fast",
+    "clip_high": "Main stream, full quality"
+  },
+  "issue": {
+    "outdated_title": "camera.ui at {host} is outdated",
+    "outdated_description": "camera.ui at {host} runs version {version}. Dashboard cards and the sidebar panel's automatic login need {min_version} or newer. Entities keep working. Update camera.ui, then reload the integration."
+  }
+}

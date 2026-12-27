@@ -1,0 +1,131 @@
+{
+  "push": {
+    "broken": "Push notifications stopped working",
+    "repair": "Fix",
+    "dismiss": "Dismiss",
+    "description": "The main switch turns all notifications on or off. During quiet hours your devices stay silent except for critical events, the list in the app stays up to date.",
+    "enabled": "Enable notifications",
+    "enabled_hint": "Turn this on to receive notifications for your account.",
+    "critical_channel": "Critical alerts",
+    "mute_buttons": "Mute buttons",
+    "mute_buttons_hint": "Pushes from this server show buttons to mute the camera or all cameras for an hour."
+  },
+  "this_device": {
+    "blocked_by_system": "Your device blocks notifications from camera.ui.",
+    "open_permissions": "Open permissions",
+    "browser_not_asked": "This browser may not show notifications yet.",
+    "blocked_by_brave": "Brave blocks push. Turn on Google services for push messaging under brave://settings/privacy, then try again.",
+    "blocked_by_browser": "This browser blocks notifications from camera.ui. Change this in your browser site settings.",
+    "synced_hint": "This device is set up to receive notifications.",
+    "notices_only_hint": "Without a subscription only safety alerts arrive here, such as smoke or water, and notices about remote access.",
+    "not_synced_hint": "This device is not set up yet. Sync it to receive notifications here.",
+    "desktop_hint": "Shows desktop notifications on this computer while the app is running.",
+    "cloud_required_hint": "Push on this phone needs the sign-in with camera.ui Cloud.",
+    "browser_hint": "Push notifications in this browser, also when no camera.ui tab is open.",
+    "https_required_hint": "Push in this browser needs an HTTPS address with a valid certificate.",
+    "home_screen_hint": "On iPhone and iPad, push works once camera.ui is added to the Home Screen.",
+    "sync": "Sync this device",
+    "sync_again": "Re-sync"
+  },
+  "popup": {
+    "title": "Live view on events",
+    "description": "Shows the camera live in a screen corner when a notification for it arrives and the app is running. You can pause it from the tray icon.",
+    "enabled": "Show live view",
+    "enabled_hint": "These settings apply to this computer only.",
+    "corner": "Position",
+    "corner_hint": "Screen corner where the first window appears.",
+    "size": "Size",
+    "size_hint": "Size of each window on the screen.",
+    "display": "Display",
+    "display_hint": "Screen the windows appear on.",
+    "sound": "Sound",
+    "sound_hint": "When a window starts with sound.",
+    "windows": "Windows",
+    "windows_hint": "How many windows show side by side, further cameras stack in the last one.",
+    "cameras_hint": "Cameras that may open a window, none selected means all.",
+    "show_preview": "Show preview",
+    "preview": "Preview",
+    "paused_until": "Paused until {time}"
+  },
+  "popup_corner": {
+    "top-left": "Top left",
+    "top-right": "Top right",
+    "bottom-left": "Bottom left",
+    "bottom-right": "Bottom right"
+  },
+  "popup_size": {
+    "small": "Small",
+    "medium": "Medium",
+    "large": "Large"
+  },
+  "popup_display": {
+    "primary": "Main display",
+    "app": "Display of the app window"
+  },
+  "popup_sound": {
+    "off": "Off",
+    "doorbell": "Doorbell only",
+    "all": "Every event"
+  },
+  "quiet_hours": {
+    "title": "Quiet hours",
+    "description": "Your devices stay silent during this time every day, except for critical notifications.",
+    "from": "From",
+    "to": "To",
+    "time_zone": "Time zone"
+  },
+  "bell": {
+    "title": "Bell",
+    "description": "Choose what the bell lists and counts. Warnings and errors only follow their own switch. What you switch off still reaches your devices and stays in the full list."
+  },
+  "bell_hint": {
+    "problems": "From cameras, plugins, automations and camera.ui itself",
+    "cameras": "Everything that belongs to a camera, such as detections",
+    "plugins": "Messages about a plugin that belong to no camera",
+    "system": "Notices from camera.ui itself, such as a new server version",
+    "automations": "Notifications your automations send",
+    "sensors": "What your sensors report without a camera"
+  },
+  "system": {
+    "title": "System notifications",
+    "description": "Notices from camera.ui itself, like a plugin crash or a new server version. Turn off the ones you don't need.",
+    "empty": "No system notifications available"
+  },
+  "plugin": {
+    "title": "Plugin notifications",
+    "description": "Plugins that may send notifications about their own events. Messages from a plugin that is switched off are dropped.",
+    "empty": "No plugin sends notifications right now.",
+    "search": "Search by name or package",
+    "no_matches": "No plugin matches your search.",
+    "package": "Package"
+  },
+  "sensor": {
+    "title": "Sensor notifications",
+    "description": "Sensors that notify you without a camera. Alarms, locks and doorbells start switched on.",
+    "empty": "None of your sensors can notify you yet.",
+    "no_matches": "No sensor matches your search.",
+    "search": "Search by name, type or room",
+    "through_camera": "Notifies through {camera}"
+  },
+  "device": {
+    "description": "The devices notifications go to. Pause a device with its switch or remove it from the list.",
+    "empty": "No devices registered yet",
+    "sent_through": "Via",
+    "web_push": "Web Push",
+    "active": "Active",
+    "removed": "Device removed"
+  },
+  "system_type": {
+    "plugin_update_available": "Plugin updates available",
+    "plugin_crashed": "Plugin crashed / recovered",
+    "plugin_incompatible": "Plugin incompatible with server",
+    "update_available": "Server update available",
+    "app_update_available": "App update available",
+    "worker_update_available": "Worker updates available",
+    "cloud_reauth_required": "Cloud sign-in required",
+    "backup_failed": "Scheduled backup failed",
+    "worker_offline": "Worker offline / back online",
+    "remote_offline": "Remote access down / restored",
+    "update_failed": "Update failed"
+  }
+}

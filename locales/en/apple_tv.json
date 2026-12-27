@@ -1,0 +1,163 @@
+{
+  "time": {
+    "ago": "{time} ago",
+    "hours_minutes": "{hours} h {minutes} min",
+    "minutes": "{minutes} min",
+    "seconds": {
+      "one": "{count} second",
+      "other": "{count} seconds"
+    },
+    "earlier": "EARLIER",
+    "earlier_this_week": "Earlier this week",
+    "just_now": "JUST NOW",
+    "now": "NOW",
+    "yesterday_at": "Yesterday {time}"
+  },
+  "home": {
+    "more_offline": "{camera} and {count} more offline",
+    "camera_offline": "{camera} offline",
+    "events": {
+      "one": "{count} event",
+      "other": "{count} events"
+    },
+    "cameras_of": "{count} of {total} cameras",
+    "online_of": "{count} of {total} online",
+    "persons": {
+      "one": "{count} person",
+      "other": "{count} persons"
+    },
+    "recording": {
+      "one": "{count} recording",
+      "other": "{count} recording"
+    },
+    "vehicles": {
+      "one": "{count} vehicle",
+      "other": "{count} vehicles"
+    },
+    "attention": "ATTENTION",
+    "all_quiet": "All quiet.",
+    "camera_back": "Camera back online",
+    "all_normal": "Everything looks normal.",
+    "notice": "NOTICE",
+    "no_activity": "No activity since {time}.",
+    "recent_activity": "RECENT ACTIVITY",
+    "resolved": "RESOLVED",
+    "watch": "Watch",
+    "happening_now": "happening now"
+  },
+  "update": {
+    "server_too_old": "{server} is running an older version than this app supports.",
+    "or_newer": "{version} or newer",
+    "other_server": "Other server",
+    "description": "Update camera.ui and try again.",
+    "title": "Update needed"
+  },
+  "player": {
+    "lost": "{duration} lost",
+    "position": "{count} OF {total}",
+    "quality_lost": "Disk too slow, without quality {qualities}",
+    "live": "LIVE",
+    "no_recording": "No recording at this time",
+    "playback": "PLAYBACK",
+    "again": "Play again",
+    "exit": "Press Menu to exit",
+    "requested": "Recording on request in quality {qualities}",
+    "quality_missing": "Recording without quality {qualities}",
+    "by_automation": "by automation {automation}",
+    "locked": "locked"
+  },
+  "sensors": {
+    "in_use": "{state} · In use",
+    "waiting": "{state} · waiting for the device",
+    "privacy_failed": "Could not switch privacy mode",
+    "loading": "Loading sensors",
+    "modes": "Modes",
+    "empty": "No sensors",
+    "privacy": "PRIVACY",
+    "power": "Power",
+    "security_off": "Off"
+  },
+  "events": {
+    "more": "{count}+ events",
+    "all_sounds": "All sounds",
+    "animals": "Animals",
+    "any_color": "Any color",
+    "any_type": "Any type",
+    "and_episodes": "Events and episodes",
+    "load_failed": "Events could not be loaded",
+    "favorites": "Favorites",
+    "filter_count": "Filter · {count}",
+    "loading": "Loading events",
+    "empty": "No events",
+    "no_matches": "No events match the filter",
+    "persons": "Persons",
+    "vehicle_color": "Vehicle color",
+    "vehicle_type": "Vehicle type"
+  },
+  "sign_in": {
+    "address_example": "192.168.1.10 or https://cam.example.com",
+    "add_server": "Add server",
+    "choose_server": "Choose a server",
+    "manual": "Connect manually",
+    "welcome": "Connect this Apple TV to your camera.ui server to watch your cameras live.",
+    "unreachable": "Could not reach {server}.",
+    "token_description": "Create a token in camera.ui under Settings, Account, API tokens, then enter it here.",
+    "address_invalid": "Enter a valid server address.",
+    "code_description": "Enter the code from your authenticator app, or one of your backup codes.",
+    "found": "Found on your network",
+    "address_description": "IP or hostname on your network, or the full address of a remote server.",
+    "code_invalid": "Invalid code.",
+    "address": "Server address",
+    "server_error": "Server returned {status}",
+    "title": "Sign in to {server}",
+    "with_token": "Sign in with API token",
+    "with_token_instead": "Sign in with API token instead",
+    "token_rejected": "The server rejected this token.",
+    "code": "Two-factor code",
+    "verify": "Verify"
+  },
+  "settings": {
+    "app_version": "App version",
+    "open_at_launch": "Open at launch",
+    "reconnecting": "Reconnecting",
+    "server_picker": "Server picker",
+    "server_version": "Server version",
+    "signed_out": "Signed out",
+    "this_server": "This server",
+    "not_allowed": "not allowed",
+    "not_installed": "not installed",
+    "signed_out_short": "signed out"
+  },
+  "layout": {
+    "custom": "Custom",
+    "edit": "Edit layout",
+    "hold_to_move": "Hold to move",
+    "narrower": "Narrower",
+    "no_camera": "No camera",
+    "no_cameras": "No cameras",
+    "shorter": "Shorter",
+    "tile": "TILE",
+    "taller": "Taller",
+    "wider": "Wider"
+  },
+  "top_shelf": {
+    "description": "Events from these cameras show in the Top Shelf.",
+    "name": "Top Shelf",
+    "title": "Recent events"
+  },
+  "picture": {
+    "fill": "Fill wall",
+    "low_quality": "Low quality here",
+    "mid_quality": "Mid quality here",
+    "no_signal": "No signal",
+    "whole": "Whole picture",
+    "connecting": "connecting",
+    "loading": "loading",
+    "no_signal_for": "no signal for {duration}",
+    "reconnecting": "reconnecting"
+  },
+  "permission": {
+    "local_network": "camera.ui looks for camera.ui servers on your local network.",
+    "microphone": "camera.ui uses a connected iPhone as microphone to talk through your camera."
+  }
+}

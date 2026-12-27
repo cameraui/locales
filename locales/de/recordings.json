@@ -1,0 +1,172 @@
+{
+  "export": {
+    "timelapse": "Zeitraffer",
+    "timelapse_too_short": "Zeitraffer benötigt mindestens 1 Stunde",
+    "selection": "Auswahl exportieren",
+    "title": "Aufnahmen exportieren",
+    "from": "Von",
+    "to": "Bis",
+    "time_range_hint": "Eine Datei pro Kamera und Tag. Erster und letzter Tag decken den gewählten Zeitraum ab, Tage dazwischen komplett.",
+    "invalid_time_range": "„Bis“ muss nach „Von“ liegen.",
+    "quality": "Qualität",
+    "quality_best": "Beste Qualität",
+    "quality_smallest": "Kleinste Dateien",
+    "timelapse_off": "Aus",
+    "file_count": {
+      "one": "{count} Datei",
+      "other": "{count} Dateien"
+    },
+    "full_day": "Ganzer Tag",
+    "no_cameras": "Keine Kamera ausgewählt.",
+    "no_time_range": "Kein Zeitraum gewählt.",
+    "empty": "Keine Aufnahmen im gewählten Zeitraum.",
+    "calculating": "Berechne…",
+    "action": "Exportieren"
+  },
+  "delete": {
+    "action": "Aufnahmen löschen",
+    "selection": "Auswahl löschen",
+    "range_confirm": "Aufnahmen und Ereignisse im gewählten Bereich löschen? Gelöscht wird minutenweise, das lässt sich nicht rückgängig machen. Favoriten im Bereich werden ebenfalls gelöscht.",
+    "range_deleted": "Gewählter Bereich gelöscht",
+    "range_empty": "Im gewählten Bereich gibt es nichts zu löschen",
+    "range_too_recent": "Die gewählten Minuten werden noch geschrieben. Versuch es in ein paar Minuten nochmal.",
+    "locked_in_range": "Gesperrte Aufnahmen in diesem Bereich:",
+    "include_locked": "Gesperrte Aufnahmen mit löschen",
+    "include_locked_hint": "Aus lässt die gesperrten Stellen stehen und löscht den Rest.",
+    "event": "Ereignis löschen",
+    "events_confirm": {
+      "one": "Dieses Ereignis löschen? Das Video bleibt bis zur normalen Bereinigung auf der Platte.",
+      "other": "{count} ausgewählte Ereignisse löschen? Aufgenommenes Video bleibt bis zur normalen Bereinigung auf der Platte."
+    },
+    "events_deleted": {
+      "one": "Ereignis gelöscht",
+      "other": "{count} Ereignisse gelöscht"
+    },
+    "recording": "Aufnahme löschen",
+    "recording_confirm": "Dieses Ereignis und sein Video löschen? Gelöscht wird minutenweise, das lässt sich nicht rückgängig machen. Andere Ereignisse in diesen Minuten werden ebenfalls gelöscht.",
+    "recording_deleted": "Aufnahme gelöscht",
+    "recording_too_recent": "Das Video wird noch geschrieben. Versuch es in ein paar Minuten nochmal."
+  },
+  "lock": {
+    "action": "Aufnahmen sperren",
+    "selection": "Auswahl sperren",
+    "range_locked": "Gewählter Bereich gesperrt",
+    "duration": "Sperren für",
+    "for_days": {
+      "one": "{count} Tag sperren, danach gilt die normale Aufbewahrung",
+      "other": "{count} Tage sperren, danach gilt die normale Aufbewahrung"
+    },
+    "forever": "Für immer",
+    "until": "bis {time}",
+    "total_size": "Insgesamt {size} gesperrt",
+    "empty": "Keine gesperrten Aufnahmen",
+    "empty_hint": "Sperr einen Bereich in der Zeitleiste, dann bleibt er über die Aufbewahrung hinaus.",
+    "unlock": "Entsperren",
+    "requested": "Aufnahme auf Anfrage",
+    "permanently": "Für immer sperren",
+    "locked": "Gesperrt",
+    "title": "Gesperrte Aufnahmen"
+  },
+  "request": {
+    "title": "{camera} aufnehmen",
+    "action": "Aufnehmen",
+    "description": "Nimm die gewählten Qualitäten eine Weile auf, auch die, die die Kamera sonst nicht aufnimmt.",
+    "duration_off": "Aus",
+    "mode_continuous": "Nimmt dauerhaft auf",
+    "mode_event": "Nimmt bei Ereignissen auf",
+    "mode_adhoc": "Nimmt ad-hoc auf",
+    "mode_off": "Wird nicht aufgenommen",
+    "running_now": "Läuft gerade",
+    "running_until": "Bis {time}, noch {left}",
+    "running_locked": "Diese Aufnahme bleibt gesperrt.",
+    "stopped": "Aufnahme auf Anfrage gestoppt",
+    "shared_end_hint": "Qualitäten mit Aufnahme bei Ereignissen laufen gemeinsam bis zur längsten Zeit.",
+    "lock": "Aufnahme sperren",
+    "lock_hint": "Bleibt über die Aufbewahrung hinaus.",
+    "quality_required": "Wähle mindestens eine Qualität",
+    "started": "Aufnahme gestartet",
+    "unavailable": "Die Kamera nimmt gerade nicht auf. Schalte zuerst ihre Aufnahme ein."
+  },
+  "filter": {
+    "time_range": "Zeitraum",
+    "and": "UND",
+    "or": "ODER",
+    "all_labels": "Alle Labels",
+    "all_triggers": "Alle Trigger",
+    "all_vehicles": "Alle Fahrzeuge",
+    "only_with_recordings": "Nur mit Aufnahme",
+    "favorites_only": "Nur Favoriten",
+    "favorites_only_hint": "Favoriten werden nie automatisch gelöscht.",
+    "labels": "Labels",
+    "attributes": "Attribute",
+    "triggers": "Trigger",
+    "sounds": "Geräusche",
+    "kind": "Anzeigen",
+    "kind_all": "Alle",
+    "kind_episodes": "Episoden",
+    "kind_episodes_hint": "Für Episoden gelten nur Kamera, Zeitraum und die Ansichtsoptionen.",
+    "reset": "Filter zurücksetzen",
+    "confidence": "Konfidenz",
+    "date": "Datum",
+    "ungroup": "Aufteilen",
+    "ungroup_hint": "Eine Karte pro Moment statt pro Ereignis.",
+    "only_with_recordings_hint": "Blendet Ereignisse und Episoden ohne gespeicherte Aufnahme aus.",
+    "view_options": "Ansichtsoptionen"
+  },
+  "page": {
+    "download_failed": "Download fehlgeschlagen",
+    "assistant_prompt": "Was ist in der Aufnahme von {camera} um {time} passiert? Ereignis-ID {id}. Zeig mir das Bild und sag mir, was du siehst.",
+    "second_angle": "Zweiter Winkel",
+    "story": "Story",
+    "no_preview": "Keine Vorschau",
+    "previous_picture": "Vorheriges Bild",
+    "next_picture": "Nächstes Bild",
+    "more_actions": "Weitere Aktionen",
+    "add_favorite": "Zu Favoriten hinzufügen",
+    "remove_favorite": "Aus Favoriten entfernen",
+    "download": "Aufnahme herunterladen",
+    "empty": "Keine Aufnahmen gefunden",
+    "empty_hint": "Aufnahmen erscheinen hier, sobald deine Kameras etwas aufnehmen.",
+    "no_matches_hint": "Ändere die Filter.",
+    "load_failed": "Die Aufnahmen konnten nicht geladen werden",
+    "load_failed_hint": "Prüf die Verbindung zum Server und versuche es noch einmal.",
+    "unavailable": "Aufnahmen nicht verfügbar",
+    "plugin_not_running": "Das NVR-Plugin läuft nicht.",
+    "select_events": "Ereignisse auswählen"
+  },
+  "face": {
+    "correct": "Person korrigieren",
+    "mark_unknown": "Als unbekannt markieren",
+    "updated": "Person aktualisiert",
+    "identified_as": "Erkannt als",
+    "right_person": "Richtige Person",
+    "unknown": "Unbekannt",
+    "unclear_hint": "Kein klares Gesicht. Nur der Name ändert sich, das Bild wird nicht für die Erkennung verwendet."
+  },
+  "count": {
+    "recordings": {
+      "one": "{count} Aufnahme",
+      "other": "{count} Aufnahmen"
+    },
+    "recordings_of": {
+      "one": "{shown} von {count} Aufnahme",
+      "other": "{shown} von {count} Aufnahmen"
+    },
+    "episodes": {
+      "one": "{count} Episode",
+      "other": "{count} Episoden"
+    },
+    "episodes_of": {
+      "one": "{shown} von {count} Episode",
+      "other": "{shown} von {count} Episoden"
+    },
+    "recordings_of_more": {
+      "one": "{shown} von {count}+ Aufnahme",
+      "other": "{shown} von {count}+ Aufnahmen"
+    },
+    "episodes_of_more": {
+      "one": "{shown} von {count}+ Episode",
+      "other": "{shown} von {count}+ Episoden"
+    }
+  }
+}

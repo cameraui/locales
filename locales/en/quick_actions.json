@@ -1,0 +1,187 @@
+{
+  "mute": {
+    "automation_camera_count": {
+      "one": "An automation turned push off for {count} camera",
+      "other": "An automation turned push off for {count} cameras"
+    },
+    "automation_cameras": "An automation turned push off for {cameras}",
+    "automation_everyone": "An automation turned push off for everyone",
+    "automation_user": "An automation turned your push off",
+    "camera_muted_until": "This camera is muted until {time}",
+    "camera_muted_until_no_end": "This camera is muted until you turn it back on",
+    "action": "Mute notifications",
+    "mute_camera": "Mute this camera for 1 hour",
+    "for_hours": {
+      "one": "Mute for {count} hour",
+      "other": "Mute for {count} hours"
+    },
+    "for_no_end": "Until I turn them back on",
+    "muted_until": "Muted until {time}",
+    "muted_until_no_end": "Muted until you turn them back on",
+    "unmute": "Unmute",
+    "unmute_camera": "Muted until {time}, unmute",
+    "unmute_camera_no_end": "Muted, unmute",
+    "label": "Mute notifications",
+    "title": "Notifications",
+    "idle": "on",
+    "on": "muted",
+    "idle_title": "On",
+    "on_title": "Muted",
+    "start": "Mute",
+    "start_all": "Mute all",
+    "start_for": "Mute for {duration}",
+    "start_for_label": "Mute for",
+    "start_no_end": "Mute",
+    "end": "Unmute",
+    "end_all": "Unmute all",
+    "starting": "Muting…",
+    "ending": "Unmuting…",
+    "on_until": "muted until {time}",
+    "on_partly": {
+      "one": "{count} of {total} muted",
+      "other": "{count} of {total} muted"
+    },
+    "status": "Notifications muted",
+    "status_until": "Notifications muted until {time}",
+    "status_left": "Notifications muted, {duration} left",
+    "status_partly": {
+      "one": "Notifications: {count} of {total} muted",
+      "other": "Notifications: {count} of {total} muted"
+    }
+  },
+  "privacy": {
+    "turn_on": "Turn on privacy mode",
+    "turn_off": "End privacy mode",
+    "hint": "Live view and snapshots are hidden",
+    "label": "Privacy mode",
+    "status_until": "Privacy mode until {time}",
+    "title": "Privacy",
+    "idle": "off",
+    "on": "on",
+    "idle_title": "Off",
+    "on_title": "On",
+    "start": "Turn on",
+    "start_all": "Turn on for all",
+    "start_for": "Turn on for {duration}",
+    "start_for_label": "Turn on for",
+    "start_no_end": "Turn on with no end",
+    "end": "Turn off",
+    "end_all": "Turn off for all",
+    "starting": "Turning on…",
+    "ending": "Turning off…",
+    "on_until": "on until {time}",
+    "on_since": "on since {time}",
+    "on_title_since": "On since {time}",
+    "on_partly": {
+      "one": "{count} of {total} on",
+      "other": "{count} of {total} on"
+    },
+    "status": "Privacy mode on",
+    "status_since": "Privacy mode since {time}",
+    "status_left": "Privacy mode on, {duration} left",
+    "status_partly": {
+      "one": "Privacy mode: {count} of {total} on",
+      "other": "Privacy mode: {count} of {total} on"
+    }
+  },
+  "snooze": {
+    "status": "Detection paused",
+    "status_until": "Detection paused until {time}",
+    "label": "Pause detection",
+    "resume": "Resume detection",
+    "title": "Detection",
+    "idle": "running",
+    "on": "paused",
+    "idle_title": "Running",
+    "on_title": "Paused",
+    "start_all": "Pause all",
+    "start_for": "Pause for {duration}",
+    "start_for_label": "Pause for",
+    "start_no_end": "Pause with no end",
+    "end_all": "Resume all",
+    "starting": "Pausing…",
+    "ending": "Resuming…",
+    "start": "Pause",
+    "end": "Resume",
+    "on_until": "paused until {time}",
+    "on_since": "paused since {time}",
+    "on_title_since": "Paused since {time}",
+    "on_partly": {
+      "one": "{count} of {total} paused",
+      "other": "{count} of {total} paused"
+    },
+    "status_since": "Detection paused since {time}",
+    "status_left": "Detection paused, {duration} left",
+    "status_partly": {
+      "one": "Detection: {count} of {total} paused",
+      "other": "Detection: {count} of {total} paused"
+    }
+  },
+  "recording": {
+    "status": "Recording paused",
+    "status_until": "Recording paused until {time}",
+    "label": "Pause recording",
+    "resume": "Resume recording",
+    "title": "Recording",
+    "idle": "running",
+    "on": "paused",
+    "idle_title": "Running",
+    "on_title": "Paused",
+    "start_all": "Pause all",
+    "start_for": "Pause for {duration}",
+    "start_for_label": "Pause for",
+    "start_no_end": "Pause with no end",
+    "end_all": "Resume all",
+    "starting": "Pausing…",
+    "ending": "Resuming…",
+    "hold_hint": "Hold to pause",
+    "start": "Pause",
+    "end": "Resume",
+    "on_until": "paused until {time}",
+    "on_since": "paused since {time}",
+    "on_title_since": "Paused since {time}",
+    "on_partly": {
+      "one": "{count} of {total} paused",
+      "other": "{count} of {total} paused"
+    },
+    "status_since": "Recording paused since {time}",
+    "status_left": "Recording paused, {duration} left",
+    "status_partly": {
+      "one": "Recording: {count} of {total} paused",
+      "other": "Recording: {count} of {total} paused"
+    },
+    "start_for_hold": "Pause for {duration}, hold",
+    "start_no_end_hold": "Pause with no end, hold"
+  },
+  "menu": {
+    "all_cameras": "All cameras",
+    "options": "Action options",
+    "duration": "Tap duration",
+    "until": "until {time}",
+    "since": "since {time}",
+    "count": "{count} of {total}",
+    "unavailable": "Unavailable",
+    "all_running": "all running",
+    "all_running_title": "All running",
+    "off_names": {
+      "one": "{count} changed: {names}",
+      "other": "{count} changed: {names}"
+    },
+    "camera_state": "{name}: {state}",
+    "resume_all": "Resume all",
+    "extend": "Extend by 1 hour",
+    "failed": "Not changed: {names}"
+  },
+  "unavailable": {
+    "no_cameras": "No cameras yet",
+    "no_cameras_room": "No camera in this room",
+    "no_nvr": "No NVR plugin",
+    "no_recording": "No camera records",
+    "notifications_off": "Notifications off",
+    "no_cameras_hint": "Add a camera.",
+    "no_cameras_room_hint": "Add a camera to this room.",
+    "no_nvr_hint": "Recordings need an NVR plugin.",
+    "no_recording_hint": "Turn on recording for a camera.",
+    "notifications_off_hint": "Notifications are off in your settings."
+  }
+}

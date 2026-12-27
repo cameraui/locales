@@ -1,0 +1,69 @@
+{
+  "test": {
+    "no_sound": "Kein Geräusch erkannt",
+    "action": "Erkennen",
+    "settings": "Interface-Konfiguration",
+    "nothing_detected": "In diesem Bild wurde nichts erkannt",
+    "no_settings": "Keine Interface-Konfiguration verfügbar",
+    "query_placeholder": "Beschreibe, was du siehst…",
+    "no_vector": "Für dieses Bild kam kein Vektor",
+    "find_similar": "Ähnlich aussehende Personen suchen",
+    "picture_without_outline": "Für dieses Bild kam kein Umriss",
+    "no_outline": "Kein Umriss",
+    "whole_picture": "Ganzes Bild",
+    "embeddings": {
+      "one": "{count} Embedding",
+      "other": "{count} Embeddings"
+    },
+    "dimensions": {
+      "one": "{count} Dimension",
+      "other": "{count} Dimensionen"
+    },
+    "score_match": "Treffer",
+    "score_possible": "Möglich",
+    "score_no_match": "Kein Treffer",
+    "picture_alt": "Testbild",
+    "video_unsupported": "Dieser Browser kann das Video nicht abspielen",
+    "audio_unsupported": "Dieser Browser kann den Ton nicht abspielen"
+  },
+  "file": {
+    "required_audio": "Audiodatei erforderlich",
+    "too_large": "Datei zu groß",
+    "required_image": "Bild erforderlich",
+    "only_one_audio": "Es ist nur ein Audio erlaubt",
+    "only_one_image": "Es ist nur ein Bild erlaubt",
+    "only_one_video": "Es ist nur ein Video erlaubt",
+    "required_video": "Video erforderlich"
+  },
+  "drop": {
+    "audioDetection": "Audio ablegen oder auswählen, um Geräusche zu erkennen",
+    "clipDetection": "Bild ablegen oder auswählen für die semantische Suche",
+    "classifierDetection": "Bild ablegen oder auswählen, um es zu klassifizieren",
+    "faceDetection": "Bild ablegen oder auswählen, um Gesichter zu erkennen",
+    "faceRecognition": "Bild ablegen oder auswählen, um ein Gesicht zuzuordnen",
+    "personEmbedding": "Bild einer Person ablegen oder auswählen",
+    "segmentation": "Bild ablegen oder auswählen, um seine Objekte zu umreißen",
+    "licensePlateDetection": "Bild ablegen oder auswählen, um Kennzeichen zu erkennen",
+    "objectDetection": "Bild ablegen oder auswählen, um Objekte zu erkennen",
+    "motionDetection": "Video ablegen oder auswählen, um Bewegung zu erkennen"
+  },
+  "face": {
+    "landmark_confidence": "Landmarken-Konfidenz {percent}",
+    "recognize": "Zuordnen",
+    "nobody_recognized": "Niemand erkannt",
+    "none_found": "Kein Gesicht in diesem Bild gefunden",
+    "needs_nvr": "Zum Zuordnen wird das NVR-Plugin gebraucht, dort liegen die hinterlegten Personen"
+  },
+  "tab": {
+    "motion_detection": "Bewegungserkennung",
+    "object_detection": "Objekterkennung",
+    "audio_detection": "Geräuscherkennung",
+    "face_detection": "Gesichtserkennung",
+    "face_recognition": "Gesichts-Zuordnung",
+    "person_embedding": "Personen-Wiedererkennung",
+    "segmentation": "Segmentierung",
+    "license_plate_detection": "Kennzeichenerkennung",
+    "classifier_detection": "Bildklassifizierung",
+    "clip_detection": "Semantische Suche (CLIP)"
+  }
+}

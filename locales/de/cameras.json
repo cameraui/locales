@@ -1,0 +1,230 @@
+{
+  "event": {
+    "empty": "Keine aktuellen Ereignisse",
+    "unavailable": "Ereignisse nicht verfügbar, das NVR-Plugin läuft nicht",
+    "filter": "Letzte Ereignisse filtern",
+    "filter_hint": "Wähle die Kameras, deren Ereignisse hier erscheinen. Ausgeblendete Ereignisse werden weiter erkannt und aufgezeichnet.",
+    "filter_shown": {
+      "one": "Auf {shown} von {count} Kamera sichtbar",
+      "other": "Auf {shown} von {count} Kameras sichtbar"
+    },
+    "filter_hidden": "Auf allen Kameras ausgeblendet"
+  },
+  "page": {
+    "all": "Alle Kameras",
+    "view_detections": "Erkennungen",
+    "view_find": "Suche",
+    "recordings_filter": "Aufnahmen filtern",
+    "recordings_filter_hint": "Grenzt ein, was der Filter der Zeitleiste dieser Kamera zeigt.",
+    "view_timeline": "Zeitleiste",
+    "get_started": "Jetzt starten",
+    "empty": "Keine Kameras verfügbar",
+    "empty_hint": "Füge deine erste Kamera hinzu, um zu überwachen und aufzuzeichnen.",
+    "remove_selected": "Ausgewählte Kameras entfernen",
+    "open": "Kamera öffnen",
+    "count": {
+      "one": "{count} Kamera",
+      "other": "{count} Kameras"
+    },
+    "options": "Kamera-Optionen",
+    "select": "Kameras auswählen"
+  },
+  "source": {
+    "title": "Quellen",
+    "remove": "Quelle entfernen",
+    "remove_confirm": "Quelle \"{name}\" entfernen? Die Änderung greift erst beim Speichern.",
+    "label": "Quelle",
+    "audio": "Ton",
+    "named": "Quelle: {name}",
+    "protocol_info": "Informationen zum gewählten Protokoll",
+    "remove_url": "URL entfernen",
+    "name_hint": "Name des Streams, pro Kamera eindeutig.",
+    "number": "Quelle {number}",
+    "test": "Kameraquelle testen",
+    "add_url": "URL hinzufügen",
+    "audio_codec_hint": "Der erkannte Audio-Codec für diesen Stream.",
+    "connections_hint": "Anzahl der aktiven Verbindungen, die diesen Stream derzeit nutzen.",
+    "hot_mode_hint": "Lässt die Verbindung zur Kamera aktiv, um die Verzögerung zu minimieren.",
+    "pip_source_hint": "Wähle eine Kameraquelle für die Bild-in-Bild-Anzeige.",
+    "preload_hint": "Lädt den Stream vorab, damit die Kameraansicht schneller öffnet.",
+    "audio_track_hint": "Behält die Audiospur dieser Quelle.",
+    "two_way_audio_hint": "Behält den Rücksprechkanal dieser Quelle und den Mikrofon-Button.",
+    "stream_timeout_hint": "Sekunden ohne Video, bevor der Stream neu verbunden wird. Leer lässt den Standard: 5 bei Kameras, 60 bei Plugin-Quellen.",
+    "connection_timeout_hint": "Sekunden, die die Kamera für jeden Verbindungsschritt bekommt. Für langsam aufwachende Kameras erhöhen. Leer bedeutet 5.",
+    "role_hint": "Wofür diese Quelle genutzt wird: hohe, mittlere oder niedrige Auflösung fürs Streaming, Snapshot für Standbilder.",
+    "url_hint": "Füge die komplette Stream-URL inklusive Protokoll ein.",
+    "detected_protocol": "Erkanntes Protokoll: {protocol}",
+    "urls_hint": "Mit mehreren URLs lassen sich Codecs kombinieren, z. B. Video aus der einen und Audio aus der anderen, für bessere Wiedergabe.",
+    "use_for_snapshot_hint": "Snapshots kommen von dieser Quelle, sonst von der mit der niedrigsten Auflösung. Eine Quelle mit der Rolle Snapshot geht vor.",
+    "video_codec_hint": "Der erkannte Video-Codec für diesen Stream.",
+    "audio_codec": "Audio-Codec",
+    "stream_status": "Stream-Status",
+    "hot_mode": "Hot-Modus",
+    "pip_source": "Bild-in-Bild-Quelle",
+    "preload": "Vorladen",
+    "audio_track": "Audiospur",
+    "two_way_audio": "Gegensprechen",
+    "stream_timeout": "Stream-Timeout",
+    "connection_timeout": "Verbindungs-Timeout",
+    "name": "Quellenname",
+    "role": "Quellenrolle",
+    "urls": "URLs",
+    "use_for_snapshot": "Für Snapshot verwenden",
+    "video_codec": "Video-Codec",
+    "copy_details": "Stream-Details kopieren",
+    "probe_failed": "Quelle konnte nicht geprüft werden, bitte erneut versuchen",
+    "managed_hint": "Diese Quelle wird von camera.ui verwaltet und kann nicht bearbeitet werden.",
+    "preview": "Vorschau",
+    "pip_none": "Keine"
+  },
+  "overview": {
+    "last_motion": "Letzte Bewegung",
+    "motion_active": "Aktiv",
+    "no_motion": "Keine Bewegung erkannt"
+  },
+  "plugin": {
+    "categories": "Kategorien",
+    "manage": "Plugins verwalten",
+    "more": "Weitere Plugins",
+    "no_settings": "Dieses Plugin hat keine kameraspezifischen Einstellungen",
+    "none_enabled": "Keine Plugins aktiviert",
+    "none_found": "Keine Plugins gefunden",
+    "object_assist": "Objekt-Assistenz",
+    "settings": "Plugin-Einstellungen"
+  },
+  "plugin_category": {
+    "cameraController": "Kamera",
+    "hub": "Hub",
+    "more": "Mehr",
+    "detection": "Erkennung",
+    "core": "Kern",
+    "accessories": "Zubehör"
+  },
+  "sensor": {
+    "types": "Sensortypen",
+    "empty": "Keine Sensoren verfügbar",
+    "assign": "Sensor zuweisen",
+    "adopt_first": "Übernimm zuerst einen Sensor auf der Seite Sensoren",
+    "open_list": "Sensoren öffnen",
+    "no_settings": "Dieser Sensor hat keine Einstellungen",
+    "settings": "Sensor-Einstellungen",
+    "select_to_use": "Nochmal wählen, um ihn auf dieser Kamera zu nutzen",
+    "select_to_release": "Nochmal wählen, um ihn nicht mehr zu nutzen",
+    "select_to_replace": "Nochmal wählen, um ihn statt {name} zu nutzen",
+    "event_source": "Quelle",
+    "event_source_hint": "Löst auf dieser Kamera Ereignisse aus."
+  },
+  "state": {
+    "idle": "Inaktiv",
+    "connecting": "Verbindet",
+    "partial": "Teilweise",
+    "disabled": "Diese Kamera ist deaktiviert",
+    "disabled_hint": "Aktiviere die Kamera, um den Livestream und die Erkennung zu starten."
+  },
+  "add": {
+    "action": "Kamera hinzufügen",
+    "another_source": "Weitere Quelle",
+    "camera_hint": "So erscheint die Kamera in camera.ui.",
+    "connection_cloud": "Cloud",
+    "connection_local": "Lokal",
+    "keep_ready": "Streams bereithalten",
+    "keep_ready_hint": "Hot-Modus und Vorladen für jede Quelle, damit die Live-Ansicht ohne Verzögerung startet.",
+    "operation_hint": "Stromversorgung und Verbindung legen die Werte darunter fest, jeder lässt sich ändern.",
+    "hub_plugin_hint": "Gibt die Kamera an ein anderes System weiter.",
+    "plugins_hint": "Wähle die Plugins für diese Kamera.",
+    "power": "Stromversorgung",
+    "power_battery": "Akku",
+    "power_mains": "Netz",
+    "source_role_hint": "Wofür camera.ui den Stream nutzt.",
+    "sources_hint": "Woher camera.ui das Video holt.",
+    "sources_adopted_hint": "Vom Plugin ausgefüllt, meist gibt es hier nichts zu ändern."
+  },
+  "delete": {
+    "confirm": {
+      "one": "Diese Kamera entfernen?",
+      "other": "Diese {count} Kameras entfernen?"
+    },
+    "with_recordings": "Aufnahmen und Ereignisse ebenfalls löschen",
+    "with_recordings_hint": "Favoriten eingeschlossen. Sonst bleiben sie, bis die Aufbewahrung sie entfernt."
+  },
+  "room": {
+    "delete_confirm": "Den Raum \"{name}\" löschen? Seine Kameras und ihre Sensoren wechseln nach \"Standard\", andere Sensoren verlieren ihren Raum, und er verschwindet aus dem Grundriss.",
+    "new": "Neuer Raum",
+    "create": "Neuen Raum erstellen",
+    "delete": "Raum löschen",
+    "assign_hint": "Diese Kamera einem Raum zur Gruppierung zuweisen.",
+    "name_placeholder": "Name des neuen Raums",
+    "default": "Standard",
+    "name_new": "{name} (neu)",
+    "no_level": "Ohne Ebene"
+  },
+  "message": {
+    "added": "Kamera hinzugefügt",
+    "recordings_not_deleted": "Kamera entfernt, ihre Aufnahmen ließen sich nicht löschen",
+    "removed": {
+      "one": "Kamera entfernt",
+      "other": "{count} Kameras entfernt"
+    },
+    "updated": "Kamera aktualisiert"
+  },
+  "share": {
+    "code": "Zugangscode",
+    "action": "Kamera teilen",
+    "code_hint": "Speichere diesen Code, er kann später nicht mehr abgerufen werden.",
+    "copy_link": "Link kopieren",
+    "created": "Erstellt",
+    "expires": "Läuft ab",
+    "label": "Bezeichnung",
+    "label_placeholder": "Optionale Bezeichnung",
+    "link": "Share-Link",
+    "max_viewers": "Max. Zuschauer",
+    "needs_cloud": "Share-Links funktionieren nur mit Cloud-Zugriff. Unter Einstellungen → Fernzugriff einschalten.",
+    "empty": "Keine aktiven Share-Links",
+    "link_created": "Share-Link erstellt",
+    "link_revoked": "Share-Link widerrufen",
+    "share_link": "Teilen",
+    "message_title": "Kamera-Stream",
+    "expires_after": "Gültig für",
+    "turn": "TURN-Server mitgeben",
+    "turn_hint": "Hilft Zuschauern, deren Netz direkte Verbindungen blockiert. Sie erhalten das TURN-Passwort und behalten es, auch wenn der Link abläuft.",
+    "unlimited": "Unbegrenzt",
+    "viewers": "Zuschauer",
+    "title": "Freigaben"
+  },
+  "device": {
+    "confirm": "Kamera bestätigen",
+    "hidden": {
+      "one": "Gerät ausgeblendet",
+      "other": "{count} Geräte ausgeblendet"
+    },
+    "unhidden": "Gerät eingeblendet",
+    "hide_hidden": "Ausgeblendete Geräte verstecken",
+    "native_id": "Native ID",
+    "no_settings": "Keine zusätzlichen Einstellungen für dieses Gerät erforderlich.",
+    "empty": "Keine Geräte gefunden",
+    "empty_hint": "Stelle sicher, dass deine Kameras eingeschaltet und mit dem gleichen Netzwerk verbunden sind.",
+    "provider": "Anbieter",
+    "rescan": "Neu scannen",
+    "rescan_finished": "Neuer Scan abgeschlossen",
+    "scanning": "Scanne…",
+    "scanning_hint": "Suche nach Kameras im Netzwerk. Das kann einen Moment dauern.",
+    "show_hidden": {
+      "one": "{count} ausgeblendetes Gerät anzeigen",
+      "other": "{count} ausgeblendete Geräte anzeigen"
+    },
+    "status_added": "Hinzugefügt",
+    "adopted": "Verbundene Kameras",
+    "status_adopting": "Verbinde…",
+    "status_discovered": "Entdeckt",
+    "none_discovered": "Noch keine Geräte entdeckt",
+    "none_adopted": "Noch keine Kameras verbunden",
+    "unknown": "Unbekannt",
+    "select": "Geräte auswählen",
+    "hide_selected": "Ausgewählte Geräte ausblenden",
+    "bulk_failed": {
+      "one": "{count} fehlgeschlagen",
+      "other": "{count} fehlgeschlagen"
+    },
+    "connect_to": "{name} verbinden"
+  }
+}

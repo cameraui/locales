@@ -1,0 +1,202 @@
+{
+  "library": {
+    "groups": "Groups",
+    "scenes": "Scenes",
+    "drag_hint": "Drag a widget to its place, or click it to add it at the end.",
+    "tap_hint": "Hold a widget and drag it into place, or tap it.",
+    "title": "Widgets",
+    "search": "Search widgets",
+    "on_page": "On this page"
+  },
+  "scene": {
+    "kind": "Scene",
+    "run": "Run {name}",
+    "started": "Started",
+    "failed": "Failed {ago}"
+  },
+  "floorplan": {
+    "open": "Open the floor plan of {level}",
+    "empty": "No rooms on this level yet.",
+    "lit_count": {
+      "one": "{count} room with light",
+      "other": "{count} rooms with light"
+    },
+    "motion_rooms": "Motion: {rooms}",
+    "open_rooms": "Open: {rooms}",
+    "more_rooms": {
+      "one": "One more room",
+      "other": "{count} more rooms"
+    },
+    "motion_count": {
+      "one": "Motion in {count} room",
+      "other": "Motion in {count} rooms"
+    },
+    "open_count": {
+      "one": "{count} room open",
+      "other": "{count} rooms open"
+    }
+  },
+  "camera": {
+    "options": "Camera options",
+    "actions": "Camera actions",
+    "disable": "Disable camera",
+    "enable": "Enable camera",
+    "members": "Cameras in this card",
+    "rotate": "Switch cameras",
+    "rotate_off": "By hand",
+    "rotate_seconds": {
+      "one": "Every second",
+      "other": "Every {count} seconds"
+    },
+    "rotate_minutes": {
+      "one": "Every minute",
+      "other": "Every {count} minutes"
+    },
+    "follow": "Jump to a camera",
+    "follow_off": "Never",
+    "follow_motion": "On motion",
+    "follow_detection": "On a detection",
+    "empty": "No cameras on this page",
+    "empty_hint": "Edit the page to show them again.",
+    "watch_live": "Watch live",
+    "back_to_snapshot": "Back to snapshot",
+    "talk": "Talk",
+    "stop_talking": "Stop talking",
+    "fullscreen": "Fullscreen"
+  },
+  "page": {
+    "house": "Home",
+    "tabs": "Pages",
+    "empty": "Nothing here yet",
+    "empty_hint": "Edit the page to add things from any room.",
+    "edit": "Edit page",
+    "kiosk": "Kiosk mode",
+    "exit_kiosk": "Exit kiosk mode",
+    "show_device": "Show {name}",
+    "number": "Page {number}",
+    "loading": "Loading the dashboard"
+  },
+  "room": {
+    "empty": "This room is empty",
+    "empty_hint": "Cameras and sensors show up here once you add them.",
+    "none": "No room",
+    "arrange_hint": "Drag the grip to change the order.",
+    "arrange": "Arrange rooms",
+    "all": "All rooms",
+    "current": "Room: {name}",
+    "hidden": "Hidden",
+    "move": "Move {name}",
+    "earlier": "Earlier rooms",
+    "more": "More rooms",
+    "hide": "Hide {name}",
+    "show": "Show {name}"
+  },
+  "edit": {
+    "remove_widget": "Remove widget",
+    "change_size": "Change size",
+    "page": "Page",
+    "new_devices": "Show new devices",
+    "new_devices_hint": "New cameras and devices of this room appear on their own.",
+    "show_categories": "Show categories",
+    "show_categories_hint": "The bar with lights, climate, security and more.",
+    "clear_page": "Clear page",
+    "reset_page": "Reset page",
+    "arrange_hint": "Close the gaps and tidy up the page"
+  },
+  "size": {
+    "small": "Small",
+    "mini": "Mini",
+    "row": "Row",
+    "tile": "Tile",
+    "widget": "Widget",
+    "medium": "Medium",
+    "large": "Large",
+    "full": "Full width"
+  },
+  "note": {
+    "title": "Notices",
+    "empty": "All good",
+    "count": {
+      "one": "{count} notice",
+      "other": "{count} notices"
+    }
+  },
+  "note_kind": {
+    "alarm": "Alarm",
+    "open": "Open",
+    "unlocked": "Unlocked",
+    "battery": "Battery low",
+    "offline": "Unreachable"
+  },
+  "dock": {
+    "title": "Categories",
+    "add": "Add category",
+    "remove": "Remove {name}",
+    "none": "None yet",
+    "empty": "Nothing here yet."
+  },
+  "dock_category": {
+    "light": "Lights",
+    "climate": "Climate",
+    "security": "Security",
+    "locks": "Locks",
+    "openings": "Doors and windows",
+    "media": "Media"
+  },
+  "profile": {
+    "default": "Default",
+    "numbered": "Profile {number}",
+    "current_automatic": "Profile: {name}, automatic",
+    "current_kept": "Profile: {name}, kept on this device",
+    "automatic": "Automatic",
+    "automatic_shows": "Showing {name}",
+    "default_hint": "When no rule fits",
+    "no_rule": "Only when picked",
+    "new": "New profile",
+    "edit": "Edit profile",
+    "delete": "Delete profile",
+    "delete_confirm": "Delete profile {name}? Devices showing it switch to another one.",
+    "start": "Start with",
+    "start_empty": "Empty",
+    "start_copy": "Copy of {name}",
+    "rule": "Show automatically",
+    "rule_hint": "Empty fields don't count. Without a rule you pick the profile by hand.",
+    "orientation_any": "Any",
+    "orientation_portrait": "Portrait",
+    "orientation_landscape": "Landscape",
+    "range_min": "from",
+    "range_max": "to",
+    "window_portrait": "This window: {width} × {height} px, portrait",
+    "window_landscape": "This window: {width} × {height} px, landscape",
+    "use_window": "Use this window",
+    "rule_width_range": "{min} to {max} px wide",
+    "rule_width_from": "from {min} px wide",
+    "rule_width_to": "up to {max} px wide",
+    "rule_height_range": "{min} to {max} px high",
+    "rule_height_from": "from {min} px high",
+    "rule_height_to": "up to {max} px high"
+  },
+  "group": {
+    "default_name": "Group",
+    "count_on_of": {
+      "one": "{count} of {total} on",
+      "other": "{count} of {total} on"
+    },
+    "name": "Group name",
+    "take_out": "Take {name} out of the group",
+    "device": {
+      "one": "Device with {count} sensor",
+      "other": "Device with {count} sensors"
+    },
+    "create": "Make a group",
+    "join": "Add to {name}",
+    "dissolve": "Ungroup",
+    "create_as": "Group as {name}",
+    "members": "Members",
+    "join_actions": "Add to Cameras"
+  },
+  "clock": {
+    "title": "Clock",
+    "week": "Week {week}"
+  }
+}

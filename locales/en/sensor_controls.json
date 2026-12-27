@@ -1,0 +1,102 @@
+{
+  "tile": {
+    "more_options": {
+      "one": "{count} more",
+      "other": "{count} more"
+    },
+    "remove_from_image": "Remove from image",
+    "toggle": "Turn on or off",
+    "target": "Target",
+    "show_live": "Show live",
+    "show_snapshot": "Show snapshot",
+    "controls": "Controls"
+  },
+  "lock": {
+    "more_locks": {
+      "one": "{count} more lock",
+      "other": "{count} more locks"
+    },
+    "hold_to_unlock": "Hold to unlock",
+    "tap_to_lock": "Tap to lock",
+    "lock": "Lock",
+    "unlock": "Unlock"
+  },
+  "doorbell": {
+    "ring": "Ring"
+  },
+  "cover": {
+    "open": "Open",
+    "close": "Close",
+    "slats": "Slats",
+    "stop": "Stop",
+    "hold_to_open": "Hold to open",
+    "tap_to_close": "Tap to close"
+  },
+  "valve": {
+    "open": "Open",
+    "close": "Close",
+    "hold_to_open": "Hold to open"
+  },
+  "thermostat": {
+    "colder": "Colder",
+    "warmer": "Warmer"
+  },
+  "humidifier": {
+    "drier": "Drier",
+    "more_humid": "More humid"
+  },
+  "chime": {
+    "play": "Play",
+    "stop": "Stop"
+  },
+  "display": {
+    "message": "Message",
+    "show": "Show",
+    "clear": "Clear",
+    "until_cleared": "Until cleared"
+  },
+  "securitySystem": {
+    "disarm": "Disarm",
+    "hold_to_disarm": "Hold to disarm"
+  },
+  "siren": {
+    "hold_to_sound": "Hold to sound",
+    "tap_to_silence": "Tap to turn off",
+    "sound": "Sound",
+    "silence": "Turn off",
+    "silence_short": "Off"
+  },
+  "result": {
+    "waiting": "waiting for the device",
+    "failed": "The device reported an error",
+    "unconfirmed": "Not applied"
+  },
+  "light": {
+    "warm": "Warm",
+    "neutral": "Neutral",
+    "cool": "Cool"
+  },
+  "scene": {
+    "run": "Run"
+  },
+  "vacuum": {
+    "start": "Start",
+    "pause": "Pause",
+    "stop": "Stop",
+    "dock": "Dock",
+    "locate": "Locate",
+    "spot": "Spot clean"
+  },
+  "lawnMower": {
+    "start": "Start",
+    "pause": "Pause",
+    "dock": "Dock"
+  },
+  "mediaPlayer": {
+    "play": "Play",
+    "pause": "Pause",
+    "stop": "Stop",
+    "next": "Next",
+    "previous": "Previous"
+  }
+}

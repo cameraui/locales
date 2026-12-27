@@ -1,0 +1,187 @@
+{
+  "mute": {
+    "automation_camera_count": {
+      "one": "Eine Automation hat Push für {count} Kamera ausgeschaltet",
+      "other": "Eine Automation hat Push für {count} Kameras ausgeschaltet"
+    },
+    "automation_cameras": "Eine Automation hat Push für {cameras} ausgeschaltet",
+    "automation_everyone": "Eine Automation hat Push für alle ausgeschaltet",
+    "automation_user": "Eine Automation hat deinen Push ausgeschaltet",
+    "camera_muted_until": "Diese Kamera ist stumm bis {time}",
+    "camera_muted_until_no_end": "Diese Kamera ist stumm, bis du sie wieder einschaltest",
+    "action": "Benachrichtigungen stummschalten",
+    "mute_camera": "Diese Kamera 1 Stunde stummschalten",
+    "for_hours": {
+      "one": "Für {count} Stunde stummschalten",
+      "other": "Für {count} Stunden stummschalten"
+    },
+    "for_no_end": "Bis ich sie wieder einschalte",
+    "muted_until": "Stumm bis {time}",
+    "muted_until_no_end": "Stumm, bis du sie wieder einschaltest",
+    "unmute": "Wieder einschalten",
+    "unmute_camera": "Stumm bis {time}, wieder einschalten",
+    "unmute_camera_no_end": "Stumm, wieder einschalten",
+    "label": "Benachrichtigungen stumm",
+    "title": "Benachrichtigungen",
+    "idle": "an",
+    "on": "stumm",
+    "idle_title": "An",
+    "on_title": "Stumm",
+    "start": "Stumm",
+    "start_all": "Alle stumm",
+    "start_for": "Für {duration} stummschalten",
+    "start_for_label": "Stumm für",
+    "start_no_end": "Stummschalten",
+    "end": "Wieder an",
+    "end_all": "Alle wieder an",
+    "starting": "Schalte stumm…",
+    "ending": "Schalte an…",
+    "on_until": "stumm bis {time}",
+    "on_partly": {
+      "one": "{count} von {total} stumm",
+      "other": "{count} von {total} stumm"
+    },
+    "status": "Benachrichtigungen stumm",
+    "status_until": "Benachrichtigungen stumm bis {time}",
+    "status_left": "Benachrichtigungen stumm, noch {duration}",
+    "status_partly": {
+      "one": "Benachrichtigungen: {count} von {total} stumm",
+      "other": "Benachrichtigungen: {count} von {total} stumm"
+    }
+  },
+  "privacy": {
+    "turn_on": "Privatsphäre-Modus einschalten",
+    "turn_off": "Privatsphäre-Modus beenden",
+    "hint": "Live-Ansicht und Snapshots sind ausgeblendet",
+    "label": "Privatsphäre-Modus",
+    "status_until": "Privatsphäre-Modus bis {time}",
+    "title": "Privatsphäre",
+    "idle": "aus",
+    "on": "an",
+    "idle_title": "Aus",
+    "on_title": "An",
+    "start": "Einschalten",
+    "start_all": "Alle einschalten",
+    "start_for": "Für {duration} einschalten",
+    "start_for_label": "Einschalten für",
+    "start_no_end": "Ohne Ende einschalten",
+    "end": "Ausschalten",
+    "end_all": "Alle ausschalten",
+    "starting": "Schalte ein…",
+    "ending": "Schalte aus…",
+    "on_until": "an bis {time}",
+    "on_since": "an seit {time}",
+    "on_title_since": "An seit {time}",
+    "on_partly": {
+      "one": "{count} von {total} an",
+      "other": "{count} von {total} an"
+    },
+    "status": "Privatsphäre-Modus an",
+    "status_since": "Privatsphäre-Modus seit {time}",
+    "status_left": "Privatsphäre-Modus an, noch {duration}",
+    "status_partly": {
+      "one": "Privatsphäre-Modus: {count} von {total} an",
+      "other": "Privatsphäre-Modus: {count} von {total} an"
+    }
+  },
+  "snooze": {
+    "status": "Erkennung pausiert",
+    "status_until": "Erkennung pausiert bis {time}",
+    "label": "Erkennung pausieren",
+    "resume": "Erkennung fortsetzen",
+    "title": "Erkennung",
+    "idle": "läuft",
+    "on": "pausiert",
+    "idle_title": "Läuft",
+    "on_title": "Pausiert",
+    "start_all": "Alle pausieren",
+    "start_for": "Für {duration} pausieren",
+    "start_for_label": "Pausieren für",
+    "start_no_end": "Ohne Ende pausieren",
+    "end_all": "Alle fortsetzen",
+    "starting": "Pausiere…",
+    "ending": "Setze fort…",
+    "start": "Pausieren",
+    "end": "Fortsetzen",
+    "on_until": "pausiert bis {time}",
+    "on_since": "pausiert seit {time}",
+    "on_title_since": "Pausiert seit {time}",
+    "on_partly": {
+      "one": "{count} von {total} pausiert",
+      "other": "{count} von {total} pausiert"
+    },
+    "status_since": "Erkennung pausiert seit {time}",
+    "status_left": "Erkennung pausiert, noch {duration}",
+    "status_partly": {
+      "one": "Erkennung: {count} von {total} pausiert",
+      "other": "Erkennung: {count} von {total} pausiert"
+    }
+  },
+  "recording": {
+    "status": "Aufnahme pausiert",
+    "status_until": "Aufnahme pausiert bis {time}",
+    "label": "Aufnahme pausieren",
+    "resume": "Aufnahme fortsetzen",
+    "title": "Aufnahme",
+    "idle": "läuft",
+    "on": "pausiert",
+    "idle_title": "Läuft",
+    "on_title": "Pausiert",
+    "start_all": "Alle pausieren",
+    "start_for": "Für {duration} pausieren",
+    "start_for_label": "Pausieren für",
+    "start_no_end": "Ohne Ende pausieren",
+    "end_all": "Alle fortsetzen",
+    "starting": "Pausiere…",
+    "ending": "Setze fort…",
+    "hold_hint": "Zum Pausieren halten",
+    "start": "Pausieren",
+    "end": "Fortsetzen",
+    "on_until": "pausiert bis {time}",
+    "on_since": "pausiert seit {time}",
+    "on_title_since": "Pausiert seit {time}",
+    "on_partly": {
+      "one": "{count} von {total} pausiert",
+      "other": "{count} von {total} pausiert"
+    },
+    "status_since": "Aufnahme pausiert seit {time}",
+    "status_left": "Aufnahme pausiert, noch {duration}",
+    "status_partly": {
+      "one": "Aufnahme: {count} von {total} pausiert",
+      "other": "Aufnahme: {count} von {total} pausiert"
+    },
+    "start_for_hold": "Für {duration} pausieren, halten",
+    "start_no_end_hold": "Ohne Ende pausieren, halten"
+  },
+  "menu": {
+    "all_cameras": "Alle Kameras",
+    "options": "Optionen der Aktion",
+    "duration": "Dauer beim Tippen",
+    "until": "bis {time}",
+    "since": "seit {time}",
+    "count": "{count} von {total}",
+    "unavailable": "Fehlt",
+    "all_running": "alles läuft",
+    "all_running_title": "Alles läuft",
+    "off_names": {
+      "one": "{count} geändert: {names}",
+      "other": "{count} geändert: {names}"
+    },
+    "camera_state": "{name}: {state}",
+    "resume_all": "Alles fortsetzen",
+    "extend": "Um 1 Stunde verlängern",
+    "failed": "Nicht geändert: {names}"
+  },
+  "unavailable": {
+    "no_cameras": "Noch keine Kamera",
+    "no_cameras_room": "Keine Kamera im Raum",
+    "no_nvr": "Kein NVR-Plugin",
+    "no_recording": "Keine Kamera nimmt auf",
+    "notifications_off": "Benachrichtigungen aus",
+    "no_cameras_hint": "Füge eine Kamera hinzu.",
+    "no_cameras_room_hint": "Ordne dem Raum eine Kamera zu.",
+    "no_nvr_hint": "Aufnahmen brauchen ein NVR-Plugin.",
+    "no_recording_hint": "Schalte bei einer Kamera die Aufnahme ein.",
+    "notifications_off_hint": "In deinen Einstellungen sind Benachrichtigungen aus."
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "history": {
+    "last_day": "Letzte 24 Stunden",
+    "since": "Seit {time}",
+    "span": "{from} bis {to}",
+    "empty": "Noch kein Verlauf",
+    "minimum": "Min. {value}",
+    "maximum": "Max. {value}",
+    "now": "Jetzt",
+    "just_now": "Gerade eben",
+    "last_time": "Zuletzt {ago}",
+    "recent": "Zuletzt",
+    "nothing_yet": "Noch nichts",
+    "range_day": "24 Std.",
+    "range_week": "7 Tage",
+    "range_all": "Alles",
+    "chart": "Diagramm",
+    "list": "Liste"
+  },
+  "edit": {
+    "name": "Sensorname",
+    "native_id": "ID",
+    "control": "Steuern",
+    "control_offline": "Sensor ist nicht verbunden."
+  },
+  "virtual": {
+    "created": "Virtueller Sensor erstellt",
+    "name_placeholder": "z. B. Haustür",
+    "capabilities": "Fähigkeiten",
+    "capabilities_none": "Keine",
+    "capabilities_hint": "Was der Sensor in camera.ui, HomeKit und Home Assistant anbietet.",
+    "inputs": "Namen der Eingänge",
+    "inputs_hint": "Drück nach jedem Namen Enter. HomeKit und Home Assistant bieten dieselben Eingänge an.",
+    "kind": "Art",
+    "kind_none": "Nicht festgelegt",
+    "kind_hint": "camera.ui, HomeKit und Home Assistant zeigen den Sensor als das an.",
+    "owner": "Virtuell",
+    "create": "Virtuellen Sensor anlegen"
+  },
+  "page": {
+    "search": "Sensoren durchsuchen",
+    "all_types": "Alle Typen",
+    "empty": "Noch keine Sensoren",
+    "empty_hint": "Lege einen virtuellen Sensor an oder installiere ein Sensor-Plugin.",
+    "no_matches": "Keine Sensoren passen zur Suche oder zum aktiven Filter.",
+    "select": "Sensoren auswählen",
+    "selected_failed": {
+      "one": "{count} Sensor fehlgeschlagen",
+      "other": "{count} Sensoren fehlgeschlagen"
+    },
+    "show_hidden": {
+      "one": "{count} ausgeblendeten Sensor anzeigen",
+      "other": "{count} ausgeblendete Sensoren anzeigen"
+    },
+    "hide_hidden": "Ausgeblendete Sensoren verstecken",
+    "hide_selected": "Auswahl ausblenden",
+    "selected_hidden": {
+      "one": "{count} Sensor ausgeblendet",
+      "other": "{count} Sensoren ausgeblendet"
+    },
+    "settings": "Sensor-Einstellungen",
+    "hide_camera_sensors": "Kamera-Sensoren ausblenden",
+    "hide_camera_sensors_hint": "Sensoren, die ein Plugin an einer Kamera registriert hat, nicht in der Liste zeigen.",
+    "only_enabled_camera_sensors": "Nur aktive Kamera-Sensoren zeigen",
+    "only_enabled_camera_sensors_hint": "Kamera-Sensoren ausblenden, die ihre Kamera nicht nutzt.",
+    "show_sensors": "Sensoren anzeigen",
+    "hide_sensors": "Sensoren ausblenden"
+  },
+  "adopt": {
+    "empty": "Noch keine Sensoren übernommen",
+    "adopted_title": "Übernommene Sensoren",
+    "discovered_title": "Entdeckt",
+    "discovered": "Entdeckt",
+    "scanning": "Scanne…",
+    "scanning_hint": "Suche über deine Plugins nach Sensoren. Das kann einen Moment dauern.",
+    "discovered_empty": "Noch keine Sensoren entdeckt",
+    "rescan": "Neu scannen",
+    "title": "Sensor hinzufügen",
+    "source": "Aus {plugin}",
+    "device_source": {
+      "one": "{count} Sensor aus {plugin}",
+      "other": "{count} Sensoren aus {plugin}"
+    },
+    "room_area": "In {plugin}: {area}",
+    "added": "\"{name}\" hinzugefügt",
+    "add_selected": "Auswahl hinzufügen",
+    "add_selected_confirm": {
+      "one": "{count} Sensor hinzufügen? Er erscheint in der Sensorliste und kann Kameras zugewiesen werden.",
+      "other": "{count} Sensoren hinzufügen? Sie erscheinen in der Sensorliste und können Kameras zugewiesen werden."
+    },
+    "selected_added": {
+      "one": "{count} Sensor hinzugefügt",
+      "other": "{count} Sensoren hinzugefügt"
+    },
+    "device_title": "Gerät hinzufügen"
+  },
+  "state": {
+    "connected": "Verbunden",
+    "disconnected": "Nicht verbunden",
+    "unavailable": "Nicht verfügbar",
+    "removed": "In {plugin} entfernt"
+  },
+  "delete": {
+    "selected_confirm": {
+      "one": "{count} Sensor löschen? Verbundene Kamera-Sensoren werden übersprungen.",
+      "other": "{count} Sensoren löschen? Verbundene Kamera-Sensoren werden übersprungen."
+    },
+    "selected_deleted": {
+      "one": "{count} Sensor gelöscht",
+      "other": "{count} Sensoren gelöscht"
+    },
+    "sensor": "Sensor löschen",
+    "connected_camera_sensor": "Kamera-Sensoren können nicht gelöscht werden, solange sie verbunden sind.",
+    "sensor_confirm": "Der Sensor und seine Zuweisungen werden entfernt. Bietet das Plugin ihn weiter an, erscheint er wieder als entdeckt.",
+    "device": "Gerät löschen",
+    "these_sensors": "Diese Sensoren löschen",
+    "device_confirm": "Das Gerät und seine Sensoren werden entfernt: {names}. Bietet das Plugin sie weiter an, erscheinen sie wieder als entdeckt.",
+    "virtual_sensor_confirm": "Der Sensor und seine Zuweisungen werden entfernt.",
+    "virtual_device_confirm": "Das Gerät und seine Sensoren werden entfernt: {names}."
+  },
+  "assign": {
+    "unassigned": "Keiner Kamera zugewiesen",
+    "assigned_only": "Nur {cameras} zugewiesen",
+    "partly_assigned": "Nicht alle seine Sensoren sind diesen Kameras zugewiesen",
+    "cameras": "Zugewiesene Kameras",
+    "cameras_placeholder": "Kameras auswählen",
+    "cameras_hint": "Der Sensor erscheint bei diesen Kameras und kann deren Erkennung auslösen.",
+    "cameras_locked_hint": "Vom Plugin auf dieser Kamera registriert. Die Zuweisung kann nicht geändert werden.",
+    "room_hint": "Wo der Sensor ist. Setzt du ihn im Grundriss, wird der Raum mitgesetzt.",
+    "room_locked_hint": "Ein Kamera-Sensor ist immer im Raum seiner Kamera.",
+    "device_room_hint": "Gilt für alle seine Sensoren.",
+    "camera_count": {
+      "one": "{count} Kamera",
+      "other": "{count} Kameras"
+    }
+  },
+  "expose": {
+    "hidden": "In HomeKit, Home Assistant und MQTT ausgeblendet",
+    "partly_hidden": "Einige seiner Sensoren sind in HomeKit, Home Assistant und MQTT ausgeblendet",
+    "sensor": "Sensor freigeben",
+    "sensor_hint": "In HomeKit, Home Assistant und MQTT anzeigen.",
+    "device": "Sensoren freigeben",
+    "device_hint": "Alle Sensoren dieses Geräts in HomeKit, Home Assistant und MQTT anzeigen."
+  },
+  "notification": {
+    "hint": "Jedes Konto schaltet den Sensor in seinen Benachrichtigungs-Einstellungen an oder aus. Für Bedingungen wie nur nachts nimm eine Automation.",
+    "settings": "Benachrichtigungseinstellungen",
+    "create_automation": "Automation erstellen"
+  },
+  "device": {
+    "sensor_count": {
+      "one": "{count} Sensor",
+      "other": "{count} Sensoren"
+    },
+    "partial_state": "{state}: {affected} von {total}",
+    "main_sensor": "Hauptsensor",
+    "short_name_hint": "Steht hinter dem Gerätenamen.",
+    "name": "Gerätename",
+    "name_hint": "Die Sensoren tragen diesen Namen vor ihrem eigenen.",
+    "firmware": "Firmware",
+    "none": "Kein Gerät",
+    "new": "Neues Gerät",
+    "hint": "Die Sensoren eines Geräts sind in HomeKit ein Zubehör und in Home Assistant ein Gerät.",
+    "group_selected": "Zu einem Gerät gruppieren",
+    "selected_moved": {
+      "one": "{count} Sensor verschoben",
+      "other": "{count} Sensoren verschoben"
+    }
+  }
+}

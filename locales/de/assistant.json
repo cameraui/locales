@@ -1,0 +1,189 @@
+{
+  "conversation": {
+    "all_deleted": "Alle Gespräche gelöscht",
+    "title": "Gespräche",
+    "new": "Neues Gespräch",
+    "empty": "Noch keine Gespräche.",
+    "delete": "Gespräch löschen",
+    "rename": "Gespräch umbenennen",
+    "pin": "Gespräch anheften",
+    "unpin": "Gespräch loslösen",
+    "name": "Titel des Gesprächs",
+    "delete_all": "Alle Gespräche löschen",
+    "delete_all_confirm": "Das entfernt jedes Gespräch deines Kontos. Fortfahren?",
+    "search": "Gespräche durchsuchen",
+    "no_matches": "Kein Gespräch passt zu dieser Suche.",
+    "pinned": "Angeheftet",
+    "last_week": "Letzte 7 Tage",
+    "last_month": "Letzte 30 Tage",
+    "older": "Älter",
+    "hide": "Gespräche ausblenden",
+    "show": "Gespräche einblenden"
+  },
+  "profile": {
+    "saved": "Profil gespeichert",
+    "title": "Profil",
+    "none": "Kein Profil",
+    "save": "Als Profil speichern",
+    "update": "Profil aktualisieren",
+    "delete": "Profil löschen",
+    "name_placeholder": "Profilname",
+    "save_hint": "Speichert Modell, Werkzeuge und Anweisungen dieses Gesprächs."
+  },
+  "chat": {
+    "ask": "Assistenten fragen",
+    "open_full_view": "Vollansicht öffnen",
+    "small_window": "Kleines Fenster",
+    "side_panel": "Seitenleiste",
+    "scroll_to_latest": "Zum Ende springen",
+    "paused_elsewhere": "Dieses Gespräch wartet in einem anderen Fenster oder auf einem anderen Gerät auf eine Entscheidung.",
+    "continued_elsewhere": "Dieses Gespräch ging auf einem anderen Gerät weiter und zeigt jetzt den aktuellen Stand.",
+    "load_failed": "Dieses Gespräch konnte nicht geladen werden. Öffne es erneut, um es noch einmal zu versuchen."
+  },
+  "setting": {
+    "enabled_hint": "An. Frag noch einmal, dann nutzt der Assistent es.",
+    "admin_hint": "Ausgeschaltet. Ein Admin kann es unter Einstellungen → Assistent einschalten.",
+    "terminalEnabled": "Shell-Befehle",
+    "memoryEnabled": "Fakten über Benutzer merken",
+    "sendImages": "Bilder an das Modell senden",
+    "webSearchEnabled": "Websuche",
+    "model": "Modell",
+    "title": "Gesprächseinstellungen",
+    "instructions": "Anweisungen",
+    "instructions_placeholder": "In einem Satz antworten, nur die Gartenkamera betrachten."
+  },
+  "setting_hint": {
+    "terminalEnabled": "Aus. Wenn an, prüft der Assistent Platte, Netz und Prozesse auf dem Server, jeden Befehl nach deiner Freigabe.",
+    "memoryEnabled": "Aus. Wenn an, behält der Assistent Fakten wie Namen über Gespräche hinweg.",
+    "sendImages": "Aus. Wenn an, sieht das Modell die Bilder und kann sie beschreiben. Bei Cloud-Modellen verlassen sie die Instanz.",
+    "webSearchEnabled": "Aus. Wenn an, sucht der Assistent über den Anbieter des Modells im Internet, etwa nach Firmware oder Fehlermeldungen."
+  },
+  "notice": {
+    "vision": "{model} sieht keine Bilder",
+    "vision_hint": "Die Bilder erscheinen hier, das Modell bekommt nur den Text der Werkzeugergebnisse.",
+    "vision_attachment_hint": "Plugin-Erkennungen laufen trotzdem auf angehängten Bildern, das Modell selbst sieht sie nicht.",
+    "tools": "{model} kann keine Werkzeuge aufrufen",
+    "tools_hint": "Fragen zu Kameras, Aufnahmen und Einstellungen bleiben unbeantwortet. Wähle im Werkzeugmenü ein anderes Modell."
+  },
+  "reference": {
+    "download_clip": "Clip herunterladen",
+    "open_recording": "Aufnahme öffnen",
+    "open_episode": "Episode öffnen",
+    "missing": "Diese Aufnahme ist nicht mehr verfügbar."
+  },
+  "composer": {
+    "placeholder": "Frag etwas…",
+    "disclaimer": "Antworten stammen von einem Sprachmodell und können falsch sein. Im Zweifel die Aufnahme prüfen.",
+    "enter_hint": "senden",
+    "shift_enter_hint": "neue Zeile",
+    "voice_start": "Sprechen statt tippen",
+    "voice_stop": "Zuhören beenden",
+    "voice_denied": "Diktieren ist nicht erlaubt. Prüfe die Berechtigungen für Mikrofon und Spracherkennung.",
+    "voice_failed": "Diktieren fehlgeschlagen ({error})",
+    "attach": "Bild, Audio oder Video anhängen",
+    "attach_too_large": "Datei zu groß, erlaubt sind {max} MB",
+    "attach_too_many": {
+      "one": "Höchstens {count} Datei pro Nachricht",
+      "other": "Höchstens {count} Dateien pro Nachricht"
+    },
+    "attach_unsupported": "Nur Bilder, Audio und Video",
+    "attachment_audio": "Audiodatei",
+    "attachment_video": "Videodatei",
+    "queued_attachment": "Nachricht mit Anhang",
+    "remove_queued": "Aus der Warteschlange nehmen"
+  },
+  "answer": {
+    "thinking": "Denkt nach",
+    "working": "Arbeitet",
+    "regenerate": "Neu erzeugen",
+    "send": "Senden",
+    "delete_exchange": "Frage und Antwort löschen",
+    "branch": "Ab hier abzweigen",
+    "branch_unsaved": "Dieses Gespräch ist noch nicht gespeichert, schick zuerst eine Nachricht.",
+    "stopped": "Antwort abgebrochen.",
+    "cut": "Antwort abgeschnitten.",
+    "blocked": "Der Anbieter hat diese Antwort blockiert.",
+    "step_count": {
+      "one": "{count} Schritt",
+      "other": "{count} Schritte"
+    }
+  },
+  "tool": {
+    "arguments": "Argumente",
+    "running": "läuft",
+    "waiting_approval": "wartet auf deine Bestätigung",
+    "rejected": "abgelehnt",
+    "failed": "fehlgeschlagen",
+    "unfinished": "nicht abgeschlossen",
+    "count": {
+      "one": "{count} Werkzeug",
+      "other": "{count} Werkzeuge"
+    },
+    "title": "Werkzeuge",
+    "source_count": {
+      "one": "{count} Quelle",
+      "other": "{count} Quellen"
+    }
+  },
+  "approval": {
+    "title": "„{tool}“ erlauben?",
+    "hint": "Der Assistent möchte etwas ändern. Details prüfen, dann bestätigen oder ablehnen.",
+    "edit_hint": "Werte ändern, mit denen das Werkzeug läuft, dann erlauben.",
+    "invalid_json": "Das ist kein gültiges JSON.",
+    "reject": "Ablehnen",
+    "pending": "Erlaube oder lehne erst die Aktion oben ab."
+  },
+  "welcome": {
+    "greeting_morning": "Guten Morgen.",
+    "greeting_day": "Guten Tag.",
+    "greeting_evening": "Guten Abend.",
+    "greeting_night": "Noch wach.",
+    "question": "Was willst du über dein Zuhause wissen?",
+    "disabled": "Der Assistent ist ausgeschaltet",
+    "not_configured": "Der Assistent ist noch nicht eingerichtet",
+    "setup_hint": "Ein Modell in den Einstellungen hinzufügen. Ein lokales Ollama braucht kein Konto.",
+    "setup_user_hint": "Bitte einen Administrator, ihn einzurichten.",
+    "suggestion_today": "Was ist heute zu Hause passiert?",
+    "suggestion_offline": "Sind alle Kameras online?",
+    "suggestion_sensors": "Welche Sensoren sind gerade aktiv?",
+    "suggestion_tools": "Was kannst du?",
+    "suggestion_week": "Zeig mir die Highlights dieser Woche, mit Bildern"
+  },
+  "usage": {
+    "tokens": "{input} Eingabe, {output} Ausgabe",
+    "speed": "{rate} T/s",
+    "cost": "ca. {cost}",
+    "search_count": {
+      "one": "{count} Websuche.",
+      "other": "{count} Websuchen."
+    },
+    "details": "Modell: {model}. Modellrunden: {turns}. Werkzeugaufrufe: {tools}. Tokens aus dem Cache: {cached}. Denk-Tokens: {reasoning}. Die Kosten sind eine Schätzung nach öffentlichen Listenpreisen."
+  },
+  "tool_group": {
+    "core": "camera.ui",
+    "terminal": "Shell-Befehle",
+    "docs": "Dokumentation",
+    "web": "Websuche"
+  },
+  "question": {
+    "action": "Antworten",
+    "placeholder": "Oder eine Antwort eintippen",
+    "pending": "Beantworte oder überspring erst die Frage oben."
+  },
+  "failure": {
+    "overloaded": "Der Anbieter ist gerade überlastet. Versuch es gleich nochmal.",
+    "rate_limit": "Zu viele Anfragen an den Anbieter. Versuch es in einer Minute nochmal.",
+    "billing": "Das Konto beim Anbieter hat kein Guthaben mehr.",
+    "auth": "Der Anbieter hat den API-Schlüssel abgelehnt. Prüfe ihn in den Assistent-Einstellungen.",
+    "model": "Der Anbieter bietet dieses Modell nicht an.",
+    "too_long": "Dieses Gespräch ist zu lang für das Modell. Starte ein neues.",
+    "provider": "Beim Anbieter ist ein Fehler aufgetreten. Versuche es noch einmal.",
+    "incomplete": "Die Antwort ist abgebrochen. Versuche es noch einmal."
+  },
+  "memory": {
+    "title": "Was der Assistent über dich weiß",
+    "empty": "Noch nichts. Fakten, die du erwähnst oder ihn merken lässt, erscheinen hier.",
+    "forget": "Vergessen",
+    "forget_all": "Alles vergessen"
+  }
+}

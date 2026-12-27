@@ -1,0 +1,306 @@
+{
+  "lights": {
+    "all": "Alle Lichter",
+    "count": {
+      "one": "{count} Licht",
+      "other": "{count} Lichter"
+    },
+    "count_on_of": {
+      "one": "{count} von {total} an",
+      "other": "{count} von {total} an"
+    },
+    "all_off": "Alle aus",
+    "switch_all": "Alle Lichter schalten",
+    "count_on": {
+      "one": "{count} an",
+      "other": "{count} an"
+    },
+    "title": "Lichter"
+  },
+  "climate": {
+    "count_on": {
+      "one": "{count} an",
+      "other": "{count} an"
+    },
+    "all_off": "Alle aus",
+    "title": "Heizung",
+    "count_heating_of": {
+      "one": "{count} von {total} heizt",
+      "other": "{count} von {total} heizen"
+    },
+    "count_heating": {
+      "one": "{count} heizt",
+      "other": "{count} heizen"
+    },
+    "all_at_temperature": "Alle auf Temperatur",
+    "at_temperature": "Auf Temperatur",
+    "eco": "Eco",
+    "target": "Ziel {value}",
+    "mode_all": "Modus für alle"
+  },
+  "media": {
+    "count_on": {
+      "one": "{count} an",
+      "other": "{count} an"
+    },
+    "title": "Medien",
+    "playing": "Läuft: {names}",
+    "all_off": "Alles aus",
+    "pause_all": "Alle pausieren",
+    "volume_of": "Lautstärke {name}"
+  },
+  "locks": {
+    "all_closed": "Alle zu",
+    "title": "Schlösser",
+    "all_locked": "Alle verriegelt",
+    "count_unlocked": {
+      "one": "{count} entriegelt",
+      "other": "{count} entriegelt"
+    },
+    "count_open": {
+      "one": "{count} offen",
+      "other": "{count} offen"
+    },
+    "unlocked_after_name": "entriegelt",
+    "lock_all": "Alle verriegeln",
+    "hold": "Halten",
+    "member_locked": "{name}: verriegelt, zum Entriegeln halten",
+    "member_unlocked": "{name}: entriegelt, zum Verriegeln tippen",
+    "member_jammed": "{name}: blockiert, zum Wiederholen tippen",
+    "unlock_one": "{name} entriegeln, halten",
+    "lock_one": "{name} verriegeln",
+    "retry_one": "{name} erneut versuchen"
+  },
+  "covers": {
+    "title": "Rollläden",
+    "all_closed": "Alle zu",
+    "all_open": "Alle offen",
+    "count_open": {
+      "one": "{count} offen",
+      "other": "{count} offen"
+    },
+    "count_closed": {
+      "one": "{count} zu",
+      "other": "{count} zu"
+    },
+    "closed": "Zu",
+    "open_after_percent": "offen",
+    "percent_open": "{percent} offen",
+    "open_all": "Alle öffnen",
+    "stop_all": "Alle stoppen",
+    "close_all": "Alle schließen",
+    "position_all": "Position aller Rollläden"
+  },
+  "readings": {
+    "title": "Raumklima",
+    "room_count": {
+      "one": "{count} Raum",
+      "other": "{count} Räume"
+    },
+    "co2_fair": "CO₂ mäßig",
+    "co2_poor": "CO₂ schlecht",
+    "air_inferior": "Luft schlecht",
+    "air_poor": "Luft sehr schlecht",
+    "motion": "Bewegung",
+    "motion_ago": "Bewegung {ago}"
+  },
+  "openings": {
+    "door_open": "Tür offen",
+    "door_closed": "Tür zu",
+    "window_open": "Fenster offen",
+    "window_closed": "Fenster zu",
+    "gate_open": "Tor offen",
+    "gate_closed": "Tor zu",
+    "title": "Türen und Fenster",
+    "all_closed": "Alles zu",
+    "count_open": {
+      "one": "{count} offen",
+      "other": "{count} offen"
+    },
+    "count_open_names": {
+      "one": "{count} offen: {names}",
+      "other": "{count} offen: {names}"
+    },
+    "open_for": "seit {duration}",
+    "close_garage": {
+      "one": "Garagentor schließen",
+      "other": "Garagentore schließen"
+    },
+    "close_garage_short": {
+      "one": "Tor schließen",
+      "other": "Tore schließen"
+    },
+    "count_open_of": {
+      "one": "{count} von {total} offen",
+      "other": "{count} von {total} offen"
+    },
+    "member_open_for": "{name}: offen seit {duration}",
+    "member_open": "{name}: offen",
+    "member_closed": "{name}: zu"
+  },
+  "switches": {
+    "title": "Schalter",
+    "count_on_of": {
+      "one": "{count} von {total} an",
+      "other": "{count} von {total} an"
+    },
+    "all_off": "Alle aus",
+    "count_on": {
+      "one": "{count} an",
+      "other": "{count} an"
+    },
+    "count_in_use": {
+      "one": "{count} in Benutzung",
+      "other": "{count} in Benutzung"
+    },
+    "switch_all": "Alle schalten"
+  },
+  "switch_type": {
+    "switch": "Schalter",
+    "outlet": "Steckdosen",
+    "fan": "Ventilatoren",
+    "airPurifier": "Luftreiniger",
+    "humidifier": "Luftbefeuchter"
+  },
+  "safety": {
+    "title": "Melder",
+    "count": {
+      "one": "{count} Melder",
+      "other": "{count} Melder"
+    },
+    "count_offline": {
+      "one": "{count} offline",
+      "other": "{count} offline"
+    },
+    "all_quiet_count": {
+      "one": "Alles ruhig, {count} Melder",
+      "other": "Alles ruhig, {count} Melder"
+    },
+    "member_quiet": "{name}: ruhig",
+    "silence_sirens": {
+      "one": "Sirene ausschalten",
+      "other": "Sirenen ausschalten"
+    },
+    "count_quiet": {
+      "one": "{count} ruhig",
+      "other": "{count} ruhig"
+    }
+  },
+  "alert": {
+    "smoke": "Rauch",
+    "carbonMonoxide": "CO",
+    "gas": "Gas",
+    "heat": "Hitze",
+    "cold": "Kälte",
+    "glassBreak": "Glasbruch",
+    "tamper": "Sabotage",
+    "problem": "Problem",
+    "leak": "Wasser"
+  },
+  "alarm": {
+    "title": "Alarm",
+    "sirens": "Sirenen",
+    "names_open": {
+      "one": "{names} offen",
+      "other": "{names} offen"
+    },
+    "triggered": "Ausgelöst",
+    "triggered_by": "Ausgelöst: {cause}",
+    "triggered_short": "Alarm",
+    "disarm_hold": "Deaktivieren, halten",
+    "sirens_on": "An: {names}",
+    "count_off": {
+      "one": "{count} aus",
+      "other": "{count} aus"
+    },
+    "sirens_off": {
+      "one": "{count} Sirene aus",
+      "other": "{count} Sirenen aus"
+    },
+    "count_on": {
+      "one": "{count} an",
+      "other": "{count} an"
+    },
+    "all_off": "Alle aus",
+    "on_after_name": "an",
+    "silence_all": "Alle ausschalten",
+    "sound_all": "Alle auslösen",
+    "silence_sirens": "Alle Sirenen ausschalten",
+    "sound_sirens": "Alle Sirenen auslösen, halten",
+    "silence_one": "{name} ausschalten",
+    "sound_one": "{name} auslösen, halten"
+  },
+  "alarm_since": {
+    "armed_home": "Zuhause seit {time}",
+    "armed_away": "Abwesend seit {time}",
+    "armed_night": "Nacht seit {time}",
+    "disarmed": "Deaktiviert seit {time}",
+    "triggered": "Alarm seit {time}"
+  },
+  "alarm_arm": {
+    "armed_home": "Zuhause scharf schalten",
+    "armed_away": "Abwesend scharf schalten",
+    "armed_night": "Nachtmodus scharf schalten"
+  },
+  "robots": {
+    "title": "Roboter",
+    "error": "Fehler: {name}",
+    "active_names": "Unterwegs: {names}",
+    "count_active": {
+      "one": "{count} unterwegs",
+      "other": "{count} unterwegs"
+    },
+    "all_docked": "Alle in der Station",
+    "docked": "In der Station",
+    "none_active": "Keiner unterwegs",
+    "start_all": "Alle starten",
+    "charging": "lädt {level}",
+    "pause_one": "{name} pausieren",
+    "start_one": "{name} starten"
+  },
+  "member": {
+    "state": "{name}: {state}",
+    "state_battery": "{name}: {state}, Akku {level}"
+  },
+  "valves": {
+    "title": "Bewässerung",
+    "all_off": "Alles aus",
+    "running": {
+      "one": "{names} läuft",
+      "other": "{names} laufen"
+    },
+    "remaining": "Restzeit",
+    "stop_all": "Alle stoppen",
+    "start_one": "{name} starten",
+    "stop_one": "{name} stoppen",
+    "start_one_for": {
+      "one": "{name} starten, {count} Minute",
+      "other": "{name} starten, {count} Minuten"
+    },
+    "stop_one_left": "{name} stoppen, noch {duration}",
+    "duration_all": "Dauer für alle Zonen"
+  },
+  "presence": {
+    "title": "Anwesenheit",
+    "all_home": "Alle zuhause",
+    "nobody_home": "Niemand zuhause",
+    "all_away": "Alle weg",
+    "count_home": {
+      "one": "{count} zuhause",
+      "other": "{count} zuhause"
+    },
+    "all_here": "Alle da",
+    "nobody_here": "Keiner da",
+    "of_total_home": "von {total} zuhause",
+    "home_since": "Zuhause seit {time}",
+    "away_since": "Unterwegs seit {time}"
+  },
+  "states": {
+    "title": "Zustände",
+    "all_quiet": "Alles ruhig",
+    "count_active": {
+      "one": "{count} aktiv",
+      "other": "{count} aktiv"
+    }
+  }
+}

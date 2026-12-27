@@ -1,0 +1,95 @@
+{
+  "editor": {
+    "hint": "Ziehen zeichnet eine Box, Tipp auf Box oder Label bearbeitet sie, Doppeltipp zoomt. Beschrifte alles Sichtbare, auch geparkte und angeschnittene Fahrzeuge.",
+    "correct_hint": "Korrigiere oder entferne falsche Boxen und bestätige trotzdem, eine Person auf Plakat oder Bildschirm ist keine Person. Ohne Boxen bestätigen markiert einen Fehlalarm.",
+    "plate_text": "Kennzeichen",
+    "show_previous_boxes": "Boxen des vorherigen Bildes dieser Kamera zeigen",
+    "hide_boxes": "Boxen ausblenden",
+    "show_boxes": "Boxen einblenden",
+    "take_box": "Übernehmen",
+    "take_suggestion": "Unsichere Erkennung übernehmen",
+    "verify": "Bestätigen",
+    "remove_box": "Box entfernen",
+    "picture_removed": "Dieses Bild wurde inzwischen entfernt."
+  },
+  "shortcut": {
+    "select_next": "Nächste Box wählen",
+    "move": "Box verschieben",
+    "resize": "Boxgröße ändern",
+    "change_label": "Label wechseln",
+    "delete": "Box löschen",
+    "deselect": "Auswahl aufheben",
+    "verify": "Bestätigen & weiter",
+    "navigate": "Bild zurück / vor (ohne Auswahl)",
+    "previous_boxes": "Boxen des vorherigen Bildes dieser Kamera",
+    "take_previous_boxes": "Alle übernehmen",
+    "toggle_boxes": "Alle Boxen aus- oder einblenden"
+  },
+  "submission": {
+    "empty": "Noch keine Beiträge. Eingereichte Bilder erscheinen hier.",
+    "load_failed": "Beiträge konnten nicht geladen werden. Cloud-Verbindung prüfen.",
+    "in_training": "Im Training",
+    "delete": "Beitrag löschen",
+    "count": {
+      "one": "{count} Beitrag",
+      "other": "{count} Beiträge"
+    },
+    "all_servers": "Alle Server",
+    "this_server": "{name} (dieser Server)",
+    "removed_servers": "Entfernte Server",
+    "removed_server": "Entfernter Server",
+    "title": "Meine Beiträge"
+  },
+  "page": {
+    "empty": "Noch keine Trainingskandidaten",
+    "empty_hint": "Hier sammeln sich Bilder mit Erkennungen. Reichst du welche ein, helfen sie beim Training der nächsten Modelle. Von allein wird nichts hochgeladen.",
+    "no_matches_hint": "Ändere die Suche oder den Filter.",
+    "search": "Nach Kamera suchen…",
+    "select": "Kandidaten auswählen",
+    "delete_selected": "Ausgewählte Kandidaten löschen",
+    "delete_selected_confirm": {
+      "one": "{count} Kandidat löschen?",
+      "other": "{count} Kandidaten löschen?"
+    },
+    "deleted": {
+      "one": "{count} Kandidat gelöscht",
+      "other": "{count} Kandidaten gelöscht"
+    },
+    "hint": "Hilf mit, die Erkennung zu verbessern: Bild öffnen, Boxen korrigieren, bestätigen und unten rechts einreichen. Das ist freiwillig, von allein wird nichts hochgeladen."
+  },
+  "status": {
+    "all": "Alle",
+    "new": "Neu",
+    "verified": "Bestätigt"
+  },
+  "submit": {
+    "action": "Einreichen",
+    "selected": "Auswahl in den Community-Pool einreichen",
+    "ready": {
+      "one": "{count} bestätigtes Bild einreichen",
+      "other": "{count} bestätigte Bilder einreichen"
+    },
+    "verify_first": "Erst Bilder bestätigen",
+    "progress": "Lade {done} von {total} hoch…",
+    "failed_count": {
+      "one": "{count} fehlgeschlagen",
+      "other": "{count} fehlgeschlagen"
+    },
+    "queued": "Wartet",
+    "uploading": "Lädt hoch",
+    "failed": "Upload fehlgeschlagen",
+    "confirm": {
+      "one": "{count} bestätigtes Bild in den Community-Trainingspool einreichen? Bilder und Boxen sind deinem cameraui.com-Konto zugeordnet und können jederzeit wieder gelöscht werden.",
+      "other": "{count} bestätigte Bilder in den Community-Trainingspool einreichen? Bilder und Boxen sind deinem cameraui.com-Konto zugeordnet und können jederzeit wieder gelöscht werden."
+    },
+    "submitted": {
+      "one": "{count} Bild eingereicht",
+      "other": "{count} Bilder eingereicht"
+    }
+  },
+  "collect": {
+    "title": "Sammlung",
+    "enabled": "Kandidaten sammeln",
+    "enabled_hint": "Speichert Bilder mit Erkennungen, damit du sie beschriften kannst."
+  }
+}

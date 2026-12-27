@@ -1,0 +1,40 @@
+{
+  "page": {
+    "enjoy": "Enjoy!",
+    "finished": "camera.ui is set up and ready.",
+    "finished_plugins": {
+      "one": "The plugin you picked is installed once you finish. Plugins shows how far it is.",
+      "other": "The {count} plugins you picked are installed once you finish. Plugins shows how far they are."
+    },
+    "restore_backup": "Restore from backup",
+    "move_server": "From another server",
+    "new_installation": "New installation",
+    "description": "The local-first camera and NVR platform.",
+    "start": "Start",
+    "start_description": "Start a new installation, restore a backup or take over another camera.ui server."
+  },
+  "plugins": {
+    "audio": "Sounds",
+    "audio_hint": "Hears barking, breaking glass or smoke alarms, for example.",
+    "cameras": "Which cameras do you have?",
+    "cameras_hint": "The plugin for the brand brings the camera's controls and events.",
+    "connect": "What do you want to connect?",
+    "detect": "What should camera.ui detect?",
+    "home_assistant_hint": "Brings cameras and sensors over from Home Assistant.",
+    "homekit_hint": "Shows your cameras and sensors in the Home app.",
+    "brand_missing": "Your brand is missing? Add cameras with RTSP or ONVIF and many others such as Tapo, Hikvision or GoPro under Cameras afterwards.",
+    "brand_missing_link": "Which cameras work?",
+    "more": "More plugins",
+    "choose": "Choose plugins",
+    "more_hint": "Pick more plugins from the store, including community ones.",
+    "motion": "Motion",
+    "motion_hint": "Starts recordings and detection.",
+    "objects": "People, vehicles, animals and faces",
+    "objects_hint": "With {plugin}, which fits your hardware.",
+    "other_brand": "Other brand (ONVIF)"
+  },
+  "step": {
+    "finish": "Finish",
+    "welcome": "Welcome"
+  }
+}

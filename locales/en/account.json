@@ -1,0 +1,120 @@
+{
+  "user": {
+    "new": "New user",
+    "edit": "Edit user",
+    "create": "Create new user",
+    "role": "Role",
+    "added": "User added",
+    "signed_out": "User signed out",
+    "removed": {
+      "one": "User removed",
+      "other": "Users removed"
+    },
+    "title": "Registered users",
+    "description": "Everyone who can sign in to this server. Their role decides what they see and may change.",
+    "remove_confirm": "Remove {name}? {name} is signed out everywhere and their API tokens stop working."
+  },
+  "password": {
+    "change": "Change password",
+    "current": "Current password",
+    "new": "New password",
+    "confirm": "Confirm new password",
+    "updated": "Password updated",
+    "reset": "Reset password",
+    "reset_confirm": "{name} is signed out everywhere and gets a start password. At the next sign-in {name} sets a new one.",
+    "start": "Start password",
+    "start_description": "Pass this password on to {name}. It is only shown once and has to be replaced at the first sign-in."
+  },
+  "profile": {
+    "change_username": "Change username",
+    "updated": "Profile updated",
+    "title": "Profile",
+    "description": "Your username, profile picture and password for camera.ui. A click on the picture at the top picks a new one."
+  },
+  "session": {
+    "you": "You",
+    "all_title": "Signed-in users",
+    "all_description": "Devices of all users that are signed in right now. Signing one out ends its session on that device.",
+    "all_empty": "No signed-in users",
+    "title": "Active sessions",
+    "description": "Devices signed in to your account right now. A device you sign out has to sign in again.",
+    "empty": "No active sessions",
+    "sign_out": "Sign out",
+    "sign_out_others": "Sign out other devices",
+    "sign_out_others_confirm": {
+      "one": "This signs out {count} other device. Continue?",
+      "other": "This signs out {count} other devices. Continue?"
+    },
+    "sign_out_count": {
+      "one": "Sign out {count} other device",
+      "other": "Sign out {count} other devices"
+    },
+    "others_signed_out": "Other devices signed out"
+  },
+  "role": {
+    "admin": "Admin",
+    "user": "User",
+    "master": "Master"
+  },
+  "biometric": {
+    "title": "Biometric sign-in",
+    "enable": "Use Face ID / Touch ID",
+    "enable_hint": "Save your credentials in this device's secure storage so you can sign in with biometrics next time.",
+    "sign_in_again": "Sign out and sign back in to save your credentials for biometric sign-in",
+    "credentials_removed": "Saved credentials removed"
+  },
+  "token": {
+    "title": "API tokens",
+    "description": "For external integrations like Home Assistant. Tokens have full account access and stay valid until revoked.",
+    "empty": "No API tokens",
+    "create": "Create token",
+    "name_placeholder": "e.g. Home Assistant",
+    "name_taken": "A token with this name already exists",
+    "last_used": "Last used",
+    "revoke": "Revoke API token",
+    "revoke_confirm": "Integrations using \"{name}\" will stop working immediately. Continue?",
+    "revoked": "API token revoked",
+    "created": "API token created",
+    "created_warning": "This token is only shown once. Copy it now and store it somewhere safe."
+  },
+  "app": {
+    "title": "Connected apps",
+    "description": "Apps you allowed to use camera.ui through MCP. They act with your account until you disconnect them.",
+    "disconnect": "Disconnect app",
+    "disconnect_confirm": "\"{name}\" loses access right away. Continue?",
+    "disconnected": "App disconnected",
+    "all_title": "Connected apps of all users",
+    "all_description": "Apps that users allowed to use camera.ui through MCP. Disconnecting one ends its access right away.",
+    "disconnect_unnamed_confirm": "This app loses access right away. Continue?"
+  },
+  "two_factor": {
+    "title": "Two-factor authentication",
+    "description": "Signing in then also asks for a code from an authenticator app, such as Google Authenticator or Authy.",
+    "loading_code": "Generating QR code…",
+    "set_up": "Set up 2FA",
+    "scan_code": "Scan this QR code with your authenticator app or tap it on this device",
+    "manual_code": "Manual entry code",
+    "enter_code": "Enter verification code",
+    "enable": "Enable 2FA",
+    "disable": "Disable 2FA",
+    "enabled": "2FA is enabled",
+    "turned_on": "Two-factor authentication enabled",
+    "turned_off": "Two-factor authentication disabled",
+    "backup_codes": "Backup codes",
+    "backup_code_count": {
+      "one": "{count} backup code remaining",
+      "other": "{count} backup codes remaining"
+    },
+    "backup_codes_warning": "Save these codes in a safe place. Each code can only be used once. If you lose access to your authenticator app, you can use these codes to sign in.",
+    "backup_codes_renewed": "Backup codes regenerated",
+    "renew_backup_codes": "Regenerate backup codes",
+    "renew_backup_codes_confirm": "Enter your current 2FA code to generate new backup codes. This will invalidate all existing backup codes.",
+    "disable_confirm": "Enter your 2FA code to disable two-factor authentication.",
+    "set_up_confirm": "Enter your current password to set up two-factor authentication."
+  },
+  "session_kind": {
+    "web": "Browser",
+    "native": "App",
+    "tv": "TV app"
+  }
+}

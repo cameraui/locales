@@ -1,0 +1,56 @@
+{
+  "menu": {
+    "open_plugin": "Plugin öffnen",
+    "open_sensors": "In Sensoren zeigen",
+    "edit": "Navigation anpassen",
+    "switch_server": "Server wechseln",
+    "home_assistant": "Home-Assistant-Menü"
+  },
+  "group": {
+    "main": "Start",
+    "manage": "Verwalten",
+    "personal": "Persönlich"
+  },
+  "page": {
+    "about": "Über",
+    "metrics": "Metriken",
+    "appearance": "Erscheinungsbild",
+    "backup": "Backup",
+    "camview": "Camview",
+    "console": "Konsole",
+    "logs": "Logs",
+    "home": "Startseite",
+    "training": "Training",
+    "menu": "Menü",
+    "mqtt": "MQTT",
+    "streaming": "Streaming",
+    "permissions": "Berechtigungen",
+    "remote_access": "Fernzugriff",
+    "terminal": "Terminal",
+    "users": "Benutzer",
+    "instances": "Instanzen",
+    "workers": "Worker",
+    "updates": "Updates",
+    "floorplan": "Grundriss"
+  },
+  "page_description": {
+    "account": "Verwalte dein Konto.",
+    "appearance": "Verwalte das Erscheinungsbild und die Benutzeroberfläche der App.",
+    "backup": "Backups erstellen, planen und wiederherstellen.",
+    "notifications": "Benachrichtigungsregeln und Geräte verwalten.",
+    "permissions": "Geräteberechtigungen für Mikrofon, Standort und Benachrichtigungen.",
+    "mqtt": "Verbinde camera.ui mit einem MQTT-Broker.",
+    "streaming": "RTSP, ONVIF, WebRTC und Ports.",
+    "assistant": "Mit den Kameras sprechen: Modell, Werkzeuge und Verhalten.",
+    "recordings": "Verwalte Aufnahmen und Speicheroptionen.",
+    "remote_access": "Verwalte den Fernzugriff und die Verbindungseinstellungen.",
+    "system": "Verwalte das System und behalte Status und Aufgaben im Blick.",
+    "users": "Verwalte Benutzer, Rollen und Sitzungen."
+  },
+  "not_found": {
+    "title": "Ups!"
+  },
+  "about": {
+    "versions": "Versionen"
+  }
+}

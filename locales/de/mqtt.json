@@ -1,0 +1,51 @@
+{
+  "connection": {
+    "test_succeeded": "Verbindung zum MQTT-Broker steht",
+    "test_failed": "Verbindung fehlgeschlagen: {message}",
+    "host": "Host",
+    "client_id": "Client-ID",
+    "topic_prefix": "Topic-Präfix",
+    "topic_prefix_hint": "Alle Topics von camera.ui beginnen mit diesem Präfix.",
+    "verify_certificate": "Serverzertifikat prüfen",
+    "verify_certificate_hint": "Nur bei Brokern mit selbstsigniertem Zertifikat ausschalten.",
+    "ca_certificate": "CA-Zertifikat (PEM)",
+    "client_certificate": "Client-Zertifikat (PEM)",
+    "client_key": "Client-Schlüssel (PEM)"
+  },
+  "broker": {
+    "title": "MQTT-Broker",
+    "description": "Verbindet camera.ui mit einem MQTT-Broker, dem eingebauten oder einem, den du schon betreibst. Home Assistant übernimmt Kameras und Sensoren per Discovery.",
+    "status_hint": "Ob camera.ui gerade mit dem MQTT-Broker verbunden ist.",
+    "enabled_hint": "Sendet Ereignisse sowie Kamera- und Sensorzustände von camera.ui an deinen MQTT-Broker.",
+    "external": "Externer Broker",
+    "embedded": "Eingebauter Broker"
+  },
+  "state": {
+    "connected": "Verbunden",
+    "connecting": "Verbinde…",
+    "reconnecting": "Verbinde erneut…",
+    "disabled": "Deaktiviert",
+    "error": "Fehler"
+  },
+  "embedded": {
+    "description": "camera.ui startet einen eigenen MQTT-Broker. Verbinde deine MQTT-Geräte mit der Adresse und den Zugangsdaten unten.",
+    "address": "Broker-Adresse",
+    "address_hint": "Trag diese Adresse und die Zugangsdaten in deinen MQTT-Geräten ein.",
+    "running": "Eingebauter Broker läuft auf Port {port}",
+    "running_with_tls": "Eingebauter Broker läuft auf den Ports {port} und {tlsPort} (TLS)",
+    "tls_failed": "TLS-Port ließ sich nicht öffnen: {message}",
+    "tls": "TLS",
+    "tls_hint": "Verschlüsselte Verbindungen auf einem zweiten Port.",
+    "tls_port": "TLS-Port",
+    "unencrypted": "Unverschlüsselt aus dem Netzwerk",
+    "unencrypted_hint": "Schalte das aus, sobald alle deine Geräte TLS nutzen.",
+    "tls_address": "Broker-Adresse (TLS)",
+    "tls_address_hint": "Geräte brauchen das camera.ui-Zertifikat aus Einstellungen → System."
+  },
+  "home_assistant": {
+    "discovery": "Home Assistant Discovery",
+    "discovery_hint": "Legt Geräte und Entitäten in Home Assistant von selbst an.",
+    "prefix": "Discovery-Präfix",
+    "prefix_hint": "Muss dem Discovery-Präfix in Home Assistant entsprechen (Standard: homeassistant)."
+  }
+}

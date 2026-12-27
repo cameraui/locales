@@ -1,0 +1,310 @@
+{
+  "outlet": {
+    "in_use": "In use",
+    "on": "On",
+    "off": "Off"
+  },
+  "thermostat": {
+    "heating_to": "Heating to {value}",
+    "cooling_to": "Cooling to {value}",
+    "keeping": "Keeping {value}",
+    "humidity": "Humidity {value}",
+    "off": "Off",
+    "heat": "Heat",
+    "cool": "Cool",
+    "heat_cool": "Heat and cool",
+    "auto": "Auto",
+    "dry": "Dry",
+    "fan_only": "Fan only",
+    "idle": "Idle",
+    "heating": "Heating",
+    "cooling": "Cooling",
+    "drying": "Drying",
+    "fan": "Fan",
+    "preheating": "Preheating",
+    "defrosting": "Defrosting"
+  },
+  "humidifier": {
+    "keeping": "Keeping {value}",
+    "humidifying_to": "Humidifying to {value}",
+    "drying_to": "Drying to {value}",
+    "off": "Off",
+    "idle": "Idle",
+    "humidifying": "Humidifying",
+    "drying": "Drying",
+    "on": "On"
+  },
+  "shared": {
+    "current": "Now",
+    "current_value": "Now {value}",
+    "all_clear": "All clear",
+    "ready": "Ready",
+    "camera_disabled": "Camera disabled",
+    "on": "On",
+    "off": "Off"
+  },
+  "valve": {
+    "closes_in": "Closes in {duration}",
+    "open": "Open",
+    "closed": "Closed",
+    "opening": "Opening",
+    "closing": "Closing",
+    "on": "On",
+    "off": "Off"
+  },
+  "chime": {
+    "playing": "Playing",
+    "rang": "Rang",
+    "off": "Off",
+    "ringing": "Ringing",
+    "ready": "Ready"
+  },
+  "ptz": {
+    "moving": "Moving",
+    "ready": "Ready"
+  },
+  "fan": {
+    "speed_step": "Speed {step} of {total}",
+    "oscillating": "Oscillating",
+    "forward": "Forward",
+    "reverse": "Reverse",
+    "on": "On",
+    "off": "Off"
+  },
+  "mediaPlayer": {
+    "muted": "Muted",
+    "off": "Off",
+    "on": "On",
+    "idle": "Idle",
+    "playing": "Playing",
+    "paused": "Paused",
+    "buffering": "Buffering",
+    "tv": "TV",
+    "speaker": "Speaker",
+    "receiver": "Receiver",
+    "projector": "Projector"
+  },
+  "scene": {
+    "ran": "Ran",
+    "ran_ago": "Ran {ago}",
+    "ready": "Ready",
+    "running": "Running"
+  },
+  "doorbell": {
+    "rang": "Rang",
+    "ringing": "Ringing",
+    "ready": "Ready",
+    "idle": "Idle"
+  },
+  "lock": {
+    "secured": "Locked",
+    "unsecured": "Unlocked",
+    "unknown": "Unknown",
+    "jammed": "Jammed",
+    "locking": "Locking…",
+    "unlocking": "Unlocking…"
+  },
+  "garage": {
+    "open": "Open",
+    "closed": "Closed",
+    "opening": "Opening",
+    "closing": "Closing",
+    "stopped": "Stopped",
+    "obstructed": "Obstructed"
+  },
+  "securitySystem": {
+    "stay_arm": "Home",
+    "away_arm": "Away",
+    "night_arm": "Night",
+    "disarmed": "Disarmed",
+    "alarm_triggered": "Alarm triggered",
+    "arming": "Arming…",
+    "disarming": "Disarming…"
+  },
+  "battery": {
+    "not_chargeable": "Not chargeable",
+    "not_charging": "Not charging",
+    "charging": "Charging",
+    "full": "Fully charged",
+    "low": "Low"
+  },
+  "button": {
+    "single": "Single press",
+    "double": "Double press",
+    "long": "Long press",
+    "idle": "Idle"
+  },
+  "access": {
+    "granted": "Access granted",
+    "denied": "Access denied",
+    "fingerprint": "Fingerprint",
+    "nfc": "NFC",
+    "pin": "PIN",
+    "face": "Face",
+    "app": "App",
+    "idle": "Idle"
+  },
+  "airQuality": {
+    "excellent": "Excellent",
+    "good": "Good",
+    "fair": "Fair",
+    "inferior": "Inferior",
+    "poor": "Poor"
+  },
+  "light": {
+    "temperature": "White",
+    "color": "Color",
+    "on": "On",
+    "off": "Off"
+  },
+  "cover": {
+    "open": "Open",
+    "closed": "Closed",
+    "opening": "Opening",
+    "closing": "Closing",
+    "stopped": "Stopped",
+    "obstructed": "Obstructed"
+  },
+  "airPurifier": {
+    "inactive": "Off",
+    "idle": "Idle",
+    "purifying": "Purifying",
+    "on": "On",
+    "off": "Off",
+    "change_filter": "Change filter"
+  },
+  "waterHeater": {
+    "off": "Off",
+    "eco": "Eco",
+    "electric": "Electric",
+    "gas": "Gas",
+    "heat_pump": "Heat pump",
+    "high_demand": "High demand",
+    "performance": "Performance",
+    "auto": "Auto",
+    "heat": "Heat",
+    "on": "On",
+    "away": "Away"
+  },
+  "vacuum": {
+    "cleaning": "Cleaning",
+    "docked": "Docked",
+    "idle": "Idle",
+    "paused": "Paused",
+    "returning": "Returning",
+    "error": "Error"
+  },
+  "lawnMower": {
+    "mowing": "Mowing",
+    "docked": "Docked",
+    "paused": "Paused",
+    "returning": "Returning",
+    "error": "Error"
+  },
+  "humidity": {
+    "dry": "Dry",
+    "comfortable": "Comfortable",
+    "humid": "Humid"
+  },
+  "illuminance": {
+    "dark": "Dark",
+    "dim": "Dim",
+    "bright": "Bright"
+  },
+  "carbonDioxide": {
+    "good": "Good",
+    "fair": "Fair",
+    "poor": "Poor"
+  },
+  "contact": {
+    "open": "Open",
+    "closed": "Closed"
+  },
+  "switch": {
+    "on": "On",
+    "off": "Off"
+  },
+  "siren": {
+    "on": "On",
+    "off": "Off"
+  },
+  "power": {
+    "on": "On",
+    "off": "Off"
+  },
+  "occupancy": {
+    "occupied": "Occupied",
+    "empty": "Empty"
+  },
+  "display": {
+    "empty": "Empty"
+  },
+  "motion": {
+    "detected": "Detected",
+    "idle": "Idle"
+  },
+  "object": {
+    "detected": "Detected",
+    "idle": "Idle"
+  },
+  "audio": {
+    "detected": "Detected",
+    "idle": "Idle"
+  },
+  "face": {
+    "detected": "Detected",
+    "idle": "Idle"
+  },
+  "licensePlate": {
+    "detected": "Detected",
+    "idle": "Idle"
+  },
+  "classifier": {
+    "detected": "Detected",
+    "idle": "Idle"
+  },
+  "gas": {
+    "detected": "Detected",
+    "clear": "Clear"
+  },
+  "carbonMonoxide": {
+    "detected": "Detected",
+    "clear": "Clear"
+  },
+  "heat": {
+    "detected": "Detected",
+    "clear": "Clear"
+  },
+  "cold": {
+    "detected": "Detected",
+    "clear": "Clear"
+  },
+  "vibration": {
+    "detected": "Detected",
+    "clear": "Clear"
+  },
+  "tamper": {
+    "detected": "Detected",
+    "clear": "Clear"
+  },
+  "problem": {
+    "detected": "Detected",
+    "clear": "Clear"
+  },
+  "glassBreak": {
+    "clear": "Clear",
+    "detected": "Glass break"
+  },
+  "smoke": {
+    "detected": "Smoke detected",
+    "clear": "No smoke"
+  },
+  "leak": {
+    "detected": "Leak detected",
+    "clear": "No leak"
+  },
+  "presence": {
+    "home": "Home",
+    "away": "Away"
+  }
+}

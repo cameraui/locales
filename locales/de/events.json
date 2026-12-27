@@ -1,0 +1,187 @@
+{
+  "tap_to_view": "Zum Ansehen tippen.",
+  "subject": {
+    "named": "{name} gesehen",
+    "plate": "Kennzeichen {plate} gesehen",
+    "plates": {
+      "one": "{count} Kennzeichen erkannt",
+      "other": "{count} Kennzeichen erkannt"
+    },
+    "people": {
+      "one": "Person erkannt",
+      "other": "{count} Personen erkannt"
+    },
+    "vehicles": {
+      "one": "Fahrzeug erkannt",
+      "other": "{count} Fahrzeuge erkannt"
+    },
+    "animals": {
+      "one": "Tier erkannt",
+      "other": "{count} Tiere erkannt"
+    },
+    "other": {
+      "one": "{label} erkannt",
+      "other": "{count}× {label} erkannt"
+    },
+    "activity": "Aktivität erkannt"
+  },
+  "trigger": {
+    "motion": "Bewegung erkannt",
+    "doorbell": "Es klingelt",
+    "audio": "{label} erkannt",
+    "contact": "Kontakt ausgelöst",
+    "siren": "Sirene ausgelöst",
+    "security_system": "Alarmanlage ausgelöst",
+    "smoke": "Rauch erkannt",
+    "gas": "Gas erkannt",
+    "carbon_monoxide": "Kohlenmonoxid erkannt",
+    "heat": "Hitze erkannt",
+    "leak": "Wasser erkannt",
+    "cold": "Kälte erkannt",
+    "vibration": "Vibration erkannt",
+    "tamper": "Manipulation erkannt",
+    "problem": "Problem erkannt",
+    "lock": "Schloss entriegelt",
+    "garage": "Garagentor geöffnet",
+    "occupancy": "Anwesenheit erkannt",
+    "switch": "Schalter an",
+    "light": "Licht an",
+    "power": "Strom an",
+    "glass_break": "Glasbruch erkannt",
+    "access": "Zutritt gewährt",
+    "presence": "Ist heimgekommen",
+    "cover": "Abdeckung geöffnet",
+    "valve": "Ventil geöffnet",
+    "fan": "Ventilator an",
+    "humidifier": "Luftbefeuchter an",
+    "air_purifier": "Luftreiniger an",
+    "thermostat": "Thermostat läuft",
+    "water_heater": "Warmwasserbereiter an",
+    "vacuum": "Saugroboter gestartet",
+    "lawn_mower": "Mähroboter gestartet",
+    "media_player": "Mediaplayer an",
+    "scene": "Szene ausgeführt",
+    "chime": "Gong ertönt",
+    "button": "Taster gedrückt",
+    "battery": "Batterie schwach",
+    "air_quality": "Schlechte Luft"
+  },
+  "audio": {
+    "doorbell": "Türklingel",
+    "glass_break": "Glasbruch",
+    "siren": "Sirene",
+    "speaking": "Sprache",
+    "gunshot": "Schuss",
+    "dog_bark": "Hundegebell",
+    "baby_cry": "Babygeschrei",
+    "alarm": "Alarm",
+    "scream": "Schrei",
+    "cat": "Katze",
+    "car_alarm": "Autoalarm",
+    "smoke_alarm": "Rauchmelder"
+  },
+  "camera": {
+    "offline_title": "Kamera offline",
+    "offline_body": "{camera} nimmt nicht mehr auf",
+    "online_title": "Kamera online",
+    "online_body": "{camera} nimmt wieder auf"
+  },
+  "storage": {
+    "full_title": "Speicher voll",
+    "full_strict": "Aufnahme pausiert, {percent} % frei. Platz freigeben, Aufbewahrung kürzen oder Modus 'overwrite' wählen.",
+    "full_overwrite": "Aufnahme pausiert, {percent} % frei, nichts Altes mehr zum Löschen. Gib Platz frei, dann geht es weiter.",
+    "recovered_title": "Speicher wieder frei",
+    "recovered_body": "Wieder Platz frei, Aufnahme läuft weiter.",
+    "unreachable_title": "Speicher nicht erreichbar",
+    "unreachable_body": "Aufnahme pausiert, {path} nicht erreichbar. Laufwerk verbinden oder anderen Pfad wählen.",
+    "reachable_title": "Speicher erreichbar",
+    "reachable_body": "Speicherpfad wieder da, Aufnahme läuft weiter.",
+    "rejected_title": "Speicherpfad nicht geändert",
+    "rejected_body": "{path} ist nicht nutzbar ({cause}). Aufnahme bleibt in {current}."
+  },
+  "text_alert": {
+    "matched": "„{text}“ zu {percent} % erkannt.",
+    "matched_label": "„{text}“ zu {percent} % erkannt ({label}).",
+    "ended_empty": "Beobachtung „{title}“ beendet, nichts gesehen.",
+    "ended": {
+      "one": "Beobachtung „{title}“ beendet, {count} Treffer: {hits}.",
+      "other": "Beobachtung „{title}“ beendet, {count} Treffer: {hits}."
+    }
+  },
+  "kind": {
+    "motion": "Bewegung",
+    "person": "Person",
+    "vehicle": "Fahrzeug",
+    "animal": "Tier",
+    "audio": "Audio",
+    "face": "Gesicht",
+    "license_plate": "Kennzeichen",
+    "classifier": "Klassifizierer",
+    "sensor": "Sensor",
+    "alarm_sound": "Alarmgeräusch",
+    "other_sound": "Anderes Geräusch",
+    "contact": "Kontakt",
+    "doorbell": "Türklingel",
+    "switch": "Schalter",
+    "light": "Licht",
+    "siren": "Sirene",
+    "security_system": "Alarmanlage",
+    "line-crossing": "Linienüberquerung",
+    "smoke": "Rauch",
+    "gas": "Gas",
+    "carbonMonoxide": "Kohlenmonoxid",
+    "heat": "Hitze",
+    "leak": "Wasser",
+    "cold": "Kälte",
+    "vibration": "Vibration",
+    "tamper": "Sabotage",
+    "problem": "Problem",
+    "occupancy": "Belegung",
+    "power": "Strom",
+    "lock": "Schloss",
+    "garage": "Garagentor",
+    "glassBreak": "Glasbruch",
+    "access": "Zutritt",
+    "presence": "Anwesenheit",
+    "cover": "Abdeckung",
+    "valve": "Ventil",
+    "fan": "Ventilator",
+    "humidifier": "Luftbefeuchter",
+    "airPurifier": "Luftreiniger",
+    "thermostat": "Thermostat",
+    "waterHeater": "Warmwasserbereiter",
+    "vacuum": "Saugroboter",
+    "lawnMower": "Mähroboter",
+    "mediaPlayer": "Mediaplayer",
+    "scene": "Szene",
+    "chime": "Gong",
+    "button": "Taster",
+    "battery": "Batterie schwach",
+    "airQuality": "Schlechte Luft",
+    "package": "Paket",
+    "other": "Sonstige"
+  },
+  "day_summary": {
+    "line": "{events} auf {cameras}, {episodes}, {system_events}",
+    "events": {
+      "one": "{count} Ereignis",
+      "other": "{count} Ereignisse"
+    },
+    "events_more": {
+      "one": "mehr als {count} Ereignis",
+      "other": "mehr als {count} Ereignisse"
+    },
+    "cameras": {
+      "one": "{count} Kamera",
+      "other": "{count} Kameras"
+    },
+    "episodes": {
+      "one": "{count} Episode",
+      "other": "{count} Episoden"
+    },
+    "system_events": {
+      "one": "{count} Systemereignis",
+      "other": "{count} Systemereignisse"
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "view": {
+    "delete_confirm": "Diese Ansicht löschen?",
+    "edit": "Ansicht bearbeiten",
+    "new": "Neue Ansicht",
+    "name_required": "Gib einen Namen ein",
+    "size_required": "Keine Ansicht ausgewählt",
+    "name_taken": "Es gibt schon eine Ansicht mit diesem Namen",
+    "size": "Ansichten",
+    "added": "Ansicht hinzugefügt",
+    "removed": {
+      "one": "Ansicht entfernt",
+      "other": "{count} Ansichten entfernt"
+    },
+    "updated": "Ansicht aktualisiert",
+    "find_object": "Objekt suchen",
+    "delete": "Ansicht löschen",
+    "hide_controls": "Steuerung ausblenden",
+    "show_controls": "Steuerung einblenden",
+    "empty": "Keine Ansichten konfiguriert",
+    "empty_hint": "Leg eine Ansicht an, um mehrere Kameras nebeneinander zu sehen."
+  },
+  "player": {
+    "detections": "Erkennungen",
+    "detections_off": "Aus",
+    "detections_on": "An",
+    "hide_timeline": "Zeitleiste ausblenden",
+    "two_way_audio": "Gegensprechen",
+    "show_timeline": "Zeitleiste anzeigen",
+    "ai_descriptions": "KI-Beschreibungen",
+    "capture_snapshot": "Snapshot aufnehmen",
+    "cast": "Auf anderem Bildschirm abspielen",
+    "cast_failed": "Übertragen fehlgeschlagen",
+    "cast_started": "Läuft auf {name}",
+    "relay_connected": "Über das Relay von cameraui.com verbunden",
+    "relay_suggestion": "Keine direkte Verbindung, die Live-Ansicht hat mehr Verzögerung. Das Relay unter Einstellungen → Streaming kann helfen.",
+    "expand": "Vergrößern",
+    "fast_forward": "30 s vor",
+    "hide_pip": "Bild-in-Bild ausblenden",
+    "layers": "Ebenen",
+    "rewind": "30 s zurück",
+    "refresh_snapshot": "Snapshot aktualisieren",
+    "show_pip": "Bild-in-Bild anzeigen",
+    "speed": "Geschwindigkeit ({speed}×)",
+    "shrink": "Verkleinern",
+    "toggle_pip": "PiP ein-/ausblenden",
+    "heatmap": "Heatmap",
+    "ask_assistant_prompt": "Was passiert gerade an der Kamera {camera}, und was hat sie heute gesehen?",
+    "ask_assistant_prompt_playback": "Was ist an der Kamera {camera} um {time} passiert? Zeig mir das Bild von dem Moment und sag mir, was du siehst."
+  },
+  "quality_info": {
+    "title": "Auflösung",
+    "codec": "H.265 wird hier nicht unterstützt, gezeigt wird: {quality}",
+    "coverage": "Hier nicht aufgenommen: {from}. Gezeigt wird: {quality}",
+    "speed": "Für diese Geschwindigkeit wird gezeigt: {quality}"
+  },
+  "quality": {
+    "auto": "Auto",
+    "low": "Niedrige Auflösung",
+    "mid": "Mittlere Auflösung",
+    "high": "Hohe Auflösung",
+    "snapshot": "Snapshot"
+  },
+  "streaming_mode": {
+    "auto": "Auto",
+    "mse": "MSE",
+    "webrtc": "WebRTC",
+    "webrtc_tcp": "WebRTC über TCP"
+  },
+  "error": {
+    "codec_unsupported": "Codec nicht unterstützt",
+    "codec_unsupported_hint": "Dieses Gerät kann diesen Stream nicht abspielen.",
+    "recording_codec_unsupported_hint": "Dieses Gerät kann diese Aufnahme nicht abspielen.",
+    "license_required": "Lizenz erforderlich",
+    "license_required_hint": "Zum Abspielen von Aufnahmen brauchst du eine aktive NVR-Lizenz.",
+    "no_recording": "Keine Aufnahme",
+    "no_recording_hint": "Zu dieser Zeit wurde nichts aufgenommen.",
+    "playback_failed": "Wiedergabe fehlgeschlagen",
+    "playback_failed_hint": "Die Aufnahme konnte nicht geladen werden.",
+    "reconnecting": "Verbinde erneut…",
+    "paused": "Stream pausiert",
+    "paused_hint": "Klicke auf den Stream, um fortzufahren.",
+    "unavailable": "Stream nicht verfügbar",
+    "unavailable_reason": "Stream nicht verfügbar: {reason}"
+  },
+  "shortcut": {
+    "edit": "Shortcuts bearbeiten",
+    "finish_editing": "Bearbeitung beenden",
+    "title": "Shortcuts"
+  },
+  "ptz": {
+    "title": "PTZ",
+    "go_home": "Zurück zur Startposition",
+    "presets": "Positionen"
+  },
+  "tile": {
+    "activity_like_view": "Wie die Ansicht",
+    "add_camera": "Kamera hinzufügen",
+    "activity_like_view_hint": "Die Kachel nutzt den Modus aus der Leiste.",
+    "empty": "Leerer Platz",
+    "remove": "Platz entfernen",
+    "in_other_tile": "In einer anderen Kachel",
+    "cameras": "Kameras in dieser Kachel"
+  },
+  "edit": {
+    "in_view": "In der Ansicht",
+    "drag_hint": "Zieh eine Kamera an ihren Platz oder klick sie an, dann kommt sie auf den nächsten freien Platz.",
+    "tap_hint": "Halte eine Kamera und zieh sie auf einen freien Platz, oder tipp sie an.",
+    "tab_view": "Ansicht",
+    "change_grid_size": "Rastergröße ändern",
+    "remove_all_cameras": "Alle Kameras entfernen",
+    "add_all_cameras": "Alle Kameras hinzufügen",
+    "arrange": "Anordnen",
+    "arrange_automatically": "Automatisch anordnen",
+    "fit_aspect_ratios": "Seitenverhältnisse anpassen"
+  },
+  "picture": {
+    "title": "Bild",
+    "live": "Live",
+    "live_hint": "Zeigt den Stream, wie der Aktivitätsmodus es vorgibt.",
+    "snapshot_interval": "Snapshot alle {duration}",
+    "fit": "Bild in der Karte"
+  },
+  "fit": {
+    "aspect": "Seitenverhältnis behalten",
+    "aspect_hint": "Schwarze Balken, wenn die Karte anders geformt ist.",
+    "contain": "Einpassen",
+    "contain_hint": "Ganzes Bild in der Karte, schwarze Balken wo nötig.",
+    "cover": "Zuschneiden",
+    "cover_hint": "Füllt die Karte, schneidet die Ränder ab.",
+    "fill": "Verzerren",
+    "fill_hint": "Füllt die Karte, verzerrt das Bild."
+  },
+  "popup": {
+    "pin": "Offen halten",
+    "unpin": "Von selbst schließen",
+    "open_in_app": "In der App öffnen",
+    "close_all": "Alle schließen",
+    "mute": "Ton aus",
+    "unmute": "Ton an"
+  }
+}

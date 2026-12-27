@@ -1,0 +1,137 @@
+{
+  "card": {
+    "camera": "camera.ui Kamera",
+    "camera_description": "Die Kamera-Karte von camera.ui: Snapshot-Kachel oder Live-Player, dazu der camera.ui-Dialog mit Zeitleiste.",
+    "view": "camera.ui Ansicht",
+    "view_description": "Eine gespeicherte camera.ui-Ansicht als Widget: das Kameraraster mit Drag-and-drop.",
+    "events": "camera.ui Ereignisse",
+    "events_description": "Die letzten camera.ui-Ereignisse mit Bildern, ein Klick öffnet den camera.ui-Dialog.",
+    "sensor": "camera.ui Sensor",
+    "sensor_description": "Eine camera.ui-Sensorkachel, deren Design sich nach der Kartengröße richtet."
+  },
+  "editor": {
+    "server": "camera.ui-Server",
+    "camera": "Kamera",
+    "cameras": "Kameras",
+    "sensor": "camera.ui-Sensor",
+    "view": "camera.ui-Ansicht",
+    "size": "Größe",
+    "appearance": "Aussehen",
+    "mode": "Bild",
+    "click": "Klick aufs Bild",
+    "fit": "Einpassen",
+    "controls": "Player-Steuerung",
+    "toolbar": "Werkzeugleiste",
+    "detection_indicator": "Erkennungen anzeigen",
+    "rearrange": "Knopf zum Umordnen",
+    "activity_mode": "Aktivitätsmodus"
+  },
+  "appearance": {
+    "default": "Standard",
+    "glass": "Glas"
+  },
+  "mode": {
+    "snapshot": "Snapshot",
+    "live": "Live-Player"
+  },
+  "fit": {
+    "contain": "Ganz zeigen (schwarze Balken)",
+    "cover": "Zuschneiden und füllen"
+  },
+  "click": {
+    "popup": "camera.ui-Dialog",
+    "ha": "In camera.ui öffnen",
+    "none": "Nichts"
+  },
+  "size": {
+    "auto": "Nach Kartengröße",
+    "mini": "Symbol",
+    "small": "Zeile",
+    "medium": "Kachel",
+    "widget": "Widget",
+    "large": "Groß"
+  },
+  "activity_mode": {
+    "per-camera": "Pro Kamera",
+    "always-on": "Immer an",
+    "activity": "Aktivität",
+    "standby": "Standby"
+  },
+  "problem": {
+    "unreachable": "camera.ui ist nicht erreichbar",
+    "not_our_entity": "Keine Entität von camera.ui",
+    "cards_differ": "Dieser camera.ui-Server braucht ein Update, seine Dashboard-Karten passen nicht zu den schon geladenen",
+    "card_unknown": "Dieser camera.ui-Server braucht für diese Karte ein Update",
+    "not_loaded": "Die camera.ui-Karten dieses Servers wurden nicht geladen. Vielleicht ist der Server zu alt.",
+    "no_entity": "Wähle in den Karteneinstellungen eine Kamera",
+    "not_our_camera": "Keine camera.ui-Kamera: {entity}",
+    "no_sensor": "Wähle in den Karteneinstellungen einen Sensor",
+    "sensor_gone": "Diesen Sensor gibt es nicht mehr",
+    "sensor_unsupported": "Für diesen Sensor gibt es in camera.ui keine Karte",
+    "no_views": "Noch keine camera.ui-Ansichten, lege in camera.ui unter Camview eine an",
+    "no_view": "Wähle in den Karteneinstellungen eine Ansicht",
+    "view_gone": "Ansicht nicht gefunden: {view}"
+  },
+  "setup": {
+    "flow_title": "camera.ui ({host})",
+    "title": "Mit camera.ui verbinden",
+    "description": "Erstelle einen API-Token in camera.ui unter Einstellungen > Konto > API-Tokens.",
+    "host": "Host",
+    "port": "Port",
+    "token": "API-Token",
+    "found": "camera.ui wurde unter {host} gefunden. Erstelle einen API-Token in camera.ui unter Einstellungen > Konto > API-Tokens und trage ihn hier ein.",
+    "reauth_title": "camera.ui neu authentifizieren",
+    "reauth_description": "Der API-Token für {host} wurde abgelehnt. Erstelle einen neuen in camera.ui unter Einstellungen > Konto > API-Tokens und trage ihn hier ein.",
+    "reconfigure_title": "camera.ui neu konfigurieren",
+    "reconfigure_description": "Aktualisiere die Verbindungsdaten für diesen camera.ui Server.",
+    "cannot_connect": "Verbindung zum Server nicht möglich.",
+    "token_rejected": "Der API-Token wurde abgelehnt.",
+    "already_configured": "Dieser camera.ui Server ist bereits eingerichtet.",
+    "reauth_done": "Neuauthentifizierung erfolgreich.",
+    "reconfigure_done": "Neukonfiguration erfolgreich.",
+    "wrong_server": "Der Token gehört zu einem anderen camera.ui Server."
+  },
+  "entity": {
+    "classification": "Klassifizierung",
+    "assistant_cost": "Assistent-Kosten diesen Monat",
+    "assistant_tokens": "Assistent-Tokens diesen Monat"
+  },
+  "trigger": {
+    "detection_started": "Erkennung gestartet",
+    "detection_ended": "Erkennung beendet",
+    "detection_recognized": "Erkennung (Gesicht/Kennzeichen)"
+  },
+  "ptz": {
+    "name": "PTZ",
+    "description": "Schwenken, Neigen und Zoomen einer Kamera steuern.",
+    "action": "Aktion",
+    "action_description": "continuous = weiter bewegen, stop = anhalten, move = relativer Schritt, absolute = auf Position fahren, preset = zu einem Preset, home = zur Home-Position.",
+    "pan": "Schwenk",
+    "pan_description": "Horizontal. Geschwindigkeit bei continuous, Delta bei move, Position bei absolute (-1 bis 1, positiv = rechts).",
+    "tilt": "Neigung",
+    "tilt_description": "Vertikal. Geschwindigkeit bei continuous, Delta bei move, Position bei absolute (-1 bis 1, positiv = hoch).",
+    "zoom": "Zoom",
+    "zoom_description": "Zoom. Geschwindigkeit bei continuous, Delta bei move, Position bei absolute (-1 bis 1, positiv = rein).",
+    "preset": "Preset",
+    "preset_description": "Preset-Name, für die preset-Aktion."
+  },
+  "options": {
+    "title": "camera.ui-Optionen",
+    "description": "Wer die camera.ui-Dashboard-Karten und das Panel in der Seitenleiste nutzen darf. Administratoren nutzen das API-Token der Integration, alle anderen das Viewer-Token unten. Die Clip-Qualität gilt für Aufnahmen aus dem Medienbrowser.",
+    "card_access": "Karten und Panel",
+    "viewer_token": "Viewer-Token (optional)",
+    "clip_quality": "Clip-Qualität (Medienbrowser)",
+    "allow_updates": "Updates aus Home Assistant erlauben",
+    "viewer_token_description": "Token eines camera.ui-Benutzers für alle, die keine Administratoren sind. Ohne Token nutzen die Karten das Token der Integration, und nur Administratoren sehen das Panel.",
+    "allow_updates_description": "Installiert Server- und Plugin-Updates von camera.ui über die Update-Entities. Aus lässt sie sichtbar, aber ohne Installieren-Knopf.",
+    "viewer_token_rejected": "Das Viewer-Token wurde abgelehnt.",
+    "access_admins": "Nur Administratoren",
+    "access_all": "Alle Home-Assistant-Benutzer",
+    "clip_low": "Substream, klein und schnell",
+    "clip_high": "Hauptstream, volle Qualität"
+  },
+  "issue": {
+    "outdated_title": "camera.ui auf {host} ist veraltet",
+    "outdated_description": "camera.ui auf {host} läuft mit Version {version}. Dashboard-Karten und die automatische Anmeldung im Seitenleisten-Panel brauchen {min_version} oder neuer. Entities funktionieren weiter. camera.ui aktualisieren, dann die Integration neu laden."
+  }
+}

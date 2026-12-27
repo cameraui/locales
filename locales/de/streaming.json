@@ -1,0 +1,68 @@
+{
+  "webrtc": {
+    "add_turn_server": "TURN-Server hinzufügen",
+    "description": "Live-Ansicht und Gegensprechen laufen über WebRTC. STUN- und TURN-Server helfen beim Verbinden von außerhalb deines Netzwerks.",
+    "stun_servers": "STUN-Server",
+    "stun_servers_hint": "Ermitteln die öffentliche Adresse dieses Servers. Nach jeder Adresse Enter drücken.",
+    "stun_servers_invalid": "Jede Adresse beginnt mit stun: oder stuns:",
+    "turn_servers": "TURN-Server",
+    "turn_servers_hint": "Leiten die Verbindung weiter, wenn kein direkter Weg klappt, etwa im Mobilfunknetz.",
+    "turn_addresses_invalid": "Jede Adresse beginnt mit turn: oder turns:",
+    "turn_addresses_hint": "Adressen dieses Servers, für UDP, TCP oder TLS. Nach jeder Adresse Enter drücken.",
+    "port_hint": "Port für die Live-Ansicht über WebRTC.",
+    "addresses_hint": "Adressen mit Port, die Apps für WebRTC probieren. stun:8555 ergänzt die öffentliche Adresse. Nach jeder Adresse Enter drücken."
+  },
+  "rtsp": {
+    "description": "Andere Apps holen sich die Kamerastreams über RTSP von camera.ui. Mit Benutzername und Passwort bekommen sie nur Apps, die beides kennen.",
+    "port_hint": "Port, über den andere Apps die Kamerastreams holen.",
+    "default_query": "Standard-Query",
+    "default_query_hint": "Was andere Apps bekommen, wenn ihre RTSP-Adresse nichts anderes verlangt.",
+    "login_hint": "Mit diesem Login melden sich andere Apps an den Streams an.",
+    "login_change_confirm": "Apps, die das RTSP-Login nutzen, brauchen danach das neue."
+  },
+  "rtsp_query": {
+    "video_audio": "Video und Ton",
+    "video": "Nur Video",
+    "mp4": "MP4-Codecs (H.264, H.265, AAC)",
+    "all_audio": "Video und alle Tonspuren",
+    "all_tracks": "Alle Video- und Tonspuren",
+    "custom": "Eigene Query"
+  },
+  "onvif": {
+    "enabled": "ONVIF-Server",
+    "description": "Andere Apps fügen camera.ui als ein ONVIF-Gerät mit allen Kameras hinzu, oder eine einzelne Kamera über ihre eigene Adresse.",
+    "enabled_hint": "Ein ONVIF-Gerät mit allen Kameras und ihren Streams.",
+    "port_hint": "Port des ONVIF-Servers.",
+    "address_hint": "Mit dieser Adresse fügen andere Apps die Kameras hinzu."
+  },
+  "relay": {
+    "title": "Relay über cameraui.com",
+    "enabled_hint": "Live-Ansicht und Gegensprechen von außerhalb deines Netzwerks nutzen das Relay, wenn keine direkte Verbindung klappt.",
+    "ready": "Bereit",
+    "unavailable": "Nicht verfügbar",
+    "not_connected": "Nicht mit camera.ui Cloud verbunden",
+    "status_hint": "Ob das Relay gerade erreichbar ist."
+  },
+  "ports": {
+    "title": "Weitere Ports",
+    "description": "Weitere Ports, die go2rtc für Kamerastreams öffnet. Jeder muss auf diesem Rechner frei sein.",
+    "srtp": "SRTP (HomeKit)",
+    "srtp_hint": "HomeKit streamt über diesen Port."
+  },
+  "rtmp": {
+    "description": "Apps senden RTMP-Streams an camera.ui oder holen Kamerastreams von dort ab.",
+    "enabled": "RTMP-Server",
+    "enabled_hint": "Startet den RTMP-Server von camera.ui.",
+    "port_hint": "Port des RTMP-Servers.",
+    "address_hint": "Apps hängen den Namen eines Streams an, wie in dessen RTSP-URL.",
+    "enable_confirm": "Der RTMP-Server hat keine Anmeldung. Solange er läuft, kann jeder in deinem Netzwerk die Kamerastreams abholen und eigene senden."
+  },
+  "api": {
+    "description": "Andere Apps holen die Kamerastreams direkt über die go2rtc-API, etwa als HLS.",
+    "network_access": "Im Netzwerk erreichbar",
+    "network_access_hint": "Sonst erreicht nur camera.ui selbst die API.",
+    "address_hint": "Für HLS hängen Apps /api/stream.m3u8?src= und den Namen eines Streams an, wie in dessen RTSP-URL.",
+    "login_hint": "Mit dieser Anmeldung greifen Apps auf die API zu.",
+    "network_access_confirm": "Über die go2rtc-API lassen sich auch die Einstellungen der Streaming-Engine ändern. Solange sie erreichbar ist, kann jeder in deinem Netzwerk sie nutzen, der die Anmeldung kennt, und ohne Anmeldung jeder."
+  }
+}

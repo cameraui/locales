@@ -1,0 +1,306 @@
+{
+  "lights": {
+    "all": "All lights",
+    "count": {
+      "one": "{count} light",
+      "other": "{count} lights"
+    },
+    "count_on_of": {
+      "one": "{count} of {total} on",
+      "other": "{count} of {total} on"
+    },
+    "all_off": "All off",
+    "switch_all": "Switch all lights",
+    "count_on": {
+      "one": "{count} on",
+      "other": "{count} on"
+    },
+    "title": "Lights"
+  },
+  "climate": {
+    "count_on": {
+      "one": "{count} on",
+      "other": "{count} on"
+    },
+    "all_off": "All off",
+    "title": "Heating",
+    "count_heating_of": {
+      "one": "{count} of {total} heating",
+      "other": "{count} of {total} heating"
+    },
+    "count_heating": {
+      "one": "{count} heating",
+      "other": "{count} heating"
+    },
+    "all_at_temperature": "All at temperature",
+    "at_temperature": "At temperature",
+    "eco": "Eco",
+    "target": "Target {value}",
+    "mode_all": "Mode for all"
+  },
+  "media": {
+    "count_on": {
+      "one": "{count} on",
+      "other": "{count} on"
+    },
+    "title": "Media",
+    "playing": "Playing: {names}",
+    "all_off": "All off",
+    "pause_all": "Pause all",
+    "volume_of": "Volume of {name}"
+  },
+  "locks": {
+    "all_closed": "All closed",
+    "title": "Locks",
+    "all_locked": "All locked",
+    "count_unlocked": {
+      "one": "{count} unlocked",
+      "other": "{count} unlocked"
+    },
+    "count_open": {
+      "one": "{count} open",
+      "other": "{count} open"
+    },
+    "unlocked_after_name": "unlocked",
+    "lock_all": "Lock all",
+    "hold": "Hold",
+    "member_locked": "{name}: locked, hold to unlock",
+    "member_unlocked": "{name}: unlocked, tap to lock",
+    "member_jammed": "{name}: jammed, tap to retry",
+    "unlock_one": "Unlock {name}, hold",
+    "lock_one": "Lock {name}",
+    "retry_one": "Retry {name}"
+  },
+  "covers": {
+    "title": "Blinds",
+    "all_closed": "All closed",
+    "all_open": "All open",
+    "count_open": {
+      "one": "{count} open",
+      "other": "{count} open"
+    },
+    "count_closed": {
+      "one": "{count} closed",
+      "other": "{count} closed"
+    },
+    "closed": "Closed",
+    "open_after_percent": "open",
+    "percent_open": "{percent} open",
+    "open_all": "Open all",
+    "stop_all": "Stop all",
+    "close_all": "Close all",
+    "position_all": "Position of all blinds"
+  },
+  "readings": {
+    "title": "Room climate",
+    "room_count": {
+      "one": "{count} room",
+      "other": "{count} rooms"
+    },
+    "co2_fair": "CO₂ fair",
+    "co2_poor": "CO₂ poor",
+    "air_inferior": "Poor air",
+    "air_poor": "Very poor air",
+    "motion": "Motion",
+    "motion_ago": "Motion {ago}"
+  },
+  "openings": {
+    "door_open": "Door open",
+    "door_closed": "Door closed",
+    "window_open": "Window open",
+    "window_closed": "Window closed",
+    "gate_open": "Gate open",
+    "gate_closed": "Gate closed",
+    "title": "Doors and windows",
+    "all_closed": "All closed",
+    "count_open": {
+      "one": "{count} open",
+      "other": "{count} open"
+    },
+    "count_open_names": {
+      "one": "{count} open: {names}",
+      "other": "{count} open: {names}"
+    },
+    "open_for": "for {duration}",
+    "close_garage": {
+      "one": "Close garage door",
+      "other": "Close garage doors"
+    },
+    "close_garage_short": {
+      "one": "Close garage",
+      "other": "Close garages"
+    },
+    "count_open_of": {
+      "one": "{count} of {total} open",
+      "other": "{count} of {total} open"
+    },
+    "member_open_for": "{name}: open for {duration}",
+    "member_open": "{name}: open",
+    "member_closed": "{name}: closed"
+  },
+  "switches": {
+    "title": "Switches",
+    "count_on_of": {
+      "one": "{count} of {total} on",
+      "other": "{count} of {total} on"
+    },
+    "all_off": "All off",
+    "count_on": {
+      "one": "{count} on",
+      "other": "{count} on"
+    },
+    "count_in_use": {
+      "one": "{count} in use",
+      "other": "{count} in use"
+    },
+    "switch_all": "Switch all"
+  },
+  "switch_type": {
+    "switch": "Switches",
+    "outlet": "Outlets",
+    "fan": "Fans",
+    "airPurifier": "Air purifiers",
+    "humidifier": "Humidifiers"
+  },
+  "safety": {
+    "title": "Detectors",
+    "count": {
+      "one": "{count} detector",
+      "other": "{count} detectors"
+    },
+    "count_offline": {
+      "one": "{count} offline",
+      "other": "{count} offline"
+    },
+    "all_quiet_count": {
+      "one": "All quiet, {count} detector",
+      "other": "All quiet, {count} detectors"
+    },
+    "member_quiet": "{name}: quiet",
+    "silence_sirens": {
+      "one": "Silence siren",
+      "other": "Silence sirens"
+    },
+    "count_quiet": {
+      "one": "{count} quiet",
+      "other": "{count} quiet"
+    }
+  },
+  "alert": {
+    "smoke": "Smoke",
+    "carbonMonoxide": "CO",
+    "gas": "Gas",
+    "heat": "Heat",
+    "cold": "Cold",
+    "glassBreak": "Glass break",
+    "tamper": "Tampering",
+    "problem": "Problem",
+    "leak": "Water"
+  },
+  "alarm": {
+    "title": "Alarm",
+    "sirens": "Sirens",
+    "names_open": {
+      "one": "{names} open",
+      "other": "{names} open"
+    },
+    "triggered": "Triggered",
+    "triggered_by": "Triggered: {cause}",
+    "triggered_short": "Alarm",
+    "disarm_hold": "Disarm, hold",
+    "sirens_on": "On: {names}",
+    "count_off": {
+      "one": "{count} off",
+      "other": "{count} off"
+    },
+    "sirens_off": {
+      "one": "{count} siren off",
+      "other": "{count} sirens off"
+    },
+    "count_on": {
+      "one": "{count} on",
+      "other": "{count} on"
+    },
+    "all_off": "All off",
+    "on_after_name": "on",
+    "silence_all": "Silence all",
+    "sound_all": "Sound all",
+    "silence_sirens": "Silence all sirens",
+    "sound_sirens": "Sound all sirens, hold",
+    "silence_one": "Silence {name}",
+    "sound_one": "Sound {name}, hold"
+  },
+  "alarm_since": {
+    "armed_home": "Home since {time}",
+    "armed_away": "Away since {time}",
+    "armed_night": "Night since {time}",
+    "disarmed": "Disarmed since {time}",
+    "triggered": "Alarm since {time}"
+  },
+  "alarm_arm": {
+    "armed_home": "Arm for home",
+    "armed_away": "Arm for away",
+    "armed_night": "Arm for the night"
+  },
+  "robots": {
+    "title": "Robots",
+    "error": "Error: {name}",
+    "active_names": "Active: {names}",
+    "count_active": {
+      "one": "{count} active",
+      "other": "{count} active"
+    },
+    "all_docked": "All docked",
+    "docked": "Docked",
+    "none_active": "None active",
+    "start_all": "Start all",
+    "charging": "charging {level}",
+    "pause_one": "Pause {name}",
+    "start_one": "Start {name}"
+  },
+  "member": {
+    "state": "{name}: {state}",
+    "state_battery": "{name}: {state}, battery {level}"
+  },
+  "valves": {
+    "title": "Watering",
+    "all_off": "All off",
+    "running": {
+      "one": "{names} is running",
+      "other": "{names} are running"
+    },
+    "remaining": "Remaining",
+    "stop_all": "Stop all",
+    "start_one": "Start {name}",
+    "stop_one": "Stop {name}",
+    "start_one_for": {
+      "one": "Start {name}, {count} minute",
+      "other": "Start {name}, {count} minutes"
+    },
+    "stop_one_left": "Stop {name}, {duration} left",
+    "duration_all": "Duration for all zones"
+  },
+  "presence": {
+    "title": "Presence",
+    "all_home": "Everyone home",
+    "nobody_home": "Nobody home",
+    "all_away": "All out",
+    "count_home": {
+      "one": "{count} home",
+      "other": "{count} home"
+    },
+    "all_here": "All here",
+    "nobody_here": "Nobody here",
+    "of_total_home": "of {total} home",
+    "home_since": "Home since {time}",
+    "away_since": "Away since {time}"
+  },
+  "states": {
+    "title": "States",
+    "all_quiet": "All quiet",
+    "count_active": {
+      "one": "{count} active",
+      "other": "{count} active"
+    }
+  }
+}

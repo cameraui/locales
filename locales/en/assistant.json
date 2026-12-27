@@ -1,0 +1,189 @@
+{
+  "conversation": {
+    "all_deleted": "All conversations deleted",
+    "title": "Conversations",
+    "new": "New conversation",
+    "empty": "No conversations yet.",
+    "delete": "Delete conversation",
+    "rename": "Rename conversation",
+    "pin": "Pin conversation",
+    "unpin": "Unpin conversation",
+    "name": "Conversation title",
+    "delete_all": "Delete all conversations",
+    "delete_all_confirm": "This removes every conversation of your account. Continue?",
+    "search": "Search conversations",
+    "no_matches": "No conversation matches this search.",
+    "pinned": "Pinned",
+    "last_week": "Last 7 days",
+    "last_month": "Last 30 days",
+    "older": "Older",
+    "hide": "Hide conversations",
+    "show": "Show conversations"
+  },
+  "profile": {
+    "saved": "Profile saved",
+    "title": "Profile",
+    "none": "No profile",
+    "save": "Save as profile",
+    "update": "Update profile",
+    "delete": "Delete profile",
+    "name_placeholder": "Profile name",
+    "save_hint": "Saves the model, tools and instructions of this conversation."
+  },
+  "chat": {
+    "ask": "Ask the assistant",
+    "open_full_view": "Open full view",
+    "small_window": "Small window",
+    "side_panel": "Side panel",
+    "scroll_to_latest": "Jump to the latest",
+    "paused_elsewhere": "This conversation is waiting for a decision in another window or on another device.",
+    "continued_elsewhere": "This conversation continued on another device, it now shows the latest state.",
+    "load_failed": "This conversation could not be loaded. Open it again to retry."
+  },
+  "setting": {
+    "enabled_hint": "On. Ask again and the assistant uses it.",
+    "admin_hint": "Switched off. An admin can turn it on under Settings → Assistant.",
+    "terminalEnabled": "Shell commands",
+    "memoryEnabled": "Remember facts about users",
+    "sendImages": "Send pictures to the model",
+    "webSearchEnabled": "Web search",
+    "model": "Model",
+    "title": "Conversation settings",
+    "instructions": "Instructions",
+    "instructions_placeholder": "Answer in one sentence, only look at the garden camera."
+  },
+  "setting_hint": {
+    "terminalEnabled": "Off. When on, the assistant checks disk, network and processes on the server, each command after your approval.",
+    "memoryEnabled": "Off. When on, the assistant keeps facts like names across conversations.",
+    "sendImages": "Off. When on, the model sees the pictures and can describe them. With a cloud model they leave the instance.",
+    "webSearchEnabled": "Off. When on, the assistant looks things up on the internet through the provider of the model, firmware or error messages for example."
+  },
+  "notice": {
+    "vision": "{model} does not see pictures",
+    "vision_hint": "The pictures show up here, the model only gets the text of the tool results.",
+    "vision_attachment_hint": "Plugin detectors still run on attached pictures, the model itself does not see them.",
+    "tools": "{model} cannot call tools",
+    "tools_hint": "Questions about cameras, recordings and settings stay unanswered. Pick another model in the tools menu."
+  },
+  "reference": {
+    "download_clip": "Download clip",
+    "open_recording": "Open recording",
+    "open_episode": "Open episode",
+    "missing": "This recording is not available any more."
+  },
+  "composer": {
+    "placeholder": "Ask something…",
+    "disclaimer": "Answers come from a language model and can be wrong. Check the recording when it matters.",
+    "enter_hint": "send",
+    "shift_enter_hint": "new line",
+    "voice_start": "Speak instead of typing",
+    "voice_stop": "Stop listening",
+    "voice_denied": "Dictation is not allowed. Check the microphone and speech recognition permissions.",
+    "voice_failed": "Dictation failed ({error})",
+    "attach": "Attach a picture, audio or video",
+    "attach_too_large": "File too large, the limit is {max} MB",
+    "attach_too_many": {
+      "one": "At most {count} file per message",
+      "other": "At most {count} files per message"
+    },
+    "attach_unsupported": "Only pictures, audio and video",
+    "attachment_audio": "Audio file",
+    "attachment_video": "Video file",
+    "queued_attachment": "Message with attachment",
+    "remove_queued": "Remove from queue"
+  },
+  "answer": {
+    "thinking": "Thinking",
+    "working": "Working",
+    "regenerate": "Regenerate",
+    "send": "Send",
+    "delete_exchange": "Delete question and answer",
+    "branch": "Branch from here",
+    "branch_unsaved": "This conversation is not saved yet, send a message first.",
+    "stopped": "Answer stopped.",
+    "cut": "Answer cut off.",
+    "blocked": "The provider blocked this answer.",
+    "step_count": {
+      "one": "{count} step",
+      "other": "{count} steps"
+    }
+  },
+  "tool": {
+    "arguments": "Arguments",
+    "running": "running",
+    "waiting_approval": "waiting for your confirmation",
+    "rejected": "rejected",
+    "failed": "failed",
+    "unfinished": "not finished",
+    "count": {
+      "one": "{count} tool",
+      "other": "{count} tools"
+    },
+    "title": "Tools",
+    "source_count": {
+      "one": "{count} source",
+      "other": "{count} sources"
+    }
+  },
+  "approval": {
+    "title": "Allow \"{tool}\"?",
+    "hint": "The assistant wants to change something. Check the details, then confirm or reject.",
+    "edit_hint": "Change the values the tool runs with, then allow.",
+    "invalid_json": "This is not valid JSON.",
+    "reject": "Reject",
+    "pending": "Allow or reject the action above first."
+  },
+  "welcome": {
+    "greeting_morning": "Good morning.",
+    "greeting_day": "Good afternoon.",
+    "greeting_evening": "Good evening.",
+    "greeting_night": "Still up.",
+    "question": "What do you want to know about your home?",
+    "disabled": "The assistant is turned off",
+    "not_configured": "The assistant is not set up yet",
+    "setup_hint": "Add a model in the settings. A local Ollama needs no account.",
+    "setup_user_hint": "Ask an administrator to set it up.",
+    "suggestion_today": "What happened at home today?",
+    "suggestion_offline": "Is every camera online?",
+    "suggestion_sensors": "Which sensors are active right now?",
+    "suggestion_tools": "What can you do?",
+    "suggestion_week": "Show me the highlights of this week, with pictures"
+  },
+  "usage": {
+    "tokens": "{input} in, {output} out",
+    "speed": "{rate} t/s",
+    "cost": "approx. {cost}",
+    "search_count": {
+      "one": "{count} web search.",
+      "other": "{count} web searches."
+    },
+    "details": "Model: {model}. Model turns: {turns}. Tool calls: {tools}. Cached tokens: {cached}. Reasoning tokens: {reasoning}. The cost is an estimate from public list prices."
+  },
+  "tool_group": {
+    "core": "camera.ui",
+    "terminal": "Shell commands",
+    "docs": "Documentation",
+    "web": "Web search"
+  },
+  "question": {
+    "action": "Answer",
+    "placeholder": "Or type an answer",
+    "pending": "Answer or skip the question above first."
+  },
+  "failure": {
+    "overloaded": "The provider is overloaded right now. Try again in a moment.",
+    "rate_limit": "Too many requests to the provider. Try again in a minute.",
+    "billing": "The provider account has no credit left.",
+    "auth": "The provider rejected the API key. Check it in the assistant settings.",
+    "model": "The provider does not offer this model.",
+    "too_long": "This conversation is too long for the model. Start a new one.",
+    "provider": "The provider had an error. Try again.",
+    "incomplete": "The answer broke off. Try again."
+  },
+  "memory": {
+    "title": "What the assistant remembers about you",
+    "empty": "Nothing yet. Facts you mention or ask it to remember show up here.",
+    "forget": "Forget",
+    "forget_all": "Forget everything"
+  }
+}

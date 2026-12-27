@@ -1,0 +1,89 @@
+{
+  "health": {
+    "buffer_share": "{percent} of {limit}",
+    "buffer_peak": "Buffer peak (1 h)",
+    "title": "Health",
+    "status_critical": "Critical",
+    "status_healthy": "Healthy",
+    "reason_buffer": "The disk fell behind, the buffer was over half full in the last hour.",
+    "healthy_hint": "The disk keeps up with the recording.",
+    "reason_lost": "The disk was too slow, recording was lost in the last hour.",
+    "reason_lost_high": "The disk was too slow, the higher quality was lost in the last hour. The timeline stayed complete.",
+    "reason_slow": "Recordings waited over a minute for the disk in the last hour.",
+    "status_warning": "Warning",
+    "longest_wait": "Longest wait (1 h)",
+    "lost_high_only": "{duration}, higher quality only",
+    "lost_nothing": "Nothing",
+    "lost_week": "Lost (7 days)",
+    "warn_above": "Warning above {limit}",
+    "write_rate": "Write rate (1 h)",
+    "lost_week_hint": "Lost in the last 7 days: {duration}"
+  },
+  "storage": {
+    "cameras_title": "Camera storage",
+    "free": "Free",
+    "other": "Other",
+    "days": "Days",
+    "limits": "Limits",
+    "rate": "Rate",
+    "disk_critical": "Critical: disk space is running out. Recording is paused to prevent data loss.",
+    "small_disk_hint": "The storage is small. Old recordings are replaced often to keep space free.",
+    "disk_warning": "Warning: Disk space is below 8%. Old recordings are deleted automatically only with retention mode \"Overwrite\" and no storage limit set. Otherwise recording pauses when space runs out.",
+    "free_of": "free of {total} · {percent}",
+    "limits_global": "Global",
+    "mode_off": "off",
+    "usage": "NVR usage",
+    "quota": "Quota",
+    "removed_camera": "Removed camera",
+    "retention": "Retention",
+    "space": "Space",
+    "not_available": "Not available",
+    "overview": "Storage overview",
+    "unreachable": "Recording is paused, the storage path can't be reached. Connect its disk or choose another storage path.",
+    "unlimited": "Unlimited"
+  },
+  "delete": {
+    "confirm": "Delete all recordings of {name}? This cannot be undone.",
+    "confirm_removed": "Delete all recordings of this removed camera? This cannot be undone.",
+    "events": "Delete events too",
+    "events_hint": "All events of this camera up to now, favorites included. Otherwise they stay without footage.",
+    "still_recording": "Turn off recording for this camera first",
+    "running": "Deleting recordings"
+  },
+  "forecast": {
+    "lasts": "Space lasts for",
+    "needed": "Needed for the retention",
+    "per_day": "Recorded per day",
+    "less_than_day": "Less than a day"
+  },
+  "status": {
+    "idle": "Idle",
+    "no_slot": "No recording slot",
+    "off": "Off",
+    "paused": "Paused",
+    "recording": "Recording",
+    "stopped": "Stopped"
+  },
+  "settings": {
+    "sign_in_hint": "Not signed in to camera.ui Cloud. Tap the gray cloud button below to sign in and connect this NVR to your account.",
+    "license_hint": "Your camera.ui plan, the recording slots it includes and which cameras use one right now.",
+    "storage_hint": "Where recordings are stored, how much space they may use and how long they are kept. When space runs low, the retention mode decides between overwriting and pausing.",
+    "faces_hint": "Face recognition for known people. The threshold sets how strict a match is, the limits set how many training pictures and unknown people are kept.",
+    "genai_hint": "The AI provider that writes event descriptions. Works with cloud providers or a local model, and the connection can be tested right here.",
+    "moments_hint": "AI-written descriptions for the moments of an event, sent instead of the plain detection push. The delay sets how long an event stays calm before the summary goes out.",
+    "episodes_hint": "Combines related sightings from several cameras into one episode, told by the AI provider or with a plain title. The timing settings decide when an episode ends."
+  },
+  "license": {
+    "title": "License & cloud",
+    "description": "Connect this NVR to camera.ui Cloud for license and cloud features.",
+    "disconnected": "Not connected",
+    "manage_plan": "Manage plan",
+    "slots": "Recording slots",
+    "slots_hint": "More cameras have recording on than your plan has slots. The cameras at the top record, the others wait for a free slot.",
+    "slot_used": "Has a slot",
+    "slot_waiting": "Waiting for a slot",
+    "move_top": "Move to top",
+    "move_up": "Move up",
+    "move_down": "Move down"
+  }
+}

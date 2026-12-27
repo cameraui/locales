@@ -1,0 +1,110 @@
+{
+  "attempt": {
+    "title": "Connection details",
+    "server_view": "What the server sees",
+    "not_connected": "Not connected",
+    "last_attempt": "Last attempt",
+    "empty": "No connection attempt recorded yet.",
+    "scope_lan": "Local",
+    "scope_wan": "Internet",
+    "state_connected": "Connected",
+    "state_failed": "Failed",
+    "state_pending": "Running",
+    "state_none": "None",
+    "outcome_connected": "connected",
+    "outcome_reachable": "reachable, not used",
+    "outcome_timeout": "no answer in time",
+    "outcome_superseded": "stopped, another one was faster",
+    "outcome_pending": "running",
+    "outcome_failed": "failed",
+    "copy": "Copy details",
+    "copied": "Details copied",
+    "copy_failed": "Could not copy the details"
+  },
+  "switch": {
+    "manage": "Manage instances",
+    "switching": "Switching to {name}…",
+    "go_back": "Go back",
+    "unreachable": "Cannot reach {name} from this device",
+    "not_allowed": "{name} does not allow this page yet. Add {origin} there under Allowed websites.",
+    "timed_out": "Switching to {name} timed out",
+    "unencrypted_title": "Switch without encryption?",
+    "unencrypted_description": "The connection to {name} is not encrypted, others in the same network could read along. Only continue in a network you trust."
+  },
+  "connection": {
+    "reconnecting": "Reconnecting…",
+    "syncing": "Syncing…",
+    "restarting": "Restarting…",
+    "connecting": "Connecting to your home server…",
+    "connecting_to": "Connecting to {name}…",
+    "connected_lan": "Connected via local network",
+    "connected_wan": "Connected via internet",
+    "unreachable": "Cannot reach your home server",
+    "pick_server": "Pick another server",
+    "changing_address": "Away from home this server runs over a Quick Tunnel, whose address changes on every restart. A tunnel with a token or your own domain keeps it.",
+    "not_connected": "Not connected. Nothing was sent."
+  },
+  "trouble": {
+    "home_only": "This server opens at home or over VPN only. Set up remote access under Settings → Remote access.",
+    "server_offline": "camera.ui Cloud can't find your server right now. Check that it's running."
+  },
+  "version": {
+    "title": "Update recommended",
+    "server": "This app needs camera.ui {required} or newer, the server runs {found}.",
+    "nvr": "This app needs NVR plugin {required} or newer, the server has {found}.",
+    "hint": "Some features may not work until then.",
+    "dismiss": "Got it"
+  },
+  "two_factor": {
+    "title": "Two-factor authentication",
+    "code_hint": "The account on \"{name}\" is protected with two-factor authentication. Enter the 6-digit code from your authenticator app.",
+    "completed": "Connected to {name}",
+    "failed": "Two-factor verification failed",
+    "pending": "Two-factor confirmation pending",
+    "enter_code": "Enter code"
+  },
+  "edit": {
+    "title": "Edit instance",
+    "url_placeholder": "https://example.com:8443",
+    "credentials_unchanged": "Unchanged",
+    "credentials_required": "Enter a username and password"
+  },
+  "message": {
+    "added": "Instance added",
+    "updated": "Instance updated",
+    "removed": "Instance removed"
+  },
+  "delete": {
+    "confirm": "Remove this instance?",
+    "selected": "Remove selected",
+    "selected_confirm": {
+      "one": "Remove {count} selected instance?",
+      "other": "Remove {count} selected instances?"
+    }
+  },
+  "page": {
+    "title": "Instances",
+    "add": "Add instance",
+    "select": "Select instances",
+    "search": "Search instances…",
+    "empty": "No other servers yet",
+    "empty_hint": "Add another camera.ui server to switch to it without signing in again."
+  },
+  "card": {
+    "active": "Active",
+    "blocked": "Blocked",
+    "offline": "Server is offline or unreachable.",
+    "loading": "Loading…",
+    "credentials_missing": "Add a username and password to see the status."
+  },
+  "certificate": {
+    "untrusted": "Certificate not trusted. If this is your server, enter its login again under Edit.",
+    "new_title": "Trust this certificate?",
+    "new_description": "camera.ui does not know the certificate of this server yet. Compare the fingerprint with the one the other server shows under Instances, then continue.\n\n`{fingerprint}`",
+    "changed_title": "Certificate changed",
+    "changed_description": "This server now shows a different certificate. Only continue if you set up a new one there yourself.\n\nBefore: `{previous}`\n\nNow: `{fingerprint}`",
+    "trust": "Trust and connect",
+    "own_fingerprint": "Fingerprint of this server",
+    "own_fingerprint_hint": "Another server asks you to compare this value when you add this one."
+  }
+}

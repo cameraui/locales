@@ -1,0 +1,93 @@
+{
+  "direct": {
+    "no_address": "Getrennt",
+    "through_cloudflare_hint": "Gibt diesem Server eine öffentliche Adresse über Cloudflare.",
+    "own_domain_hint": "Verwende deine eigene Domain, die per DNS oder Reverse-Proxy auf den HTTPS-Port dieses Servers zeigt.",
+    "through_cloudflare": "Cloudflare",
+    "own_domain": "Eigene Domain",
+    "title": "Direkte Verbindung",
+    "description": "Eine eigene öffentliche Adresse für diesen Server, über einen Cloudflare-Tunnel oder deine eigene Domain. Mit eingeschaltetem Cloud-Zugriff bleibt sie auch an.",
+    "enabled_hint": "Gibt diesem Server eine öffentliche Adresse, damit er von außerhalb deines Netzwerks erreichbar ist.",
+    "kept_on": "Bleibt an, solange der Cloud-Zugriff eingeschaltet ist.",
+    "own_address_unreachable": "Deine eigene Adresse ist nicht erreichbar. Prüfe sie, bis dahin läuft die Verbindung über Cloudflare.",
+    "external_url": "Externe URL",
+    "external_url_hint": "Die öffentliche Adresse, unter der dieser Server gerade erreichbar ist.",
+    "method": "Verbindungsmethode"
+  },
+  "cloud": {
+    "unregister_confirm": "Diesen Server bei der camera.ui Cloud deregistrieren?",
+    "enable_confirm": "Cloud-Zugriff einschalten? Deine Apps finden diesen Server dann von überall. Ohne eigene Adresse läuft die Verbindung über Cloudflare.",
+    "enable_after_pairing_confirm": "Der Cloud-Zugriff ist noch aus. Einschalten, damit deine Apps diesen Server auch unterwegs finden? Ohne eigene Adresse läuft die Verbindung über Cloudflare.",
+    "disable_remote_confirm": "Cloud-Zugriff ausschalten? Du bist gerade darüber verbunden, deine Sitzung endet also und du kommst zur Cloud-Anmeldung.",
+    "disable_local_confirm": "Cloud-Zugriff ausschalten? Remote-Sitzungen, die mit der camera.ui Cloud angemeldet sind, enden. Lokale Verbindungen bleiben.",
+    "register_server": "Server registrieren",
+    "unregister": "Deregistrieren",
+    "unregister_server": "Server deregistrieren",
+    "enabled_hint": "Schaltet den Cloud-Zugriff für diesen Server ein.",
+    "server_registered": "Server registriert",
+    "server_unregistered": "Server deregistriert",
+    "server_name_saved": "Servername gespeichert",
+    "title": "Cloud",
+    "description": "Registriere diesen Server mit deinem camera.ui-Konto und erreiche ihn von überall, ohne Einrichtung am Router. Die Apps nutzen das unterwegs.",
+    "registration_hint": "Ob dieser Server bei der camera.ui Cloud für den Fernzugriff registriert ist.",
+    "server_name_hint": "Ein eigener Name für diesen Server, der im Cloud-Dashboard steht.",
+    "tunnel": "Tunnel",
+    "tunnel_hint": "Ob dieser Server mit der camera.ui Cloud verbunden ist. Deine Apps brauchen das, um ihn unterwegs zu finden.",
+    "tunnel_connected": "Verbunden",
+    "tunnel_disconnected": "Getrennt",
+    "not_registered": "Nicht registriert",
+    "reconnect_needed": "Neu-Authentifizierung nötig",
+    "registered": "Registriert"
+  },
+  "cloudflare": {
+    "connect": "Cloudflare verbinden",
+    "quick_hint": "Ein temporärer Tunnel ohne Cloudflare-Konto.",
+    "token_hint": "Eigene Domain mit einem Tunnel-Token aus dem Cloudflare-Dashboard.",
+    "managed_hint": "Eigene Domain, verbunden über die Anmeldung bei Cloudflare. Tunnel und DNS-Eintrag werden automatisch eingerichtet.",
+    "quick_viewers_hint": "Ab etwa vier gleichzeitigen Zuschauern von unterwegs läuft ein Named Tunnel stabiler.",
+    "hostname_hint": "Die Domain muss in deinem Cloudflare-Konto bereits als Zone eingerichtet sein.",
+    "tunnel_token_hint": "Aus dem Cloudflare-Dashboard.",
+    "tunnel_id_hint": "ID des Tunnels, der gerade aktiv ist.",
+    "tunnel_token_stored_hint": "Ein Token ist gespeichert. Leer lassen, um ihn zu behalten, oder einen neuen eingeben.",
+    "authorize_hint": "Öffne die URL unten im Browser und autorisiere die Zone für \"{hostname}\".",
+    "creating_tunnel": "Tunnel wird erstellt…",
+    "setting_dns": "DNS-Eintrag für {hostname} wird angelegt…",
+    "url": "Cloudflare-URL",
+    "variant": "Cloudflare-Variante",
+    "quick": "Quick Tunnel",
+    "token": "Named Tunnel (Token)",
+    "managed": "Named Tunnel (OAuth)",
+    "tunnel_id": "Tunnel-ID",
+    "tunnel_token": "Tunnel-Token",
+    "waiting_for_authorization": "Warte auf Autorisierung…",
+    "protocol_hint": "Wie sich der Tunnel mit Cloudflare verbindet.",
+    "protocol_auto": "Automatisch"
+  },
+  "network": {
+    "server_addresses_hint": "Welche IP-Adressen dieses Servers Apps benutzen dürfen und wo Kamera-Streams angeboten werden. Leer bedeutet alle. Eine hier fehlende VPN-Adresse verhindert Streaming über dieses VPN.",
+    "local_address_hint": "Ein Name, den dein Netzwerk auflöst, etwa hinter einem Reverse-Proxy. Apps bevorzugen ihn gegenüber der reinen IP, sobald er antwortet. Er braucht ein passendes Zertifikat und muss WebSocket-Verbindungen durchlassen. Kamera-Streams laufen weiter über die Adressen oben.",
+    "server_addresses": "Server-Adressen",
+    "local_address": "Lokale Adresse",
+    "title": "Netzwerk",
+    "description": "Wie Apps und Browser diesen Server im Netzwerk erreichen. Die Adressen bestimmen auch, wo Kamera-Streams angeboten werden, die lokale Adresse nur, womit die Apps sprechen."
+  },
+  "pairing": {
+    "expired": "Pairing-Code abgelaufen, versuche es noch einmal",
+    "denied": "Koppeln wurde abgelehnt",
+    "instructions": "Scanne den QR-Code oder öffne die Pairing-URL unten im Browser und melde dich bei deinem camera.ui-Konto an.",
+    "code": "Pairing-Code",
+    "code_hint": "Begrenzt gültig. Der QR-Code und die Pairing-URL enthalten ihn schon.",
+    "url": "Pairing-URL",
+    "waiting": "Warte auf Bestätigung… ({remaining})"
+  },
+  "connection": {
+    "test_succeeded": "Verbindungstest erfolgreich",
+    "test_failed": "Verbindungstest fehlgeschlagen: {message}",
+    "title": "Verbindungsstatus"
+  },
+  "connection_type": {
+    "local": "Lokal",
+    "lan": "Lokales Netzwerk",
+    "external": "Remote"
+  }
+}

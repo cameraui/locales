@@ -1,0 +1,170 @@
+{
+  "history": {
+    "last_day": "Last 24 hours",
+    "since": "Since {time}",
+    "span": "{from} to {to}",
+    "empty": "No history yet",
+    "minimum": "Min {value}",
+    "maximum": "Max {value}",
+    "now": "Now",
+    "just_now": "Just now",
+    "last_time": "Last {ago}",
+    "recent": "Recent",
+    "nothing_yet": "Nothing yet",
+    "range_day": "24 h",
+    "range_week": "7 days",
+    "range_all": "All",
+    "chart": "Chart",
+    "list": "List"
+  },
+  "edit": {
+    "name": "Sensor name",
+    "native_id": "ID",
+    "control": "Control",
+    "control_offline": "Sensor is not connected."
+  },
+  "virtual": {
+    "created": "Virtual sensor created",
+    "name_placeholder": "e.g. Front door",
+    "capabilities": "Capabilities",
+    "capabilities_none": "None",
+    "capabilities_hint": "What the sensor offers in camera.ui, HomeKit and Home Assistant.",
+    "inputs": "Input names",
+    "inputs_hint": "Press Enter after each name. HomeKit and Home Assistant offer the same inputs.",
+    "kind": "Kind",
+    "kind_none": "Not set",
+    "kind_hint": "camera.ui, HomeKit and Home Assistant show the sensor as this.",
+    "owner": "Virtual",
+    "create": "Create virtual sensor"
+  },
+  "page": {
+    "search": "Search sensors",
+    "all_types": "All types",
+    "empty": "No sensors yet",
+    "empty_hint": "Create a virtual sensor or install a sensor plugin.",
+    "no_matches": "No sensors match the search or the active filter.",
+    "select": "Select sensors",
+    "selected_failed": {
+      "one": "{count} sensor failed",
+      "other": "{count} sensors failed"
+    },
+    "show_hidden": {
+      "one": "Show {count} hidden sensor",
+      "other": "Show {count} hidden sensors"
+    },
+    "hide_hidden": "Hide hidden sensors",
+    "hide_selected": "Hide selected",
+    "selected_hidden": {
+      "one": "{count} sensor hidden",
+      "other": "{count} sensors hidden"
+    },
+    "settings": "Sensor settings",
+    "hide_camera_sensors": "Hide camera sensors",
+    "hide_camera_sensors_hint": "Keep sensors that a plugin registered on a camera out of the list.",
+    "only_enabled_camera_sensors": "Show only enabled camera sensors",
+    "only_enabled_camera_sensors_hint": "Hide camera sensors their camera does not use.",
+    "show_sensors": "Show sensors",
+    "hide_sensors": "Hide sensors"
+  },
+  "adopt": {
+    "empty": "No sensors adopted yet",
+    "adopted_title": "Adopted sensors",
+    "discovered_title": "Discovered",
+    "discovered": "Discovered",
+    "scanning": "Scanning…",
+    "scanning_hint": "Looking for sensors through your plugins. This may take a moment.",
+    "discovered_empty": "No sensors discovered yet",
+    "rescan": "Rescan",
+    "title": "Add sensor",
+    "source": "From {plugin}",
+    "device_source": {
+      "one": "{count} sensor from {plugin}",
+      "other": "{count} sensors from {plugin}"
+    },
+    "room_area": "In {plugin}: {area}",
+    "added": "\"{name}\" added",
+    "add_selected": "Add selected",
+    "add_selected_confirm": {
+      "one": "Add {count} sensor? It appears in the sensor list and can be assigned to cameras.",
+      "other": "Add {count} sensors? They appear in the sensor list and can be assigned to cameras."
+    },
+    "selected_added": {
+      "one": "{count} sensor added",
+      "other": "{count} sensors added"
+    },
+    "device_title": "Add device"
+  },
+  "state": {
+    "connected": "Connected",
+    "disconnected": "Not connected",
+    "unavailable": "Unavailable",
+    "removed": "Removed in {plugin}"
+  },
+  "delete": {
+    "selected_confirm": {
+      "one": "Delete {count} sensor? Connected camera sensors are skipped.",
+      "other": "Delete {count} sensors? Connected camera sensors are skipped."
+    },
+    "selected_deleted": {
+      "one": "{count} sensor deleted",
+      "other": "{count} sensors deleted"
+    },
+    "sensor": "Delete sensor",
+    "connected_camera_sensor": "Camera sensors cannot be deleted while connected.",
+    "sensor_confirm": "The sensor and its assignments are removed. If the plugin still offers it, it shows up as discovered again.",
+    "device": "Delete device",
+    "these_sensors": "Delete these sensors",
+    "device_confirm": "The device and its sensors are removed: {names}. If the plugin still offers them, they show up as discovered again.",
+    "virtual_sensor_confirm": "The sensor and its assignments are removed.",
+    "virtual_device_confirm": "The device and its sensors are removed: {names}."
+  },
+  "assign": {
+    "unassigned": "Not assigned to a camera",
+    "assigned_only": "Only assigned to {cameras}",
+    "partly_assigned": "Not all of its sensors are assigned to these cameras",
+    "cameras": "Assigned cameras",
+    "cameras_placeholder": "Select cameras",
+    "cameras_hint": "The sensor shows up on these cameras and can trigger their detection.",
+    "cameras_locked_hint": "Registered on this camera by its plugin. The assignment cannot be changed.",
+    "room_hint": "Where the sensor is. Placing it on the floor plan sets the room too.",
+    "room_locked_hint": "A camera sensor is always in the room of its camera.",
+    "device_room_hint": "Applies to all its sensors.",
+    "camera_count": {
+      "one": "{count} camera",
+      "other": "{count} cameras"
+    }
+  },
+  "expose": {
+    "hidden": "Hidden from HomeKit, Home Assistant and MQTT",
+    "partly_hidden": "Some of its sensors are hidden from HomeKit, Home Assistant and MQTT",
+    "sensor": "Expose sensor",
+    "sensor_hint": "Show in HomeKit, Home Assistant and MQTT.",
+    "device": "Expose sensors",
+    "device_hint": "Show all sensors of this device in HomeKit, Home Assistant and MQTT."
+  },
+  "notification": {
+    "hint": "Each account turns this sensor on or off in its notification settings. For conditions like only at night, use an automation.",
+    "settings": "Notification settings",
+    "create_automation": "Create automation"
+  },
+  "device": {
+    "sensor_count": {
+      "one": "{count} sensor",
+      "other": "{count} sensors"
+    },
+    "partial_state": "{state}: {affected} of {total}",
+    "main_sensor": "Main sensor",
+    "short_name_hint": "Shown after the device name.",
+    "name": "Device name",
+    "name_hint": "Its sensors show this name in front of their own.",
+    "firmware": "Firmware",
+    "none": "No device",
+    "new": "New device",
+    "hint": "The sensors of a device are one accessory in HomeKit and one device in Home Assistant.",
+    "group_selected": "Group into a device",
+    "selected_moved": {
+      "one": "{count} sensor moved",
+      "other": "{count} sensors moved"
+    }
+  }
+}

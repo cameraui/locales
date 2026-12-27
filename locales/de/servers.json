@@ -1,0 +1,110 @@
+{
+  "attempt": {
+    "title": "Verbindungsdetails",
+    "server_view": "Was der Server sieht",
+    "not_connected": "Nicht verbunden",
+    "last_attempt": "Letzter Versuch",
+    "empty": "Noch kein Verbindungsversuch aufgezeichnet.",
+    "scope_lan": "Lokal",
+    "scope_wan": "Internet",
+    "state_connected": "Verbunden",
+    "state_failed": "Fehlgeschlagen",
+    "state_pending": "Läuft",
+    "state_none": "Keiner",
+    "outcome_connected": "verbunden",
+    "outcome_reachable": "erreichbar, nicht genutzt",
+    "outcome_timeout": "keine rechtzeitige Antwort",
+    "outcome_superseded": "abgebrochen, ein anderer war schneller",
+    "outcome_pending": "läuft",
+    "outcome_failed": "fehlgeschlagen",
+    "copy": "Details kopieren",
+    "copied": "Details kopiert",
+    "copy_failed": "Details konnten nicht kopiert werden"
+  },
+  "switch": {
+    "manage": "Instanzen verwalten",
+    "switching": "Wechsle zu {name}…",
+    "go_back": "Zurück",
+    "unreachable": "{name} ist von diesem Gerät aus nicht erreichbar",
+    "not_allowed": "{name} lässt diese Seite noch nicht zu. Trag dort {origin} unter Erlaubte Websites ein.",
+    "timed_out": "Wechsel zu {name} hat zu lange gedauert",
+    "unencrypted_title": "Unverschlüsselt wechseln?",
+    "unencrypted_description": "Die Verbindung zu {name} ist nicht verschlüsselt, andere im selben Netzwerk könnten mitlesen. Mach nur in einem Netzwerk weiter, dem du vertraust."
+  },
+  "connection": {
+    "reconnecting": "Verbinde erneut…",
+    "syncing": "Synchronisiere…",
+    "restarting": "Starte neu…",
+    "connecting": "Verbinde mit deinem Server…",
+    "connecting_to": "Verbinde mit {name}…",
+    "connected_lan": "Verbunden über lokales Netzwerk",
+    "connected_wan": "Verbunden über Internet",
+    "unreachable": "Server nicht erreichbar",
+    "pick_server": "Anderen Server wählen",
+    "changing_address": "Unterwegs läuft dieser Server über einen Quick Tunnel, dessen Adresse sich bei jedem Neustart ändert. Ein Tunnel mit Token oder eine eigene Domain behält sie.",
+    "not_connected": "Nicht verbunden. Es wurde nichts gesendet."
+  },
+  "trouble": {
+    "home_only": "Dieser Server öffnet sich nur zu Hause oder über VPN. Fernzugriff richtest du unter Einstellungen → Fernzugriff ein.",
+    "server_offline": "Die camera.ui Cloud findet deinen Server gerade nicht. Prüf, ob er läuft."
+  },
+  "version": {
+    "title": "Update empfohlen",
+    "server": "Diese App braucht camera.ui {required} oder neuer, auf dem Server läuft {found}.",
+    "nvr": "Diese App braucht das NVR-Plugin {required} oder neuer, der Server hat {found}.",
+    "hint": "Bis dahin funktioniert nicht alles.",
+    "dismiss": "Verstanden"
+  },
+  "two_factor": {
+    "title": "Zwei-Faktor-Authentifizierung",
+    "code_hint": "Das Konto auf \"{name}\" ist mit Zwei-Faktor-Authentifizierung geschützt. Gib den 6-stelligen Code aus deiner Authenticator-App ein.",
+    "completed": "Mit {name} verbunden",
+    "failed": "Zwei-Faktor-Bestätigung fehlgeschlagen",
+    "pending": "Zwei-Faktor-Bestätigung ausstehend",
+    "enter_code": "Code eingeben"
+  },
+  "edit": {
+    "title": "Instanz bearbeiten",
+    "url_placeholder": "https://beispiel.de:8443",
+    "credentials_unchanged": "Unverändert",
+    "credentials_required": "Gib Benutzername und Passwort ein"
+  },
+  "message": {
+    "added": "Instanz hinzugefügt",
+    "updated": "Instanz aktualisiert",
+    "removed": "Instanz entfernt"
+  },
+  "delete": {
+    "confirm": "Instanz entfernen?",
+    "selected": "Auswahl entfernen",
+    "selected_confirm": {
+      "one": "{count} ausgewählte Instanz entfernen?",
+      "other": "{count} ausgewählte Instanzen entfernen?"
+    }
+  },
+  "page": {
+    "title": "Instanzen",
+    "add": "Instanz hinzufügen",
+    "select": "Instanzen auswählen",
+    "search": "Instanzen suchen…",
+    "empty": "Noch keine weiteren Server",
+    "empty_hint": "Füge einen weiteren camera.ui-Server hinzu, um ohne neue Anmeldung zu ihm zu wechseln."
+  },
+  "card": {
+    "active": "Aktiv",
+    "blocked": "Blockiert",
+    "offline": "Server ist offline oder nicht erreichbar.",
+    "loading": "Lädt…",
+    "credentials_missing": "Gib Benutzername und Passwort ein, um den Status zu sehen."
+  },
+  "certificate": {
+    "untrusted": "Dem Zertifikat wird nicht vertraut. Ist das dein Server, gib unter Bearbeiten die Zugangsdaten neu ein.",
+    "new_title": "Diesem Zertifikat vertrauen?",
+    "new_description": "camera.ui kennt das Zertifikat dieses Servers noch nicht. Vergleiche den Fingerabdruck mit dem, den der andere Server unter Instanzen zeigt, und mach dann weiter.\n\n`{fingerprint}`",
+    "changed_title": "Zertifikat geändert",
+    "changed_description": "Dieser Server zeigt jetzt ein anderes Zertifikat. Mach nur weiter, wenn du dort selbst ein neues eingerichtet hast.\n\nVorher: `{previous}`\n\nJetzt: `{fingerprint}`",
+    "trust": "Vertrauen und verbinden",
+    "own_fingerprint": "Fingerabdruck dieses Servers",
+    "own_fingerprint_hint": "Diesen Wert vergleichst du auf einem anderen Server, wenn du diesen dort hinzufügst."
+  }
+}

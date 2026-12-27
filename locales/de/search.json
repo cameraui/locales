@@ -1,0 +1,103 @@
+{
+  "picture": {
+    "detecting": "Objekt wird erkannt",
+    "reading": "Wird gelesen",
+    "no_detector": "Die Objekterkennung dieser Kamera kann kein Bild prüfen",
+    "read_failed": "Das Bild ließ sich nicht auswerten",
+    "find_object": "Objekt suchen",
+    "select_hint": "Person oder Fahrzeug auswählen",
+    "select_in_picture_hint": "Person oder Fahrzeug im Bild auswählen",
+    "no_object_detection": "Keine Objekterkennung",
+    "empty": "Hier ist keine Person und kein Fahrzeug",
+    "unknown_face": "Unbekanntes Gesicht",
+    "no_face": "Kein Gesicht",
+    "nothing_stored": "Nichts gespeichert",
+    "person_unreadable": "Weder Gesicht noch Kleidung dieser Person ließen sich lesen",
+    "vehicle_unreadable": "Zu diesem Fahrzeug ist nichts gespeichert, wonach sich suchen ließe",
+    "title": "Suche per Bild",
+    "unavailable": "Keine Kamera hat eine Objekterkennung, die ein Bild prüfen kann",
+    "drop_hint": "Bild einer Person oder eines Fahrzeugs hier ablegen oder auswählen",
+    "drop_now": "Bild ablegen, um die Person oder das Fahrzeug darin zu suchen"
+  },
+  "similar": {
+    "searching": "Wird gesucht",
+    "more_precise": "Präziser",
+    "broader": "Breiter",
+    "show_all": "Alle in den Aufnahmen zeigen",
+    "failed": "Suche fehlgeschlagen",
+    "face": "Momente mit {name}",
+    "unknown_face": "Momente mit diesem Gesicht",
+    "person": "Ähnliche Personen",
+    "plate": "Momente mit dem Kennzeichen {plate}",
+    "appearance": "Ähnliche Fahrzeuge",
+    "several": {
+      "one": "Treffer für {count} Objekt",
+      "other": "Treffer für {count} Objekte"
+    },
+    "count": {
+      "one": "{count} Treffer",
+      "other": "{count} Treffer"
+    },
+    "best_first": "beste zuerst",
+    "surest_first": "sicherste zuerst",
+    "license_required": "Die Suche braucht eine aktive NVR-Lizenz",
+    "empty": "Keine weiteren Momente gefunden",
+    "empty_hint": "Versuch es mit einem anderen Bild.",
+    "end": "Suche beenden"
+  },
+  "index": {
+    "title": "Suche neu indexieren",
+    "start": "Starten",
+    "description": "Baut den Suchindex für Ereignisse neu auf, deren Embeddings von einem älteren Erkennungsmodell stammen. Bereits aktuelle Ereignisse werden übersprungen.",
+    "up_to_date": "Der Suchindex ist aktuell. Es musste nichts neu indexiert werden.",
+    "running_hint": "Die Ereignisse werden neu indexiert. Die Suche funktioniert währenddessen weiter.",
+    "checking": "Prüfe den Suchindex…",
+    "progress": "{done}/{total} indexiert",
+    "failed": {
+      "one": "{count} fehlgeschlagen",
+      "other": "{count} fehlgeschlagen"
+    },
+    "result": {
+      "one": "{done} von {count} Ereignis neu indexiert.",
+      "other": "{done} von {count} Ereignissen neu indexiert."
+    },
+    "result_failed": {
+      "one": "{done} von {count} Ereignis neu indexiert, {failed} fehlgeschlagen.",
+      "other": "{done} von {count} Ereignissen neu indexiert, {failed} fehlgeschlagen."
+    }
+  },
+  "text": {
+    "title": "Suche",
+    "placeholder": "Gesichter, Kennzeichen, Labels suchen…",
+    "semantic": "KI-Suche",
+    "semantic_placeholder": "Beschreibe, was du suchst…",
+    "assistant_placeholder": "z. B. Personen an der Haustür diese Woche",
+    "assistant_failed": "Der Assistent konnte die Suche nicht lesen",
+    "minimum_match": "Mindest-Übereinstimmung",
+    "grid": "Rastersuche",
+    "grid_clear": "Auswahl aufheben",
+    "semantic_count": {
+      "one": "{count} KI-Treffer",
+      "other": "{count} KI-Treffer"
+    }
+  },
+  "vehicle": {
+    "title": "Fahrzeuge",
+    "hint": "Farbe und Typ werden aus dem Bild gelesen und können falsch sein.",
+    "license_required": "Der Filter nach Farbe oder Fahrzeugtyp braucht eine aktive NVR-Lizenz.",
+    "color_white": "Weiß",
+    "color_gray": "Grau",
+    "color_yellow": "Gelb",
+    "color_red": "Rot",
+    "color_green": "Grün",
+    "color_blue": "Blau",
+    "color_black": "Schwarz",
+    "color": "Farbe",
+    "type_car": "Auto",
+    "type_van": "Transporter",
+    "type_truck": "Lkw",
+    "type_bus": "Bus",
+    "type_motorcycle": "Motorrad",
+    "type_bicycle": "Fahrrad"
+  }
+}

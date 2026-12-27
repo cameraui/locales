@@ -1,0 +1,40 @@
+{
+  "page": {
+    "enjoy": "Viel Spaß!",
+    "finished": "camera.ui ist eingerichtet und bereit.",
+    "finished_plugins": {
+      "one": "Das ausgewählte Plugin wird nach dem Abschluss installiert. Den Stand siehst du unter Plugins.",
+      "other": "Die {count} ausgewählten Plugins werden nach dem Abschluss installiert. Den Stand siehst du unter Plugins."
+    },
+    "restore_backup": "Aus Backup wiederherstellen",
+    "move_server": "Von anderem Server",
+    "new_installation": "Neue Installation",
+    "description": "Die Local-first-Plattform für Kameras und Aufnahmen.",
+    "start": "Start",
+    "start_description": "Starte eine neue Installation, stelle ein Backup wieder her oder übernimm einen anderen camera.ui-Server."
+  },
+  "plugins": {
+    "audio": "Geräusche",
+    "audio_hint": "Erkennt zum Beispiel Bellen, Glasbruch und Rauchmelder.",
+    "cameras": "Welche Kameras hast du?",
+    "cameras_hint": "Mit dem Plugin zur Marke bekommst du Steuerung und Ereignisse der Kamera.",
+    "connect": "Womit willst du camera.ui verbinden?",
+    "detect": "Was soll camera.ui erkennen?",
+    "home_assistant_hint": "Holt Kameras und Sensoren aus Home Assistant.",
+    "homekit_hint": "Zeigt deine Kameras und Sensoren in der Home-App.",
+    "brand_missing": "Deine Marke fehlt? Kameras mit RTSP oder ONVIF und viele weitere wie Tapo, Hikvision oder GoPro fügst du danach unter Kameras hinzu.",
+    "brand_missing_link": "Welche Kameras funktionieren?",
+    "more": "Weitere Plugins",
+    "choose": "Plugins auswählen",
+    "more_hint": "Such dir im Store weitere Plugins aus, auch aus der Community.",
+    "motion": "Bewegung",
+    "motion_hint": "Startet Aufnahmen und Erkennung.",
+    "objects": "Personen, Fahrzeuge, Tiere und Gesichter",
+    "objects_hint": "Mit {plugin}, passend zu deiner Hardware.",
+    "other_brand": "Andere Marke (ONVIF)"
+  },
+  "step": {
+    "finish": "Fertig",
+    "welcome": "Willkommen"
+  }
+}

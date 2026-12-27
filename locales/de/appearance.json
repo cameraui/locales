@@ -1,0 +1,45 @@
+{
+  "navigation": {
+    "bottom_bar_pages_hint": "Von links nach rechts. Das Menü steht immer ganz rechts und listet alle Seiten.",
+    "settings_pages_hint": "Zeigt die Einstellungsseiten als eigene Gruppe in der Seitenleiste.",
+    "collapsible_group_hint": "Diese Gruppe lässt sich in der Seitenleiste einklappen.",
+    "bottom_bar_pages": "Seiten in der Leiste",
+    "settings_pages": "Einstellungsseiten in der Navigation",
+    "title": "Navigation",
+    "description": "Was die Seitenleiste zeigt und welche ihrer Gruppen sich einklappen lassen. Das Layout wird mit deinem Konto gespeichert.",
+    "bottom_bar_description": "Welche Seiten die Leiste unten am Bildschirm zeigt. Das Layout wird mit deinem Konto gespeichert."
+  },
+  "interface": {
+    "start_page_hint": "Die Seite nach dem Anmelden und beim Öffnen von camera.ui.",
+    "settings_page_hint": "Die Standardseite, die beim Öffnen der Einstellungen angezeigt wird.",
+    "table_rows_hint": "Wie viele Zeilen eine Tabelle pro Seite zeigt.",
+    "sidebar_collapsed_hint": "Lässt die Seitenleiste eingeklappt, auch auf größeren Bildschirmen.",
+    "home_page_hint": "Welche Seite die Startseite auf diesem Gerät zuerst zeigt.",
+    "start_page": "Startseite",
+    "settings_page": "Standard-Einstellungsseite",
+    "table_rows": "Tabellenzeilen pro Seite",
+    "sidebar_collapsed": "Seitenleiste eingeklappt lassen",
+    "home_page": "Startseite öffnet mit",
+    "title": "Oberfläche",
+    "description": "Startseiten, Tabellengröße und Seitenleiste von camera.ui auf diesem Gerät. Andere Geräte behalten ihre eigene Wahl."
+  },
+  "theme": {
+    "system_hint": "Folgt dem hellen oder dunklen Modus deines Geräts.",
+    "system": "Systemeinstellung",
+    "title": "Design",
+    "description": "Die Farben von camera.ui auf diesem Gerät. Mit der Systemeinstellung folgt es dem hellen oder dunklen Modus deines Geräts.",
+    "light": "Hell",
+    "dark": "Dunkel"
+  },
+  "collapsible_group": {
+    "main": "\"Start\" einklappbar",
+    "manage": "\"Verwalten\" einklappbar",
+    "system": "\"System\" einklappbar",
+    "settings": "\"Einstellungen\" einklappbar"
+  },
+  "language": {
+    "system": "Sprache des Geräts",
+    "title": "Sprache",
+    "description": "Die Sprache der Oberfläche für deinen Benutzer. Benachrichtigungen kommen in der Instanzsprache, sie steht in den Einstellungen unter System."
+  }
+}
