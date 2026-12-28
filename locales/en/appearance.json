@@ -41,5 +41,16 @@
     "system": "Device language",
     "title": "Language",
     "description": "The language of the interface for your user. Notifications arrive in the instance language, which is in the settings under System."
+  },
+  "picture_in_picture": {
+    "title": "Picture-in-Picture",
+    "description": "Keeps the picture running in a small window when you leave the app. Applies to this device only.",
+    "live": "Live view",
+    "live_hint": "Starts when you leave the app while a camera is live.",
+    "recordings_hint": "Starts when you leave the app while a recording is playing.",
+    "privacy_zones": "Cameras with privacy zones",
+    "privacy_zones_hint": "The small window shows the picture without the black areas.",
+    "app_lock": "With the app lock on",
+    "app_lock_hint": "The picture stays visible while the app is locked."
   }
 }

@@ -41,5 +41,16 @@
     "system": "Sprache des Geräts",
     "title": "Sprache",
     "description": "Die Sprache der Oberfläche für deinen Benutzer. Benachrichtigungen kommen in der Instanzsprache, sie steht in den Einstellungen unter System."
+  },
+  "picture_in_picture": {
+    "title": "Bild-in-Bild",
+    "description": "Lässt das Bild in einem kleinen Fenster weiterlaufen, wenn du die App verlässt. Gilt nur für dieses Gerät.",
+    "live": "Livebild",
+    "live_hint": "Startet, wenn du die App verlässt, während eine Kamera live läuft.",
+    "recordings_hint": "Startet, wenn du die App verlässt, während eine Aufnahme läuft.",
+    "privacy_zones": "Kameras mit Privatzonen",
+    "privacy_zones_hint": "Das kleine Fenster zeigt das Bild ohne die schwarzen Flächen.",
+    "app_lock": "Auch mit App-Sperre",
+    "app_lock_hint": "Das Bild bleibt sichtbar, während die App gesperrt ist."
   }
 }

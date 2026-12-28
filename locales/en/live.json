@@ -37,6 +37,7 @@
     "expand": "Expand",
     "fast_forward": "Fast forward 30 s",
     "hide_pip": "Hide Picture-in-Picture",
+    "in_pip": "Playing in Picture-in-Picture",
     "layers": "Layers",
     "rewind": "Rewind 30 s",
     "refresh_snapshot": "Refresh snapshot",
