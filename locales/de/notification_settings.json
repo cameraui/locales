@@ -10,6 +10,18 @@
     "mute_buttons": "Stumm-Knöpfe",
     "mute_buttons_hint": "Pushes dieses Servers zeigen Knöpfe, um die Kamera oder alle Kameras eine Stunde stummzuschalten."
   },
+  "push_view": {
+    "title": "Push auf diesem Gerät",
+    "description": "Was ein Push hier zeigt. Gilt nur für dieses Gerät.",
+    "sensors": "Sensoren im geöffneten Push",
+    "sensors_hint": "Sensoren, die du direkt im Push schaltest. Jede Kamera hat dafür ihre eigene Auswahl in den Einstellungen."
+  },
+  "push_sensors": {
+    "always": "Immer bedienbar",
+    "locked": "Nur bei Live bedienbar",
+    "live": "Nur bei Live zeigen",
+    "off": "Aus"
+  },
   "this_device": {
     "blocked_by_system": "Dein Gerät blockiert Benachrichtigungen von camera.ui.",
     "open_permissions": "Berechtigungen öffnen",

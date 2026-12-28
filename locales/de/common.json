@@ -90,6 +90,7 @@
     "install": "Installieren",
     "logout": "Abmelden",
     "manage": "Verwalten",
+    "move": "{name} verschieben",
     "next": "Weiter",
     "reconnect": "Neu verbinden",
     "reload": "Neu laden",

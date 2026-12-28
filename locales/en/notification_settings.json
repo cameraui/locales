@@ -10,6 +10,18 @@
     "mute_buttons": "Mute buttons",
     "mute_buttons_hint": "Pushes from this server show buttons to mute the camera or all cameras for an hour."
   },
+  "push_view": {
+    "title": "Push on this device",
+    "description": "What a push shows here. Applies to this device only.",
+    "sensors": "Sensors in the opened push",
+    "sensors_hint": "Sensors you switch right in the push. Each camera has its own selection in its settings."
+  },
+  "push_sensors": {
+    "always": "Always usable",
+    "locked": "Usable only in live view",
+    "live": "Shown only in live view",
+    "off": "Off"
+  },
   "this_device": {
     "blocked_by_system": "Your device blocks notifications from camera.ui.",
     "open_permissions": "Open permissions",

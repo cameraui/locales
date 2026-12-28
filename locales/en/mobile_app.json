@@ -1,12 +1,28 @@
 {
   "notification": {
-    "mute_camera": "Mute this camera for 1 hour",
-    "mute_all": "Mute all cameras for 1 hour",
+    "mute_camera": "Mute camera for 1 hr",
+    "mute_all": "Mute all for 1 hr",
     "critical_channel": "Critical alerts",
     "default_channel": "Notifications",
     "intercom_title": "camera.ui intercom",
     "intercom_active": "Two-way audio is active",
     "intercom_stop": "Stop"
+  },
+  "push": {
+    "clip": "Clip",
+    "picture": "Picture",
+    "live": "Live",
+    "live_view": "Live view",
+    "talk": "Talk",
+    "sound": "Sound",
+    "position": "Position",
+    "play": "Play",
+    "pause": "Pause",
+    "next_camera": "Next camera",
+    "not_reachable": "Not reachable",
+    "failed": "Didn't work",
+    "server_unreachable": "Server not reachable",
+    "open_app": "Open the app once"
   },
   "permission": {
     "camera": "camera.ui opens the camera when you take a photo to upload, such as a face to recognize, a profile picture or a picture to search for.",

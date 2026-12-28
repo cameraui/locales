@@ -90,6 +90,7 @@
     "install": "Install",
     "logout": "Sign out",
     "manage": "Manage",
+    "move": "Move {name}",
     "next": "Next",
     "reconnect": "Reconnect",
     "reload": "Reload",

@@ -85,7 +85,6 @@
     "all": "All rooms",
     "current": "Room: {name}",
     "hidden": "Hidden",
-    "move": "Move {name}",
     "earlier": "Earlier rooms",
     "more": "More rooms",
     "hide": "Hide {name}",

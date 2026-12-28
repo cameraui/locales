@@ -85,7 +85,6 @@
     "all": "Alle Räume",
     "current": "Raum: {name}",
     "hidden": "Ausgeblendet",
-    "move": "{name} verschieben",
     "earlier": "Vorherige Räume",
     "more": "Weitere Räume",
     "hide": "{name} ausblenden",

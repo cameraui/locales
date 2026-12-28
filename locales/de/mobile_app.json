@@ -1,12 +1,28 @@
 {
   "notification": {
-    "mute_camera": "Diese Kamera 1 Stunde stummschalten",
-    "mute_all": "Alle Kameras 1 Stunde stummschalten",
+    "mute_camera": "Kamera 1 Std. stumm",
+    "mute_all": "Alle 1 Std. stumm",
     "critical_channel": "Kritische Alarme",
     "default_channel": "Benachrichtigungen",
     "intercom_title": "camera.ui Gegensprechen",
     "intercom_active": "Du sprichst über die Kamera",
     "intercom_stop": "Stoppen"
+  },
+  "push": {
+    "clip": "Clip",
+    "picture": "Bild",
+    "live": "Live",
+    "live_view": "Livebild",
+    "talk": "Sprechen",
+    "sound": "Ton",
+    "position": "Position",
+    "play": "Abspielen",
+    "pause": "Anhalten",
+    "next_camera": "Nächste Kamera",
+    "not_reachable": "Nicht erreichbar",
+    "failed": "Hat nicht geklappt",
+    "server_unreachable": "Server nicht erreichbar",
+    "open_app": "Öffne einmal die App"
   },
   "permission": {
     "camera": "camera.ui öffnet die Kamera, wenn du ein Foto zum Hochladen aufnimmst, etwa ein Gesicht zum Erkennen, ein Profilbild oder ein Bild für die Suche.",
