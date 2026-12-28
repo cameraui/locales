@@ -42,6 +42,9 @@
       "one": "Ereignis gelöscht",
       "other": "{count} Ereignisse gelöscht"
     },
+    "episode": "Episode löschen",
+    "episode_confirm": "Diese Episode und ihre Ereignisse löschen? Das Video bleibt bis zur normalen Bereinigung auf der Platte.",
+    "episode_deleted": "Episode gelöscht",
     "recording": "Aufnahme löschen",
     "recording_confirm": "Dieses Ereignis und sein Video löschen? Gelöscht wird minutenweise, das lässt sich nicht rückgängig machen. Andere Ereignisse in diesen Minuten werden ebenfalls gelöscht.",
     "recording_deleted": "Aufnahme gelöscht",
@@ -116,6 +119,7 @@
   "page": {
     "download_failed": "Download fehlgeschlagen",
     "assistant_prompt": "Was ist in der Aufnahme von {camera} am {time} passiert? Ereignis-ID {id}. Zeig mir das Bild und sag mir, was du siehst.",
+    "assistant_prompt_episode": "Was ist in der Episode vom {time} passiert? Episoden-ID {id}. Erzähl mir der Reihe nach, was passiert ist, und zeig mir die Bilder.",
     "second_angle": "Zweiter Winkel",
     "story": "Story",
     "no_preview": "Keine Vorschau",

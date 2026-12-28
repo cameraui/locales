@@ -42,6 +42,9 @@
       "one": "Event deleted",
       "other": "{count} events deleted"
     },
+    "episode": "Delete episode",
+    "episode_confirm": "Delete this episode and its events? Their video stays on disk until the normal cleanup removes it.",
+    "episode_deleted": "Episode deleted",
     "recording": "Delete recording",
     "recording_confirm": "Delete this event and its video? Deletion is per minute and cannot be undone. Other events in these minutes are deleted too.",
     "recording_deleted": "Recording deleted",
@@ -116,6 +119,7 @@
   "page": {
     "download_failed": "Download failed",
     "assistant_prompt": "What happened in the recording of {camera} at {time}? Event id {id}. Show me the picture and tell me what you see.",
+    "assistant_prompt_episode": "What happened in the episode from {time}? Episode id {id}. Tell me what happened in order and show me the pictures.",
     "second_angle": "Second angle",
     "story": "Story",
     "no_preview": "No preview",
