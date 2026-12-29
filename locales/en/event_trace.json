@@ -58,8 +58,8 @@
     "outside_alert_zones": "{labels} · outside alert zones"
   },
   "scope": {
-    "frame": "Frame",
-    "event": "Event"
+    "frame": "This frame",
+    "event": "Whole event"
   },
   "state": {
     "tentative": "tentative",

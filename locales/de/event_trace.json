@@ -58,8 +58,8 @@
     "outside_alert_zones": "{labels} · außerhalb der Alarmzonen"
   },
   "scope": {
-    "frame": "Bild",
-    "event": "Ereignis"
+    "frame": "Dieses Bild",
+    "event": "Ganzes Ereignis"
   },
   "state": {
     "tentative": "vorläufig",
