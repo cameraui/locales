@@ -90,6 +90,8 @@
   "collect": {
     "title": "Sammlung",
     "enabled": "Kandidaten sammeln",
-    "enabled_hint": "Speichert Bilder mit Erkennungen, damit du sie beschriften kannst."
+    "enabled_hint": "Speichert Bilder mit Erkennungen, damit du sie beschriften kannst.",
+    "second_look": "Bilder doppelt prüfen",
+    "second_look_hint": "Durchsucht jedes gespeicherte Bild noch einmal nach übersehenen Objekten. Zum Sparen von Ressourcen ausschalten."
   }
 }

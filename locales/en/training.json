@@ -90,6 +90,8 @@
   "collect": {
     "title": "Collection",
     "enabled": "Collect candidates",
-    "enabled_hint": "Saves pictures with detections so you can label them."
+    "enabled_hint": "Saves pictures with detections so you can label them.",
+    "second_look": "Check pictures twice",
+    "second_look_hint": "Searches each saved picture again for missed objects. Turn it off to save resources."
   }
 }
