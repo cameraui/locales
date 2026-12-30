@@ -73,6 +73,8 @@
     "select": "Automationen auswählen",
     "create": "Automation erstellen",
     "requires_update": "Diese Automation verweist auf eine Kamera, einen Sensor oder eine Automation, die es nicht mehr gibt, und wurde deaktiviert. Bearbeite den Ablauf, um das zu beheben.",
+    "needs_right": "Zum Ändern dieser Automation brauchst du das Recht „{right}“.",
+    "other_account": "Diese Automation fragt den Assistenten als anderer Benutzer. Nur dieser Benutzer oder ein Administrator kann sie ändern.",
     "empty": "Noch keine Automationen",
     "empty_hint": "Leg eine an, um auf Kameras und Sensoren zu reagieren.",
     "not_found_hint": "Sie wurde vielleicht gelöscht.",

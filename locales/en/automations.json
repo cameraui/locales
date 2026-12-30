@@ -73,6 +73,8 @@
     "select": "Select automations",
     "create": "Create automation",
     "requires_update": "This automation references a deleted camera, sensor or automation and was disabled. Edit the flow to fix it.",
+    "needs_right": "To change this automation you need the right \"{right}\".",
+    "other_account": "This automation asks the assistant as another user. Only that user or an administrator can change it.",
     "empty": "No automations yet",
     "empty_hint": "Create one to react to cameras and sensors.",
     "not_found_hint": "It may have been deleted.",
