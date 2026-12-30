@@ -27,7 +27,7 @@
     "permissions": "Berechtigungen",
     "remote_access": "Fernzugriff",
     "terminal": "Terminal",
-    "users": "Benutzer",
+    "users": "Benutzer und Rollen",
     "instances": "Instanzen",
     "workers": "Worker",
     "updates": "Updates",
@@ -45,7 +45,8 @@
     "recordings": "Verwalte Aufnahmen und Speicheroptionen.",
     "remote_access": "Verwalte den Fernzugriff und die Verbindungseinstellungen.",
     "system": "Verwalte das System und behalte Status und Aufgaben im Blick.",
-    "users": "Verwalte Benutzer, Rollen und Sitzungen."
+    "users": "Verwalte Benutzer, Rollen und Sitzungen.",
+    "audit": "Lege fest, wie lange Einträge erhalten bleiben."
   },
   "not_found": {
     "title": "Ups!"

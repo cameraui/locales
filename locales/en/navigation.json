@@ -27,7 +27,7 @@
     "permissions": "Permissions",
     "remote_access": "Remote access",
     "terminal": "Terminal",
-    "users": "Users",
+    "users": "Users and roles",
     "instances": "Instances",
     "workers": "Workers",
     "updates": "Updates",
@@ -45,7 +45,8 @@
     "recordings": "Manage recordings & storage options.",
     "remote_access": "Manage remote access and connection settings.",
     "system": "Manage the system and watch its status and tasks.",
-    "users": "Manage users, roles & sessions."
+    "users": "Manage users, roles & sessions.",
+    "audit": "Set how long entries are kept."
   },
   "not_found": {
     "title": "Oops!"

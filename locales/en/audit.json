@@ -1,0 +1,106 @@
+{
+  "page": {
+    "title": "Audit log",
+    "description": "Who changed what and when, refused attempts and failed sign-ins included.",
+    "empty": "Nothing logged yet",
+    "empty_hint": "Changes, sign-ins and refused attempts show up here.",
+    "no_matches": "No matching entries",
+    "no_matches_hint": "Remove a filter to see more.",
+    "search": "Name, device or address",
+    "show": "Show in the audit log",
+    "settings": "Audit log settings",
+    "open": "Open the audit log",
+    "kept": {
+      "one": "Entries are kept for {count} day.",
+      "other": "Entries are kept for {count} days."
+    }
+  },
+  "filter": {
+    "user": "All users",
+    "camera": "All cameras",
+    "area": "All areas",
+    "result": "All results",
+    "period": "Any time",
+    "account": "Sign-in and account"
+  },
+  "period": {
+    "today": "Today",
+    "week": "Last 7 days",
+    "month": "Last 30 days"
+  },
+  "result": {
+    "done": "Done",
+    "refused": "Refused",
+    "failed": "Failed",
+    "unknown": "Sent"
+  },
+  "via": {
+    "token": "API token",
+    "app": "Connected app",
+    "assistant": "Assistant",
+    "session": "Device"
+  },
+  "field": {
+    "area": "Area",
+    "call": "Call",
+    "fields": "Changed fields",
+    "changes": "Changes",
+    "repeated_label": "Repeated",
+    "cameras": "Cameras",
+    "targets": "Affects",
+    "unknown_user": "Unknown user",
+    "repeated": {
+      "one": "{count} time until {time}",
+      "other": "{count} times until {time}"
+    }
+  },
+  "detail": {
+    "same_user": "Everything by this user",
+    "same_camera": "Everything about this camera"
+  },
+  "retention": {
+    "days": "Keep entries (days)",
+    "hint": "Older entries are deleted.",
+    "saved": "Saved"
+  },
+  "verb": {
+    "viewed": "{area}: viewed",
+    "added": "{area}: added or started",
+    "changed": "{area}: changed",
+    "removed": "{area}: removed"
+  },
+  "action": {
+    "sign_in": "Signed in",
+    "sign_in_failed": "Sign-in failed",
+    "sign_out": "Signed out",
+    "session_ended": "Signed out a device",
+    "password_reset": "Reset a password",
+    "preview_started": "Viewed camera.ui as another user",
+    "token_created": "Created an API token",
+    "user_added": "Added a user",
+    "user_changed": "Changed a user",
+    "user_removed": "Removed a user",
+    "role_added": "Created a role",
+    "role_changed": "Changed a role",
+    "role_removed": "Deleted a role",
+    "camera_added": "Added a camera",
+    "camera_removed": "Removed a camera",
+    "sensor_switched": "Switched a sensor",
+    "share_added": "Shared a camera",
+    "share_removed": "Revoked a share link",
+    "recordings_exported": "Exported recordings",
+    "recordings_deleted": "Deleted recordings or events",
+    "recordings_locked": "Changed or protected recordings",
+    "automation_run": "Started an automation",
+    "plugin_installed": "Installed a plugin",
+    "plugin_removed": "Removed a plugin",
+    "plugin_restarted": "Restarted a plugin",
+    "backup_created": "Created a backup",
+    "backup_restored": "Restored a backup",
+    "backup_downloaded": "Downloaded a backup",
+    "backup_key_loaded": "Loaded the backup key",
+    "server_restarted": "Restarted the server",
+    "updates_installed": "Installed updates",
+    "terminal_opened": "Opened the terminal"
+  }
+}

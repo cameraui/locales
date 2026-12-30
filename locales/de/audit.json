@@ -1,0 +1,106 @@
+{
+  "page": {
+    "title": "Benutzerprotokoll",
+    "description": "Wer wann was geändert hat, auch abgelehnte Versuche und fehlgeschlagene Anmeldungen.",
+    "empty": "Noch nichts protokolliert",
+    "empty_hint": "Änderungen, Anmeldungen und abgelehnte Versuche erscheinen hier.",
+    "no_matches": "Keine passenden Einträge",
+    "no_matches_hint": "Entferne einen Filter, um mehr zu sehen.",
+    "search": "Name, Gerät oder Adresse",
+    "show": "Im Benutzerprotokoll zeigen",
+    "settings": "Einstellungen des Benutzerprotokolls",
+    "open": "Benutzerprotokoll öffnen",
+    "kept": {
+      "one": "Einträge bleiben {count} Tag erhalten.",
+      "other": "Einträge bleiben {count} Tage erhalten."
+    }
+  },
+  "filter": {
+    "user": "Alle Benutzer",
+    "camera": "Alle Kameras",
+    "area": "Alle Bereiche",
+    "result": "Alle Ergebnisse",
+    "period": "Jederzeit",
+    "account": "Anmeldung und Konto"
+  },
+  "period": {
+    "today": "Heute",
+    "week": "Letzte 7 Tage",
+    "month": "Letzte 30 Tage"
+  },
+  "result": {
+    "done": "Erledigt",
+    "refused": "Abgelehnt",
+    "failed": "Fehlgeschlagen",
+    "unknown": "Gesendet"
+  },
+  "via": {
+    "token": "API-Token",
+    "app": "Verbundene App",
+    "assistant": "Assistent",
+    "session": "Gerät"
+  },
+  "field": {
+    "area": "Bereich",
+    "call": "Aufruf",
+    "fields": "Geänderte Felder",
+    "changes": "Änderungen",
+    "repeated_label": "Wiederholt",
+    "cameras": "Kameras",
+    "targets": "Betrifft",
+    "unknown_user": "Unbekannter Benutzer",
+    "repeated": {
+      "one": "{count}-mal bis {time}",
+      "other": "{count}-mal bis {time}"
+    }
+  },
+  "detail": {
+    "same_user": "Alles von diesem Benutzer",
+    "same_camera": "Alles zu dieser Kamera"
+  },
+  "retention": {
+    "days": "Einträge behalten (Tage)",
+    "hint": "Ältere Einträge werden gelöscht.",
+    "saved": "Gespeichert"
+  },
+  "verb": {
+    "viewed": "{area}: angesehen",
+    "added": "{area}: hinzugefügt oder gestartet",
+    "changed": "{area}: geändert",
+    "removed": "{area}: entfernt"
+  },
+  "action": {
+    "sign_in": "Angemeldet",
+    "sign_in_failed": "Anmeldung fehlgeschlagen",
+    "sign_out": "Abgemeldet",
+    "session_ended": "Gerät abgemeldet",
+    "password_reset": "Passwort zurückgesetzt",
+    "preview_started": "Ansicht eines anderen Benutzers geöffnet",
+    "token_created": "API-Token erstellt",
+    "user_added": "Benutzer hinzugefügt",
+    "user_changed": "Benutzer geändert",
+    "user_removed": "Benutzer entfernt",
+    "role_added": "Rolle erstellt",
+    "role_changed": "Rolle geändert",
+    "role_removed": "Rolle gelöscht",
+    "camera_added": "Kamera hinzugefügt",
+    "camera_removed": "Kamera entfernt",
+    "sensor_switched": "Sensor geschaltet",
+    "share_added": "Kamera geteilt",
+    "share_removed": "Share-Link widerrufen",
+    "recordings_exported": "Aufnahmen exportiert",
+    "recordings_deleted": "Aufnahmen oder Ereignisse gelöscht",
+    "recordings_locked": "Aufnahmen geändert oder gesperrt",
+    "automation_run": "Automation gestartet",
+    "plugin_installed": "Plugin installiert",
+    "plugin_removed": "Plugin entfernt",
+    "plugin_restarted": "Plugin neu gestartet",
+    "backup_created": "Backup erstellt",
+    "backup_restored": "Backup wiederhergestellt",
+    "backup_downloaded": "Backup heruntergeladen",
+    "backup_key_loaded": "Backup-Schlüssel abgerufen",
+    "server_restarted": "Server neu gestartet",
+    "updates_installed": "Updates installiert",
+    "terminal_opened": "Terminal geöffnet"
+  }
+}

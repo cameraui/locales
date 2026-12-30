@@ -82,7 +82,13 @@
     "paused": "Stream pausiert",
     "paused_hint": "Klicke auf den Stream, um fortzufahren.",
     "unavailable": "Stream nicht verfügbar",
-    "unavailable_reason": "Stream nicht verfügbar: {reason}"
+    "unavailable_reason": "Stream nicht verfügbar: {reason}",
+    "forbidden": "Kein Zugriff auf Aufnahmen",
+    "forbidden_hint": "Dein Konto darf Aufnahmen dieser Kamera nicht abspielen.",
+    "live_forbidden": "Kein Zugriff auf das Livebild",
+    "live_forbidden_hint": "Dein Konto darf diese Kamera nicht live ansehen.",
+    "nvr_updating": "Das NVR-Plugin wird aktualisiert",
+    "nvr_updating_hint": "Aufnahmen sind wieder da, sobald das Update fertig ist."
   },
   "shortcut": {
     "edit": "Shortcuts bearbeiten",
