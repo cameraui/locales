@@ -10,7 +10,8 @@
     "verify_certificate_hint": "Turn this off only for brokers with a self-signed certificate.",
     "ca_certificate": "CA certificate (PEM)",
     "client_certificate": "Client certificate (PEM)",
-    "client_key": "Client key (PEM)"
+    "client_key": "Client key (PEM)",
+    "keep_key_hint": "Leave empty to keep the stored key."
   },
   "broker": {
     "title": "MQTT broker",

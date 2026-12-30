@@ -56,7 +56,8 @@
   },
   "detail": {
     "same_user": "Alles von diesem Benutzer",
-    "same_camera": "Alles zu dieser Kamera"
+    "same_camera": "Alles zu dieser Kamera",
+    "unread": "Die Einzelheiten dieses Aufrufs ließen sich nicht lesen."
   },
   "retention": {
     "days": "Einträge behalten (Tage)",

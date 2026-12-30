@@ -10,7 +10,8 @@
     "verify_certificate_hint": "Nur bei Brokern mit selbstsigniertem Zertifikat ausschalten.",
     "ca_certificate": "CA-Zertifikat (PEM)",
     "client_certificate": "Client-Zertifikat (PEM)",
-    "client_key": "Client-Schlüssel (PEM)"
+    "client_key": "Client-Schlüssel (PEM)",
+    "keep_key_hint": "Leer lassen, um den gespeicherten Schlüssel zu behalten."
   },
   "broker": {
     "title": "MQTT-Broker",
