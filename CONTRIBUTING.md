@@ -20,7 +20,7 @@ The language shows up in camera.ui with the next release, nothing else has to be
 - **Placeholders stay.** `{camera}` is filled in later. Move it to where your language needs it, but don't translate or remove it.
 - **Plural forms.** Some texts have several forms, `one` and `other` in English. Use the forms your language has, Polish for example needs `one`, `few`, `many` and `other`. The check tells you which ones are missing.
 - **Short.** Many texts are titles or buttons. In `events.json` a title has 32 characters at most, otherwise the phone cuts it off.
-- **Informal.** Where a language knows both, camera.ui talks to people informally: "du" in German, "tu" in French.
+- **Form of address.** Talk to people the way apps in your language usually do: "du" in German, "vous" in French.
 - **Plain.** English labels start with one capital letter and go on in lower case: "Add camera". No "successfully", a message says what happened.
 - **One word for one thing.** Use the same word everywhere for camera, recording, event and plugin. `camera.ui` is a name and always lowercase.
 
