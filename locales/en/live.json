@@ -52,6 +52,7 @@
   "quality_info": {
     "title": "Resolution",
     "codec": "H.265 not supported here, showing: {quality}",
+    "connection": "Slow connection, showing: {quality}",
     "coverage": "Not recorded here: {from}. Showing: {quality}",
     "speed": "To keep this speed, showing: {quality}"
   },

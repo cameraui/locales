@@ -203,7 +203,7 @@
     "aspect_ratio_applied": "Custom ratio ({ratio}:1) applied",
     "aspect_ratio_required": "Enter a ratio like 16:9",
     "streaming_mode_hint": "How the stream gets to this device. Auto picks the best mode.",
-    "streaming_source_hint": "Camera source used for the stream: high, mid, or low resolution.",
+    "streaming_source_hint": "Resolution of the live view. Auto lowers it while the connection is too slow.",
     "playback_source_hint": "Recording quality for playback. Auto plays the best quality that has footage and switches when needed.",
     "player_format_hint": "Fits the picture into a player of this shape with black bars, on the camera page and in recordings.",
     "aspect_ratio": "Aspect ratio",

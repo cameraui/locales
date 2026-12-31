@@ -203,7 +203,7 @@
     "aspect_ratio_applied": "Eigenes Verhältnis ({ratio}:1) angewendet",
     "aspect_ratio_required": "Gib ein Verhältnis wie 16:9 ein",
     "streaming_mode_hint": "Wie der Stream auf dein Gerät kommt. Auto wählt den besten Modus.",
-    "streaming_source_hint": "Kameraquelle für den Stream: hohe, mittlere oder niedrige Auflösung.",
+    "streaming_source_hint": "Auflösung des Livebilds. Auto senkt sie, solange die Verbindung zu langsam ist.",
     "playback_source_hint": "Aufnahmequalität für die Wiedergabe. Auto spielt die beste verfügbare Qualität und wechselt bei Bedarf.",
     "player_format_hint": "Zeigt das Bild mit schwarzen Balken in einem Player dieser Form, auf der Kameraseite und bei Aufnahmen.",
     "aspect_ratio": "Seitenverhältnis",

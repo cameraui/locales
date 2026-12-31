@@ -52,6 +52,7 @@
   "quality_info": {
     "title": "Auflösung",
     "codec": "H.265 wird hier nicht unterstützt, gezeigt wird: {quality}",
+    "connection": "Langsame Verbindung, gezeigt wird: {quality}",
     "coverage": "Hier nicht aufgenommen: {from}. Gezeigt wird: {quality}",
     "speed": "Für diese Geschwindigkeit wird gezeigt: {quality}"
   },
