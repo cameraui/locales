@@ -99,7 +99,8 @@
   "ptz": {
     "title": "PTZ",
     "go_home": "Zurück zur Startposition",
-    "presets": "Positionen"
+    "presets": "Positionen",
+    "following": "Folgt {target}"
   },
   "tile": {
     "activity_like_view": "Wie die Ansicht",

@@ -99,7 +99,8 @@
   "ptz": {
     "title": "PTZ",
     "go_home": "Go to home",
-    "presets": "Presets"
+    "presets": "Presets",
+    "following": "Following {target}"
   },
   "tile": {
     "activity_like_view": "Like the view",
