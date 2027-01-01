@@ -7,8 +7,6 @@
     "local_hint": "Installed from a file, camera.ui does not update it",
     "restart_required": "Restart required to apply the installed version",
     "update_to": "Update to v{version}",
-    "update_queued": "Waiting in queue",
-    "update_running": "Update running, show progress",
     "updating": "Updating {name}",
     "select_version": "Select version",
     "start": "Start",
@@ -23,6 +21,10 @@
       "one": "Uninstall {count} plugin? Its settings are kept.",
       "other": "Uninstall {count} plugins? Their settings are kept."
     }
+  },
+  "reinstall": {
+    "title": "Reinstall",
+    "confirm": "Download the installed version and its dependencies again? Settings and data are kept."
   },
   "compatibility": {
     "engine": "Requires {engine} {required} (installed: {current})",
@@ -166,6 +168,10 @@
     "failed": "Installation failed",
     "queued": "Waiting to install",
     "running": "Installing"
+  },
+  "uninstall_status": {
+    "queued": "Waiting to uninstall",
+    "running": "Uninstalling"
   },
   "update": {
     "all": "Update all ({count})",

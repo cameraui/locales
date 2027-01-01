@@ -7,8 +7,6 @@
     "local_hint": "Aus einer Datei installiert, camera.ui aktualisiert es nicht",
     "restart_required": "Neustart erforderlich, um die installierte Version zu übernehmen",
     "update_to": "Auf v{version} aktualisieren",
-    "update_queued": "Wartet in der Warteschlange",
-    "update_running": "Update läuft, Fortschritt anzeigen",
     "updating": "{name} wird aktualisiert",
     "select_version": "Version auswählen",
     "start": "Starten",
@@ -23,6 +21,10 @@
       "one": "{count} Plugin deinstallieren? Seine Einstellungen bleiben erhalten.",
       "other": "{count} Plugins deinstallieren? Ihre Einstellungen bleiben erhalten."
     }
+  },
+  "reinstall": {
+    "title": "Neu installieren",
+    "confirm": "Die installierte Version samt Abhängigkeiten neu laden? Einstellungen und Daten bleiben erhalten."
   },
   "compatibility": {
     "engine": "Benötigt {engine} {required} (installiert: {current})",
@@ -166,6 +168,10 @@
     "failed": "Installation fehlgeschlagen",
     "queued": "Wartet auf Installation",
     "running": "Wird installiert"
+  },
+  "uninstall_status": {
+    "queued": "Wartet auf Deinstallation",
+    "running": "Wird deinstalliert"
   },
   "update": {
     "all": "Alle aktualisieren ({count})",
