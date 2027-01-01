@@ -235,6 +235,7 @@
     "source_url": "Beginne die URL mit einem unterstützten Protokoll, etwa rtsp://",
     "source_name_taken": "Eine andere Quelle hat schon diesen Namen",
     "source_main_role": "Eine Quelle braucht die Rolle Hohe, Mittlere oder Niedrige Auflösung",
+    "source_main_on": "Eine Quelle mit der Rolle Hohe, Mittlere oder Niedrige Auflösung muss an bleiben",
     "source_one_snapshot": "Nur eine Quelle kann für Snapshots genutzt werden",
     "source_role_once": "Jede Rolle passt nur zu einer Quelle",
     "time_hhmm": "Nutze HH:mm",
