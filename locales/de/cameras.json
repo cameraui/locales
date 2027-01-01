@@ -75,6 +75,7 @@
     "probe_failed": "Quelle konnte nicht geprüft werden, bitte erneut versuchen",
     "managed_hint": "Diese Quelle wird von camera.ui verwaltet und kann nicht bearbeitet werden.",
     "preview": "Vorschau",
+    "pip_automatic": "Automatisch: {name}",
     "pip_none": "Keine"
   },
   "overview": {

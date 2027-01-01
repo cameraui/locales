@@ -75,6 +75,7 @@
     "probe_failed": "Failed to probe the source, please try again",
     "managed_hint": "This source is managed by camera.ui and cannot be edited.",
     "preview": "Preview",
+    "pip_automatic": "Automatic: {name}",
     "pip_none": "None"
   },
   "overview": {
