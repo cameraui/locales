@@ -17,12 +17,14 @@
     "object": "Object zone",
     "privacy": "Privacy zone",
     "alert": "Alert zone",
-    "line": "Line crossing"
+    "line": "Line crossing",
+    "autotrack": "Autotrack zone"
   },
   "kind": {
     "motion": "Motion",
     "object": "Object",
-    "alert": "Alert"
+    "alert": "Alert",
+    "autotrack": "Autotrack"
   },
   "object": {
     "base_labels": "Base",
@@ -42,7 +44,9 @@
     "object": "Objects",
     "alert": "Alerts",
     "privacy": "Privacy",
-    "lines": "Lines"
+    "lines": "Lines",
+    "autotrack": "Autotrack",
+    "autotrack_hint": "Autotrack zones say where the camera starts to follow. It keeps following beyond them. Without one, it follows everywhere. Draw them on the picture of the home position."
   },
   "alert": {
     "labels_hint": "The selected types only notify while they are inside this zone. Select none and every type notifies from here.",
@@ -77,5 +81,8 @@
     "fallback_send": "Send it anyway",
     "fallback_drop": "Send no picture",
     "fallback_hint": "Some camera formats cannot be masked. Either the picture arrives uncovered and you delete it, or there is no picture for that moment."
+  },
+  "autotrack": {
+    "labels_hint": "The camera only follows the selected types from this zone. Select none and it follows every type."
   }
 }

@@ -98,7 +98,7 @@
   },
   "ptz": {
     "title": "PTZ",
-    "go_home": "Zurück zur Startposition",
+    "go_home": "Zur Home-Position",
     "presets": "Positionen",
     "following": "Folgt {target}"
   },

@@ -17,12 +17,14 @@
     "object": "Objektzone",
     "privacy": "Privatzone",
     "alert": "Alarmzone",
-    "line": "Linienüberquerung"
+    "line": "Linienüberquerung",
+    "autotrack": "Autotrack-Zone"
   },
   "kind": {
     "motion": "Bewegung",
     "object": "Objekt",
-    "alert": "Alarm"
+    "alert": "Alarm",
+    "autotrack": "Autotrack"
   },
   "object": {
     "base_labels": "Basis",
@@ -42,7 +44,9 @@
     "object": "Objekte",
     "alert": "Alarme",
     "privacy": "Privat",
-    "lines": "Linien"
+    "lines": "Linien",
+    "autotrack": "Autotrack",
+    "autotrack_hint": "Autotrack-Zonen legen fest, wo die Kamera anfängt zu folgen. Sie folgt auch aus ihnen hinaus. Ohne eine folgt sie überall. Zeichne sie auf das Bild der Home-Position."
   },
   "alert": {
     "labels_hint": "Die gewählten Typen melden nur, solange sie in dieser Zone sind. Wähle keinen, dann meldet hier jeder Typ.",
@@ -77,5 +81,8 @@
     "fallback_send": "Trotzdem senden",
     "fallback_drop": "Kein Bild senden",
     "fallback_hint": "Manche Kameraformate lassen sich nicht maskieren. Entweder kommt das Bild unverdeckt an und du löschst es, oder es gibt für den Moment kein Bild."
+  },
+  "autotrack": {
+    "labels_hint": "Aus dieser Zone folgt die Kamera nur den gewählten Typen. Wähle keinen, dann folgt sie jedem Typ."
   }
 }
