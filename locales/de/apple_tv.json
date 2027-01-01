@@ -48,6 +48,7 @@
   "update": {
     "server_too_old": "{server} läuft mit einer älteren Version, als diese App unterstützt.",
     "or_newer": "{version} oder neuer",
+    "open_anyway": "Trotzdem öffnen",
     "other_server": "Anderer Server",
     "description": "Aktualisiere camera.ui und versuch es noch einmal.",
     "title": "Update nötig"
