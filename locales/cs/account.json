@@ -1,0 +1,139 @@
+{
+  "user": {
+    "new": "Nový uživatel",
+    "edit": "Upravit uživatele",
+    "create": "Vytvořit nového uživatele",
+    "role": "Role",
+    "added": "Uživatel přidán",
+    "signed_out": "Uživatel odhlášen",
+    "removed": {
+      "one": "Uživatel odebrán",
+      "few": "Uživatelé odebráni",
+      "many": "Uživatelé odebráni",
+      "other": "Uživatelé odebráni"
+    },
+    "title": "Registrovaní uživatelé",
+    "description": "Všichni, kdo se mohou přihlásit k tomuto serveru. Jejich role určuje, co uvidí a mohou měnit.",
+    "remove_confirm": "Odebrat {name}? Uživatel {name} bude všude odhlášen a jeho API tokeny přestanou fungovat.",
+    "shared": "Sdílený účet",
+    "shared_hint": "Kdo je přihlášen pod tímto účtem, nemůže měnit účet, jeho zobrazení ani oznámení.",
+    "assistant_limit": "Limit nákladů asistenta",
+    "assistant_limit_hint": "Kolik smí asistent pro tohoto uživatele stát, odhadnuto podle ceníkových cen.",
+    "limit_per_day": "Za den",
+    "limit_per_month": "Za měsíc"
+  },
+  "password": {
+    "change": "Změnit heslo",
+    "current": "Současné heslo",
+    "wrong_current": "Současné heslo je nesprávné",
+    "new": "Nové heslo",
+    "confirm": "Potvrdit nové heslo",
+    "updated": "Heslo aktualizováno",
+    "reset": "Obnovit heslo",
+    "reset_confirm": "Uživatel {name} bude všude odhlášen a obdrží počáteční heslo. Při příštím přihlášení si {name} nastaví nové.",
+    "start": "Počáteční heslo",
+    "start_description": "Předejte toto heslo uživateli {name}. Zobrazuje se pouze jednou a při prvním přihlášení je nutné je změnit.",
+    "shared_reset_confirm": "Všichni uživatelé účtu {name} budou odhlášeni a budou potřebovat nové heslo.",
+    "shared_start_description": "Předejte toto heslo všem, kdo používají {name}. Zobrazuje se pouze jednou."
+  },
+  "profile": {
+    "change_username": "Změnit uživatelské jméno",
+    "updated": "Profil aktualizován",
+    "title": "Profil",
+    "description": "Vaše uživatelské jméno, profilový obrázek a heslo pro camera.ui. Kliknutím na obrázek nahoře vyberete nový.",
+    "shared_description": "Tento účet používá více lidí. Změnit jej může pouze administrátor."
+  },
+  "session": {
+    "you": "Vy",
+    "all_title": "Přihlášení uživatelé",
+    "all_description": "Zařízení všech uživatelů, kteří jsou právě přihlášeni. Odhlášením ukončíte relaci na daném zařízení.",
+    "all_empty": "Žádní přihlášení uživatelé",
+    "title": "Aktivní relace",
+    "description": "Zařízení právě přihlášená k vašemu účtu. Odhlášené zařízení se musí znovu přihlásit.",
+    "empty": "Žádné aktivní relace",
+    "sign_out": "Odhlásit se",
+    "sign_out_others": "Odhlásit ostatní zařízení",
+    "sign_out_others_confirm": {
+      "one": "Tímto odhlásíte {count} další zařízení. Pokračovat?",
+      "few": "Tímto odhlásíte {count} další zařízení. Pokračovat?",
+      "many": "Tímto odhlásíte {count} dalšího zařízení. Pokračovat?",
+      "other": "Tímto odhlásíte {count} dalších zařízení. Pokračovat?"
+    },
+    "sign_out_count": {
+      "one": "Odhlásit {count} další zařízení",
+      "few": "Odhlásit {count} další zařízení",
+      "many": "Odhlásit {count} dalšího zařízení",
+      "other": "Odhlásit {count} dalších zařízení"
+    },
+    "others_signed_out": "Ostatní zařízení odhlášena",
+    "shared_description": "Vaše vlastní přihlášení. Ostatní uživatelé tohoto účtu zde nejsou uvedeni."
+  },
+  "role": {
+    "admin": "Admin",
+    "user": "Uživatel",
+    "master": "Master"
+  },
+  "biometric": {
+    "title": "Biometrické přihlášení",
+    "enable": "Použít Face ID / Touch ID",
+    "enable_hint": "Uložte své přihlašovací údaje do bezpečného úložiště tohoto zařízení, abyste se příště mohli přihlásit biometricky.",
+    "sign_in_again": "Odhlaste se a znovu přihlaste pro uložení přihlašovacích údajů pro biometrické přihlášení",
+    "credentials_removed": "Uložené přihlašovací údaje odebrány"
+  },
+  "token": {
+    "title": "API tokeny",
+    "description": "Pro externí integrace jako Home Assistant. Token dělá to, co mu povolíte, a zůstává platný, dokud jej neodvoláte.",
+    "empty": "Žádné API tokeny",
+    "create": "Vytvořit token",
+    "name_placeholder": "např. Home Assistant",
+    "name_taken": "Token s tímto názvem již existuje",
+    "last_used": "Naposledy použito",
+    "revoke": "Odvolat API token",
+    "revoke_confirm": "Integrace používající „{name}“ ihned přestanou fungovat. Pokračovat?",
+    "revoked": "API token odvolán",
+    "created": "API token vytvořen",
+    "created_warning": "Tento token se zobrazí pouze jednou. Zkopírujte jej nyní a uložte na bezpečné místo."
+  },
+  "app": {
+    "title": "Připojené aplikace",
+    "description": "Aplikace, kterým jste povolili přístup k camera.ui přes MCP. Jednají pod vaším účtem, dokud je neodpojíte.",
+    "disconnect": "Odpojit aplikaci",
+    "disconnect_confirm": "„{name}“ okamžitě ztratí přístup. Pokračovat?",
+    "disconnected": "Aplikace odpojena",
+    "all_title": "Připojené aplikace uživatelů",
+    "all_description": "Aplikace, kterým uživatelé povolili přístup k camera.ui přes MCP. Odpojení ihned ukončí jejich přístup.",
+    "disconnect_unnamed_confirm": "Tato aplikace okamžitě ztratí přístup. Pokračovat?"
+  },
+  "two_factor": {
+    "title": "Dvoufázové ověření",
+    "description": "Při přihlášení bude vyžadován také kód z autentizační aplikace, jako je Google Authenticator nebo Authy.",
+    "loading_code": "Generování QR kódu…",
+    "set_up": "Nastavit 2FA",
+    "scan_code": "Naskenujte tento QR kód autentizační aplikací nebo na něj klepněte na tomto zařízení",
+    "manual_code": "Kód pro ruční zadání",
+    "enter_code": "Zadejte ověřovací kód",
+    "enable": "Zapnout 2FA",
+    "disable": "Vypnout 2FA",
+    "enabled": "2FA je zapnuto",
+    "turned_on": "Dvoufázové ověření zapnuto",
+    "turned_off": "Dvoufázové ověření vypnuto",
+    "backup_codes": "Záložní kódy",
+    "backup_code_count": {
+      "one": "Zbývá {count} záložní kód",
+      "few": "Zbývají {count} záložní kódy",
+      "many": "Zbývá {count} záložního kódu",
+      "other": "Zbývá {count} záložních kódů"
+    },
+    "backup_codes_warning": "Uložte tyto kódy na bezpečné místo. Každý kód lze použít pouze jednou. Pokud ztratíte přístup k autentizační aplikaci, můžete tyto kódy použít k přihlášení.",
+    "backup_codes_renewed": "Záložní kódy znova vygenerovány",
+    "renew_backup_codes": "Znova vygenerovat záložní kódy",
+    "renew_backup_codes_confirm": "Zadejte současný kód 2FA pro vygenerování nových záložních kódů. Tím se zneplatní všechny stávající záložní kódy.",
+    "disable_confirm": "Zadejte kód 2FA pro vypnutí dvoufázového ověření.",
+    "set_up_confirm": "Zadejte své současné heslo pro nastavení dvoufázového ověření."
+  },
+  "session_kind": {
+    "web": "Prohlížeč",
+    "native": "Aplikace",
+    "tv": "TV aplikace"
+  }
+}

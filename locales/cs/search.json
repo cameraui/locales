@@ -1,0 +1,115 @@
+{
+  "picture": {
+    "detecting": "Hledá se objekt",
+    "reading": "Čte se",
+    "no_detector": "Detekce objektů této kamery nedokáže přečíst obrázek",
+    "read_failed": "Obrázek se nepodařilo přečíst",
+    "find_object": "Najít tento objekt",
+    "select_hint": "Vyberte osobu nebo vozidlo",
+    "select_in_picture_hint": "Vyberte osobu nebo vozidlo na obrázku",
+    "no_object_detection": "Žádná detekce objektů",
+    "empty": "Zde není žádná osoba ani vozidlo",
+    "unknown_face": "Neznámý obličej",
+    "no_face": "Žádný obličej",
+    "nothing_stored": "Není nic uloženo",
+    "person_unreadable": "Nepodařilo se přečíst obličej ani oblečení této osoby",
+    "vehicle_unreadable": "O tomto vozidle nebylo uloženo nic, podle čeho by se dalo vyhledávat",
+    "title": "Hledat podle obrázku",
+    "unavailable": "Žádná kamera nemá detekci objektů, která by dokázala přečíst obrázek",
+    "drop_hint": "Sem přetáhněte obrázek osoby nebo vozidla, nebo nějaký vyberte",
+    "drop_now": "Pusťte obrázek pro vyhledání osoby nebo vozidla na něm"
+  },
+  "similar": {
+    "searching": "Hledá se",
+    "more_precise": "Přesnější",
+    "broader": "Širší",
+    "show_all": "Zobrazit vše v záznamech",
+    "failed": "Hledání selhalo",
+    "face": "Okamžiky s {name}",
+    "unknown_face": "Okamžiky s tímto obličejem",
+    "person": "Podobné osoby",
+    "plate": "Okamžiky s touto značkou {plate}",
+    "appearance": "Podobná vozidla",
+    "several": {
+      "one": "Výsledky pro {count} objekt",
+      "few": "Výsledky pro {count} objekty",
+      "many": "Výsledky pro {count} objektu",
+      "other": "Výsledky pro {count} objektů"
+    },
+    "count": {
+      "one": "{count} shoda",
+      "few": "{count} shody",
+      "many": "{count} shody",
+      "other": "{count} shod"
+    },
+    "best_first": "nejlepší první",
+    "surest_first": "nejjistější první",
+    "license_required": "Hledání vyžaduje aktivní NVR licenci",
+    "empty": "Nebyly nalezeny žádné další okamžiky",
+    "empty_hint": "Zkuste jiný obrázek.",
+    "end": "Ukončit hledání"
+  },
+  "index": {
+    "title": "Reindexovat vyhledávání",
+    "start": "Spustit",
+    "description": "Znovu sestaví vyhledávací index pro události, jejichž vektory pocházejí ze staršího modelu detekce. Aktuální události budou přeskočeny.",
+    "up_to_date": "Vyhledávací index je aktuální. Nic nebylo nutné reindexovat.",
+    "running_hint": "Události se reindexují. Vyhledávání funguje i během tohoto procesu.",
+    "checking": "Kontroluje se vyhledávací index…",
+    "progress": "Reindexuje se {done}/{total}",
+    "failed": {
+      "one": "{count} selhalo",
+      "few": "{count} selhaly",
+      "many": "{count} selhalo",
+      "other": "{count} selhalo"
+    },
+    "result": {
+      "one": "{done} z {count} události reindexována.",
+      "few": "{done} z {count} událostí reindexovány.",
+      "many": "{done} z {count} události reindexováno.",
+      "other": "{done} z {count} událostí reindexováno."
+    },
+    "result_failed": {
+      "one": "{done} z {count} události reindexována, {failed} selhalo.",
+      "few": "{done} z {count} událostí reindexovány, {failed} selhaly.",
+      "many": "{done} z {count} události reindexováno, {failed} selhalo.",
+      "other": "{done} z {count} událostí reindexováno, {failed} selhalo."
+    }
+  },
+  "text": {
+    "title": "Hledat",
+    "placeholder": "Hledat obličeje, značky, štítky…",
+    "semantic": "AI vyhledávání",
+    "semantic_placeholder": "Popište, co hledáte…",
+    "assistant_placeholder": "např. lidé u vchodových dveří tento týden",
+    "assistant_failed": "Asistent nedokázal vyhledávání přečíst",
+    "minimum_match": "Minimální shoda",
+    "grid": "Mřížkové vyhledávání",
+    "grid_clear": "Zrušit výběr",
+    "semantic_count": {
+      "one": "{count} AI shoda",
+      "few": "{count} AI shody",
+      "many": "{count} AI shody",
+      "other": "{count} AI shod"
+    }
+  },
+  "vehicle": {
+    "title": "Vozidla",
+    "hint": "Barva a typ jsou načteny z obrázku a mohou být nesprávné.",
+    "license_required": "Filtrování podle barvy nebo typu vozidla vyžaduje aktivní NVR licenci.",
+    "color_white": "Bílá",
+    "color_gray": "Šedá",
+    "color_yellow": "Žlutá",
+    "color_red": "Červená",
+    "color_green": "Zelená",
+    "color_blue": "Modrá",
+    "color_black": "Černá",
+    "color": "Barva",
+    "type_car": "Auto",
+    "type_van": "Dodávka",
+    "type_truck": "Nákladní auto",
+    "type_bus": "Autobus",
+    "type_motorcycle": "Motocykl",
+    "type_bicycle": "Jízdní kolo"
+  }
+}

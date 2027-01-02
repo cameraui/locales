@@ -1,0 +1,219 @@
+{
+  "step": {
+    "upload_image": "Nahrát obrázek",
+    "variable_name": "Název proměnné",
+    "variable": "Proměnná",
+    "variable_placeholder": "Vyberte nebo zadejte proměnnou",
+    "connected_to": "Připojeno k: {source}",
+    "not_connected": "Připojte uzel pro zobrazení dostupných proměnných.",
+    "suggested_values": "Doporučené hodnoty:",
+    "detections": "Detekovat",
+    "detections_placeholder": "Jakákoli detekce",
+    "sensor_properties": "Vlastnosti",
+    "mqtt_topic": "Topic",
+    "mqtt_payload": "Payload",
+    "confidence": "Práh jistoty",
+    "mqtt_recent_topics": "Nedávné topicy",
+    "select_camera": "Vybrat kameru",
+    "select_plugin": "Vybrat plugin",
+    "select_sensor": "Vybrat senzor",
+    "all_cameras": "Všechny kamery",
+    "cameras_hint": "Při prázdném poli se sleduje každá kamera, i ty přidané později.",
+    "camera_of_event": "Kamera události",
+    "variables": "Proměnné",
+    "alias": "Alias",
+    "alias_placeholder": "myNode",
+    "alias_hint": "Přidá výstupním proměnným prefix, např. cam1.plugin.result",
+    "repeat": "Opakovat",
+    "repeat_count": "Počet opakování",
+    "repeat_concurrency": "Paralelní volání na opakování",
+    "repeat_concurrency_hint": "Počet souběžných volání na opakování. Celkem = opakování × souběžnost.",
+    "repeat_delay": "Prodleva mezi opakováními",
+    "sensor_property": "Vlastnost",
+    "value_placeholder": "např. 0.8, true, osoba",
+    "value_state": "Stav",
+    "value_variable": "Použít proměnnou",
+    "value_fixed": "Pevná hodnota",
+    "value_variable_placeholder": "Vložte proměnnou níže"
+  },
+  "blueprint": {
+    "title": "Importovat automatizaci",
+    "import": "Importovat",
+    "intro": "Propojte odkazy v tomto blueprintu se svými kamerami, pluginy a uživateli. Zkontrolujte předvyplněné hodnoty.",
+    "no_inputs": "Tento blueprint neobsahuje žádné odkazy k propojení. Můžete jej importovat přímo.",
+    "missing_plugins": "Chybí požadované pluginy: {plugins}. Před importem je nainstalujte.",
+    "open_plugin_store": "Otevřít obchod s pluginy",
+    "no_plugin_for_interface": "Žádný nainstalovaný plugin neposkytuje rozhraní „{interface}“.",
+    "select_recipients": "Vybrat příjemce",
+    "enter_target_id": "Zadejte ID cíle",
+    "import_file": "Importovat blueprint",
+    "imported": "Blueprint importován",
+    "invalid_file": "Neplatný soubor blueprintu",
+    "export": "Exportovat blueprint",
+    "camera_number": "Kamera {number}",
+    "sensor_number": "Senzor {number}",
+    "target_number": "Cíl {number}",
+    "recipients": "Příjemci oznámení"
+  },
+  "store": {
+    "search": "Hledat komunitní automatizace…",
+    "category": "Kategorie",
+    "all_categories": "Všechny kategorie",
+    "sort_by": "Řadit podle",
+    "featured": "Doporučené",
+    "empty": "Žádné komunitní automatizace nejsou k dispozici",
+    "needs": "Vyžaduje:",
+    "required_plugins": "Požadované pluginy",
+    "missing_plugins_hint": "Některé požadované pluginy nejsou nainstalovány. Před importem je nainstalujte z obchodu s pluginy.",
+    "required_inputs": "Požadované vstupy",
+    "browse": "Procházet komunitní automatizace"
+  },
+  "page": {
+    "not_found": "Automatizace nenalezena",
+    "select": "Vybrat automatizace",
+    "create": "Vytvořit automatizaci",
+    "requires_update": "Tato automatizace odkazuje na smazanou kameru, senzor nebo automatizaci a byla zakázána. Upravte postup k nápravě.",
+    "needs_right": "Pro změnu této automatizace potřebujete oprávnění „{right}“.",
+    "other_account": "Tato automatizace dotazuje asistenta jako jiný uživatel. Změnit ji může pouze tento uživatel nebo správce.",
+    "empty": "Zatím žádné automatizace",
+    "empty_hint": "Vytvořte automatizaci pro reakci na kamery a senzory.",
+    "not_found_hint": "Možná byla smazána.",
+    "search": "Hledat automatizace…",
+    "name_placeholder": "Název automatizace"
+  },
+  "input": {
+    "camera": {
+      "one": "{count} kamera",
+      "few": "{count} kamery",
+      "many": "{count} kamery",
+      "other": "{count} kamer"
+    },
+    "plugin": {
+      "one": "{count} plugin",
+      "few": "{count} pluginy",
+      "many": "{count} pluginu",
+      "other": "{count} pluginů"
+    },
+    "sensor": {
+      "one": "{count} senzor",
+      "few": "{count} senzory",
+      "many": "{count} senzoru",
+      "other": "{count} senzorů"
+    },
+    "notification-targets": "oznámení",
+    "system-target": {
+      "one": "{count} cíl",
+      "few": "{count} cíle",
+      "many": "{count} cíle",
+      "other": "{count} cílů"
+    },
+    "text": {
+      "one": "{count} hodnota",
+      "few": "{count} hodnoty",
+      "many": "{count} hodnoty",
+      "other": "{count} hodnot"
+    }
+  },
+  "category": {
+    "notification": "Oznámení",
+    "recording": "Záznam",
+    "presence": "Přítomnost",
+    "detection": "Detekce",
+    "schedule": "Rozvrh",
+    "webhook": "Webhook",
+    "mqtt": "MQTT",
+    "scene": "Scéna",
+    "utility": "Nástroj",
+    "other": "Ostatní"
+  },
+  "editor": {
+    "triggers": "Spouštěče",
+    "conditions": "Podmínky",
+    "utilities": "Nástroje",
+    "saved": "Automatizace uložena",
+    "save_failed": "Automatizaci se nepodařilo uložit",
+    "triggered": "Automatizace spuštěna",
+    "trigger_failed": "Automatizaci se nepodařilo spustit",
+    "run_shown": "Běh z {time}",
+    "hide_run": "Skrýt běh",
+    "unsaved_title": "Neuložené změny",
+    "unsaved_message": "Máte neuložené změny. Chcete je zahodit?",
+    "run": "Spustit",
+    "add_step": "Přidat krok",
+    "lock": "Zamknout postup",
+    "unlock": "Odemknout postup",
+    "clear_confirm": "Odebrat všechny uzly a spojení?",
+    "nodes": "Uzly",
+    "configuration": "Konfigurace",
+    "empty": "Začněte přetažením uzlu z bočního panelu",
+    "empty_mobile": "Klepnutím na tlačítko + přidejte uzel",
+    "no_node_selected": "Vyberte uzel pro jeho konfiguraci",
+    "untitled": "Nepojmenovaná automatizace",
+    "sensor_notification": "Oznámení {sensor}",
+    "node": "Uzel"
+  },
+  "problem": {
+    "no_trigger": "Postup nemá žádný spouštěč.",
+    "unreachable": "Tento uzel není připojen ke spouštěči.",
+    "missing_fields": "Chybí povinná nastavení.",
+    "no_cases": "Přepínač nemá žádné případy.",
+    "invalid_cron": "Výraz cron musí mít 5 polí.",
+    "invalid_variable_name": "Názvy proměnných mohou obsahovat pouze písmena, číslice, podtržítka a tečky.",
+    "reserved_variable_name": "{name} začíná názvem, který používá přímo camera.ui, zvolte jiný.",
+    "automation_missing": "Vybraná automatizace již neexistuje.",
+    "no_manual_trigger": "{name} nemá ruční spouštěč a nelze ji spustit.",
+    "unknown_variable": "Neznámá proměnná {name}."
+  },
+  "delete": {
+    "confirm_selected": {
+      "one": "Smazat {count} vybranou automatizaci?",
+      "few": "Smazat {count} vybrané automatizace?",
+      "many": "Smazat {count} vybrané automatizace?",
+      "other": "Smazat {count} vybraných automatizací?"
+    },
+    "failed": {
+      "one": "{count} automatizaci se nepodařilo smazat",
+      "few": "{count} automatizace se nepodařilo smazat",
+      "many": "{count} automatizace se nepodařilo smazat",
+      "other": "{count} automatizací se nepodařilo smazat"
+    },
+    "action": "Smazat automatizaci",
+    "confirm": "Smazat tuto automatizaci?"
+  },
+  "run": {
+    "empty": "Zatím žádná spuštění",
+    "success": "Úspěch",
+    "completed": "Dokončeno",
+    "skipped": "Přeskočeno",
+    "restarted": "Restartováno",
+    "stopped": "Zastaveno",
+    "warnings": "Varování",
+    "running": "Běží",
+    "show_in_editor": "Zobrazit v editoru",
+    "last_run": "Poslední spuštění: {time}"
+  },
+  "variable": {
+    "title": "Uložené hodnoty",
+    "all_automations": "Všechny automatizace",
+    "empty": "Žádné uložené hodnoty",
+    "empty_hint": "Zde se zobrazí hodnoty, pokud je krok „Nastavit proměnnou“ uchová mezi spuštěními.",
+    "expires": "Zapomene se {when}",
+    "forget": "Zapomenout"
+  },
+  "draft": {
+    "title": "Popis automatizace",
+    "placeholder": "např. Když jsou garážová vrata otevřená 10 minut po západu slunce, pošli mi push oznámení",
+    "hint": "Asistent vytvoří kroky. Před uložením je zkontrolujte, Akce zpět je odebere.",
+    "create": "Vytvořit kroky",
+    "failed": "Asistentovi se nepodařilo tuto automatizaci vytvořit.",
+    "added": "Kroky byly přidány. Tlačítkem Zpět je odeberete."
+  },
+  "option": {
+    "suppress_duplicates": "Ignorovat opakované události",
+    "suppress_duplicates_hint": "Přeskakovat totožné události spouštěče v rychlém sledu.",
+    "single_execution": "Čekat na dokončení",
+    "single_execution_hint": "Blokovat nové spouštěče, dokud automatizace stále běží.",
+    "restart_on_trigger": "Restartovat při novém spouštěči",
+    "restart_on_trigger_hint": "Nový spouštěč zastaví běžící automatizaci a spustí ji znovu."
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "health": {
+    "buffer_share": "{percent} z {limit}",
+    "buffer_peak": "Špička vyrovnávací paměti (1 h)",
+    "title": "Stav",
+    "status_critical": "Kritický",
+    "status_healthy": "V pořádku",
+    "reason_buffer": "Disk nestíhal, vyrovnávací paměť byla v poslední hodině plná z více než poloviny.",
+    "healthy_hint": "Disk stíhá ukládat záznam.",
+    "reason_lost": "Disk byl příliš pomalý, za poslední hodinu došlo ke ztrátě záznamu.",
+    "reason_lost_high": "Disk byl příliš pomalý, za poslední hodinu došlo ke ztrátě vyšší kvality. Časová osa zůstala kompletní.",
+    "reason_slow": "Záznamy v poslední hodině čekaly na disk déle než minutu.",
+    "status_warning": "Varování",
+    "longest_wait": "Nejdelší čekání (1 h)",
+    "lost_high_only": "{duration}, pouze vyšší kvalita",
+    "lost_nothing": "Nic",
+    "lost_week": "Ztraceno (7 dní)",
+    "warn_above": "Varování při více než {limit}",
+    "write_rate": "Rychlost zápisu (1 h)",
+    "lost_week_hint": "Ztraceno za posledních 7 dní: {duration}"
+  },
+  "storage": {
+    "cameras_title": "Úložiště kamer",
+    "free": "Volno",
+    "other": "Ostatní",
+    "days": "Dny",
+    "limits": "Limity",
+    "rate": "Rychlost",
+    "disk_critical": "Kritický stav: dochází místo na disku. Záznam je pozastaven, aby se předešlo ztrátě dat.",
+    "small_disk_hint": "Úložiště je malé. Staré záznamy se často nahrazují, aby se uvolnilo místo.",
+    "disk_warning": "Varování: Místo na disku je pod 8 %. Staré záznamy se automaticky mažou pouze v režimu uchování „Overwrite“ a bez nastaveného limitu úložiště. Jinak se při vyčerpání místa záznam pozastaví.",
+    "free_of": "volno z {total} · {percent}",
+    "limits_global": "Globální",
+    "mode_off": "vypnuto",
+    "usage": "Využití NVR",
+    "quota": "Kvóta",
+    "removed_camera": "Odebraná kamera",
+    "retention": "Doba uchování",
+    "space": "Místo",
+    "not_available": "Není k dispozici",
+    "overview": "Přehled úložiště",
+    "unreachable": "Záznam je pozastaven, cesta k úložišti není dostupná. Připojte disk nebo zvolte jinou cestu k úložišti.",
+    "unlimited": "Bez omezení"
+  },
+  "delete": {
+    "confirm": "Smazat všechny záznamy kamery {name}? Tuto akci nelze vrátit zpět.",
+    "confirm_removed": "Smazat všechny záznamy této odebrané kamery? Tuto akci nelze vrátit zpět.",
+    "events": "Smazat také události",
+    "events_hint": "Všechny dosavadní události této kamery včetně oblíbených. Jinak zůstanou bez záznamu.",
+    "still_recording": "Nejprve pro tuto kameru vypněte záznam",
+    "running": "Mazání záznamů"
+  },
+  "forecast": {
+    "lasts": "Místo vystačí na",
+    "needed": "Potřebné pro dobu uchování",
+    "per_day": "Zaznamenáno za den",
+    "less_than_day": "Méně než den"
+  },
+  "status": {
+    "idle": "Nečinné",
+    "no_slot": "Žádný slot pro záznam",
+    "off": "Vypnuto",
+    "paused": "Pozastaveno",
+    "recording": "Záznam",
+    "stopped": "Zastaveno"
+  },
+  "settings": {
+    "sign_in_hint": "Nejste přihlášeni ke camera.ui Cloud. Klepnutím na šedé tlačítko cloudu níže se přihlaste a propojte tento NVR se svým účtem.",
+    "license_hint": "Váš tarif camera.ui, zahrnuté sloty pro záznam a kamery, které je právě využívají.",
+    "storage_hint": "Kde se záznamy ukládají, kolik místa mohou zabírat a jak dlouho se uchovávají. Při nedostatku místa režim uchování rozhoduje mezi přepsáním a pozastavením.",
+    "faces_hint": "Rozpoznávání obličejů známých osob. Práh určuje přísnost shody, limity určují počet uchovávaných trénovacích obrázků a neznámých osob.",
+    "genai_hint": "Poskytovatel AI, který vytváří popisy událostí. Funguje s cloudovými poskytovateli i s lokálním modelem a připojení lze otestovat přímo zde.",
+    "moments_hint": "Popisy okamžiků události vytvořené AI, odesílané místo běžného push oznámení detekce. Zpoždění určuje, jak dlouho musí být událost v klidu, než se souhrn odešle.",
+    "episodes_hint": "Sdružuje související záznamy z několika kamer do jedné epizody, popsané poskytovatelem AI nebo jednoduchým názvem. Časová nastavení určují, kdy epizoda končí."
+  },
+  "license": {
+    "title": "Licence a cloud",
+    "description": "Připojte tento NVR ke camera.ui Cloud a získejte licenci a cloudové funkce.",
+    "disconnected": "Nepřipojeno",
+    "manage_plan": "Spravovat tarif",
+    "slots": "Sloty pro záznam",
+    "slots_hint": "Záznam má zapnutý více kamer, než kolik má váš tarif slotů. Kamery nahoře zaznamenávají, ostatní čekají na volný slot.",
+    "slot_used": "Má slot",
+    "slot_waiting": "Čeká na slot",
+    "move_top": "Přesunout úplně nahoru",
+    "move_up": "Posunout nahoru",
+    "move_down": "Posunout dolů"
+  }
+}

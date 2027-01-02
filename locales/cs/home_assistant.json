@@ -1,0 +1,137 @@
+{
+  "card": {
+    "camera": "Kamera camera.ui",
+    "camera_description": "Karta kamery camera.ui: dlaždice se snímkem nebo živý přehrávač a dialog camera.ui s časovou osou.",
+    "view": "Pohled camera.ui",
+    "view_description": "Uložený pohled camera.ui jako widget: mřížka kamer s podporou přetažení.",
+    "events": "Události camera.ui",
+    "events_description": "Nedávné události camera.ui s obrázky, kliknutím otevřete dialog camera.ui.",
+    "sensor": "Senzor camera.ui",
+    "sensor_description": "Dlaždice senzoru camera.ui, jejíž vzhled se přizpůsobuje velikosti karty."
+  },
+  "editor": {
+    "server": "Server camera.ui",
+    "camera": "Kamera",
+    "cameras": "Kamery",
+    "sensor": "Senzor camera.ui",
+    "view": "Pohled camera.ui",
+    "size": "Velikost",
+    "appearance": "Vzhled",
+    "mode": "Obrázek",
+    "click": "Kliknutí na obrázek",
+    "fit": "Přizpůsobení",
+    "controls": "Ovládání přehrávače",
+    "toolbar": "Panel nástrojů",
+    "detection_indicator": "Zobrazit detekce",
+    "rearrange": "Tlačítko uspořádání",
+    "activity_mode": "Režim aktivity"
+  },
+  "appearance": {
+    "default": "Standardní",
+    "glass": "Sklo"
+  },
+  "mode": {
+    "snapshot": "Snímek",
+    "live": "Živý přehrávač"
+  },
+  "fit": {
+    "contain": "Přizpůsobit (černé pruhy)",
+    "cover": "Oříznout a vyplnit"
+  },
+  "click": {
+    "popup": "Dialog camera.ui",
+    "ha": "Otevřít v camera.ui",
+    "none": "Nic"
+  },
+  "size": {
+    "auto": "Podle velikosti karty",
+    "mini": "Ikona",
+    "small": "Řádek",
+    "medium": "Dlaždice",
+    "widget": "Widget",
+    "large": "Velká"
+  },
+  "activity_mode": {
+    "per-camera": "Pro každou kameru",
+    "always-on": "Vždy zapnuto",
+    "activity": "Aktivita",
+    "standby": "Pohotovostní režim"
+  },
+  "problem": {
+    "unreachable": "camera.ui není dostupný",
+    "not_our_entity": "Není entita camera.ui",
+    "cards_differ": "Tento server camera.ui vyžaduje aktualizaci, jeho karty přehledu neodpovídají těm již načteným",
+    "card_unknown": "Tento server camera.ui vyžaduje aktualizaci pro tuto kartu",
+    "not_loaded": "Karty camera.ui tohoto serveru se nenačetly. Server může být příliš starý.",
+    "no_entity": "Vyberte kameru v nastavení karty",
+    "not_our_camera": "Není kamera camera.ui: {entity}",
+    "no_sensor": "Vyberte senzor v nastavení karty",
+    "sensor_gone": "Tento senzor již neexistuje",
+    "sensor_unsupported": "Tento senzor nemá v camera.ui žádnou kartu",
+    "no_views": "Zatím žádné pohledy camera.ui, vytvořte nějaký v camera.ui v sekci Camview",
+    "no_view": "Vyberte pohled v nastavení karty",
+    "view_gone": "Pohled nenalezen: {view}"
+  },
+  "setup": {
+    "flow_title": "camera.ui ({host})",
+    "title": "Připojit k camera.ui",
+    "description": "Vytvořte API token v camera.ui v Nastavení > Účet > API tokeny.",
+    "host": "Hostitel",
+    "port": "Port",
+    "token": "API token",
+    "found": "camera.ui byl nalezen na {host}. Vytvořte API token v camera.ui v Nastavení > Účet > API tokeny a zadejte jej sem.",
+    "reauth_title": "Znovu ověřit camera.ui",
+    "reauth_description": "API token pro {host} byl odmítnut. Vytvořte nový v camera.ui v Nastavení > Účet > API tokeny a zadejte jej sem.",
+    "reconfigure_title": "Znovu nakonfigurovat camera.ui",
+    "reconfigure_description": "Aktualizujte údaje o připojení k tomuto serveru camera.ui.",
+    "cannot_connect": "K serveru se nelze připojit.",
+    "token_rejected": "API token byl odmítnut.",
+    "already_configured": "Tento server camera.ui je již nakonfigurován.",
+    "reauth_done": "Opětovné ověření dokončeno.",
+    "reconfigure_done": "Přenastavení dokončeno.",
+    "wrong_server": "Token patří jinému serveru camera.ui."
+  },
+  "entity": {
+    "classification": "Klasifikace",
+    "assistant_cost": "Náklady na asistenta tento měsíc",
+    "assistant_tokens": "Tokeny asistenta tento měsíc"
+  },
+  "trigger": {
+    "detection_started": "Detekce zahájena",
+    "detection_ended": "Detekce ukončena",
+    "detection_recognized": "Objekt rozpoznán"
+  },
+  "ptz": {
+    "name": "PTZ",
+    "description": "Ovládání otáčení, náklonu a zoomu kamery.",
+    "action": "Akce",
+    "action_description": "continuous = pokračovat v pohybu, stop = zastavit, move = relativní posun, absolute = přejít na pozici, preset = přejít na předvolbu, home = přejít do výchozí pozice.",
+    "pan": "Otáčení",
+    "pan_description": "Horizontální hodnota. Rychlost pro continuous, delta pro move, pozice pro absolute (-1 až 1, kladná = doprava).",
+    "tilt": "Náklon",
+    "tilt_description": "Vertikální hodnota. Rychlost pro continuous, delta pro move, pozice pro absolute (-1 až 1, kladná = nahoru).",
+    "zoom": "Zoom",
+    "zoom_description": "Hodnota zoomu. Rychlost pro continuous, delta pro move, pozice pro absolute (-1 až 1, kladná = přiblížit).",
+    "preset": "Předvolba",
+    "preset_description": "Název předvolby pro akci preset."
+  },
+  "options": {
+    "title": "Možnosti camera.ui",
+    "description": "Kdo smí používat karty camera.ui a boční panel. Správci používají API token integrace, všichni ostatní níže uvedený token prohlížeče. Kvalita klipu platí pro záznamy přehrávané z prohlížeče médií.",
+    "card_access": "Karty a panel",
+    "viewer_token": "Token prohlížeče (volitelný)",
+    "clip_quality": "Kvalita klipu (prohlížeč médií)",
+    "allow_updates": "Povolit aktualizace z Home Assistant",
+    "viewer_token_description": "Token uživatele camera.ui pro všechny, kdo nejsou správci. Bez něj karty používají token integrace a panel vidí pouze správci.",
+    "allow_updates_description": "Instaluje aktualizace serveru a pluginů camera.ui z entit aktualizací. Při vypnutí zůstanou viditelné, ale bez tlačítka instalace.",
+    "viewer_token_rejected": "Token prohlížeče byl odmítnut.",
+    "access_admins": "Pouze správci",
+    "access_all": "Všichni uživatelé Home Assistant",
+    "clip_low": "Sub stream, malý a rychlý",
+    "clip_high": "Hlavní stream, plná kvalita"
+  },
+  "issue": {
+    "outdated_title": "camera.ui na {host} je zastaralý",
+    "outdated_description": "camera.ui na {host} běží ve verzi {version}. Karty přehledu a automatické přihlášení do bočního panelu vyžadují verzi {min_version} nebo novější. Entity fungují dál. Aktualizujte camera.ui a poté integraci znovu načtěte."
+  }
+}

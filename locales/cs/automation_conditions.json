@@ -1,0 +1,59 @@
+{
+  "sensor": {
+    "logic": "Shoda",
+    "add": "Přidat podmínku",
+    "logic_AND": "A",
+    "logic_OR": "NEBO",
+    "title": "Stav senzoru",
+    "description": "Zkontrolujte aktuální stav senzoru."
+  },
+  "if_else": {
+    "title": "Pokud / jinak",
+    "description": "Větvení na základě podmínky.",
+    "operator": "Operátor",
+    "operator_equals": "rovná se",
+    "operator_not_equals": "nerovná se",
+    "operator_greater": "je větší než",
+    "operator_less": "je menší než",
+    "operator_greater_equal": "je větší nebo rovno",
+    "operator_less_equal": "je menší nebo rovno",
+    "operator_contains": "obsahuje",
+    "operator_startsWith": "začíná na",
+    "operator_endsWith": "končí na"
+  },
+  "switch": {
+    "title": "Přepínač",
+    "description": "Větvení na základě více hodnot.",
+    "cases": "Případy",
+    "cases_placeholder": "Přidat hodnotu případu",
+    "cases_hint": "Stisknutím klávesy Enter přidáte případ. Každý případ vytvoří samostatný výstup."
+  },
+  "time": {
+    "title": "Časové rozmezí",
+    "description": "Zkontrolujte, zda je aktuální čas v rozmezí.",
+    "hint": "Platí, pokud je aktuální čas v rozmezí. Rozmezí může přesahovat půlnoc, např. 22:00 až 06:00.",
+    "start": "Čas začátku",
+    "end": "Čas konce",
+    "days": "Dny",
+    "all_days": "Všechny dny",
+    "time_of_day": "Denní čas",
+    "sun_hint": "Časy východu a západu slunce používají polohu z Nastavení → Systém."
+  },
+  "wait": {
+    "title": "Čekat na",
+    "description": "Pozastaví postup, dokud nepřijde hodnota senzoru nebo detekce, nebo dokud nevyprší čas.",
+    "for_sensor": "Hodnota senzoru",
+    "for_detection": "Detekce",
+    "detection_hint": "Počítá se pouze nová detekce, nikoli ta, která automatizaci spustila.",
+    "timeout": "Čekat maximálně",
+    "timeout_hint": "Zelený výstup: nastalo. Červený výstup: vypršel čas. Až 24 hodin."
+  },
+  "cooldown": {
+    "title": "Maximálně každých",
+    "description": "Propustí postup jednou za období, mezitím jej zadrží.",
+    "period": "Období",
+    "period_hint": "Zelený výstup při prvním spuštění v období, červený výstup při každém dalším.",
+    "key": "Oddělit podle",
+    "key_hint": "Volitelné. S {{event.cameraId}} získá každá kamera své vlastní období."
+  }
+}

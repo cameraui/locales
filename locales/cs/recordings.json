@@ -1,0 +1,196 @@
+{
+  "export": {
+    "timelapse": "Časosběr",
+    "timelapse_too_short": "Časosběr vyžaduje alespoň 1 hodinu",
+    "selection": "Exportovat výběr",
+    "title": "Exportovat záznamy",
+    "from": "Od",
+    "to": "Do",
+    "time_range_hint": "Jeden soubor na kameru a den. První a poslední den pokrývají vybraný čas, dny mezi nimi jsou celé dny.",
+    "invalid_time_range": "\"Do\" musí být po \"Od\".",
+    "quality": "Kvalita",
+    "quality_best": "Nejlepší kvalita",
+    "quality_smallest": "Nejmenší soubory",
+    "timelapse_off": "Vypnuto",
+    "file_count": {
+      "one": "{count} soubor",
+      "few": "{count} soubory",
+      "many": "{count} souboru",
+      "other": "{count} souborů"
+    },
+    "full_day": "Celý den",
+    "no_cameras": "Nejsou vybrány žádné kamery.",
+    "no_time_range": "Není vybrán žádný časový rozsah.",
+    "empty": "Ve vybraném rozsahu nejsou žádné záznamy.",
+    "calculating": "Počítá se…",
+    "action": "Exportovat"
+  },
+  "delete": {
+    "action": "Smazat záznamy",
+    "selection": "Smazat vybrané",
+    "range_confirm": "Smazat záznamy a události ve vybraném rozsahu? Mazání probíhá po minutách a nelze ho vzít zpět. Budou smazány i oblíbené položky v tomto rozsahu.",
+    "range_deleted": "Vybraný rozsah smazán",
+    "range_empty": "Ve vybraném rozsahu není co smazat",
+    "range_too_recent": "Vybrané minuty se stále zapisují. Zkuste to za několik minut znovu.",
+    "locked_in_range": "Zamčené záznamy v tomto rozsahu:",
+    "include_locked": "Smazat i zamčené záznamy",
+    "include_locked_hint": "Vypnuto zachová zamčené úseky a smaže zbytek.",
+    "event": "Smazat událost",
+    "events_confirm": {
+      "one": "Smazat tuto událost? Její video zůstane na disku, dokud ho neodstraní běžné čištění.",
+      "few": "Smazat {count} vybrané události? Záznamy zůstanou na disku, dokud je neodstraní běžné čištění.",
+      "many": "Smazat {count} vybraných událostí? Záznamy zůstanou na disku, dokud je neodstraní běžné čištění.",
+      "other": "Smazat {count} vybraných událostí? Záznamy zůstanou na disku, dokud je neodstraní běžné čištění."
+    },
+    "events_deleted": {
+      "one": "Událost smazána",
+      "few": "{count} události smazány",
+      "many": "{count} události smazáno",
+      "other": "{count} událostí smazáno"
+    },
+    "episode": "Smazat epizodu",
+    "episode_confirm": "Smazat tuto epizodu a její události? Jejich video zůstane na disku, dokud je neodstraní běžné čištění.",
+    "episode_deleted": "Epizoda smazána",
+    "recording": "Smazat záznam",
+    "recording_confirm": "Smazat tuto událost a její video? Mazání probíhá po minutách a nelze ho vzít zpět. Budou smazány i ostatní události v těchto minutách.",
+    "recording_deleted": "Záznam smazán",
+    "recording_too_recent": "Video se stále zapisuje. Zkuste to za několik minut znovu."
+  },
+  "lock": {
+    "action": "Zamknout záznamy",
+    "selection": "Zamknout vybrané",
+    "range_locked": "Vybraný rozsah zamčen",
+    "duration": "Zamknout na",
+    "for_days": {
+      "one": "Zamknout na {count} den, poté platí běžná doba uchování",
+      "few": "Zamknout na {count} dny, poté platí běžná doba uchování",
+      "many": "Zamknout na {count} dne, poté platí běžná doba uchování",
+      "other": "Zamknout na {count} dní, poté platí běžná doba uchování"
+    },
+    "forever": "Navždy",
+    "until": "do {time}",
+    "total_size": "Celkem zamčeno {size}",
+    "empty": "Žádné zamčené záznamy",
+    "empty_hint": "Zamkněte rozsah na časové ose, aby byl zachován i po uplynutí doby uchování.",
+    "unlock": "Odemknout",
+    "requested": "Nahráno na vyžádání",
+    "permanently": "Zamknout navždy",
+    "locked": "Zamčeno",
+    "title": "Zamčené záznamy"
+  },
+  "request": {
+    "title": "Nahrát {camera}",
+    "action": "Nahrát",
+    "description": "Nahrávat vybrané kvality po určitou dobu, včetně těch, které kamera jinak nenahrává.",
+    "duration_off": "Vypnuto",
+    "mode_continuous": "Nahrává neustále",
+    "mode_event": "Nahrává při událostech",
+    "mode_adhoc": "Nahrává ad-hoc",
+    "mode_off": "Nenahrává se",
+    "running_now": "Právě probíhá",
+    "running_until": "Do {time}, zbývá {left}",
+    "running_locked": "Tento záznam zůstane zamčený.",
+    "stopped": "Nahrávání na vyžádání zastaveno",
+    "shared_end_hint": "Kvality, které se nahrávají při událostech, běží společně až do nejdelšího času.",
+    "lock": "Zamknout záznam",
+    "lock_hint": "Uchová záznam i po uplynutí doby uchování.",
+    "quality_required": "Vyberte alespoň jednu kvalitu",
+    "started": "Nahrávání spuštěno",
+    "unavailable": "Kamera nyní nenahrává. Nejprve zapněte její nahrávání."
+  },
+  "filter": {
+    "time_range": "Časový rozsah",
+    "and": "A ZÁROVEŇ",
+    "or": "NEBO",
+    "all_labels": "Všechny štítky",
+    "all_triggers": "Všechny spouštěče",
+    "all_vehicles": "Všechna vozidla",
+    "only_with_recordings": "Pouze se záznamem",
+    "favorites_only": "Pouze oblíbené",
+    "favorites_only_hint": "Oblíbené položky se nikdy automaticky nesmažou.",
+    "labels": "Štítky",
+    "attributes": "Atributy",
+    "triggers": "Spouštěče",
+    "sounds": "Zvuky",
+    "kind": "Zobrazit",
+    "kind_all": "Vše",
+    "kind_episodes": "Epizody",
+    "kind_episodes_hint": "Na epizody se vztahuje pouze kamera, časový rozsah a možnosti zobrazení.",
+    "reset": "Obnovit filtry",
+    "confidence": "Jistota",
+    "date": "Datum",
+    "ungroup": "Zrušit seskupení",
+    "ungroup_hint": "Jedna karta na okamžik namísto na událost.",
+    "only_with_recordings_hint": "Skryje události a epizody bez uloženého záznamu.",
+    "view_options": "Možnosti zobrazení"
+  },
+  "page": {
+    "download_failed": "Stahování se nezdařilo",
+    "assistant_prompt": "Co se stalo v záznamu kamery {camera} v čase {time}? ID události {id}. Ukaž mi obrázek a řekni mi, co vidíš.",
+    "assistant_prompt_episode": "Co se stalo v epizodě z {time}? ID epizody {id}. Řekni mi popořadě, co se stalo, a ukaž mi obrázky.",
+    "second_angle": "Druhý úhel",
+    "story": "Příběh",
+    "no_preview": "Bez náhledu",
+    "previous_picture": "Předchozí obrázek",
+    "next_picture": "Následující obrázek",
+    "more_actions": "Další akce",
+    "add_favorite": "Přidat do oblíbených",
+    "remove_favorite": "Odebrat z oblíbených",
+    "download": "Stáhnout záznam",
+    "empty": "Nebyly nalezeny žádné záznamy",
+    "empty_hint": "Záznamy se zde zobrazí, jakmile vaše kamery něco zaznamenají.",
+    "no_matches_hint": "Změňte filtry.",
+    "load_failed": "Záznamy se nepodařilo načíst",
+    "load_failed_hint": "Zkontrolujte připojení k serveru a zkuste to znovu.",
+    "unavailable": "Záznamy nejsou k dispozici",
+    "plugin_not_running": "Plugin NVR neběží.",
+    "select_events": "Vybrat události"
+  },
+  "face": {
+    "correct": "Opravit osobu",
+    "mark_unknown": "Označit jako neznámou",
+    "updated": "Osoba aktualizována",
+    "identified_as": "Identifikováno jako",
+    "right_person": "Správná osoba",
+    "unknown": "Neznámý",
+    "unclear_hint": "Žádný zřetelný obličej. Změní se pouze jméno, obrázek se nepoužije pro rozpoznávání."
+  },
+  "count": {
+    "recordings": {
+      "one": "{count} záznam",
+      "few": "{count} záznamy",
+      "many": "{count} záznamu",
+      "other": "{count} záznamů"
+    },
+    "recordings_of": {
+      "one": "{shown} z {count} záznamu",
+      "few": "{shown} z {count} záznamů",
+      "many": "{shown} z {count} záznamu",
+      "other": "{shown} z {count} záznamů"
+    },
+    "episodes": {
+      "one": "{count} epizoda",
+      "few": "{count} epizody",
+      "many": "{count} epizody",
+      "other": "{count} epizod"
+    },
+    "episodes_of": {
+      "one": "{shown} z {count} epizody",
+      "few": "{shown} z {count} epizod",
+      "many": "{shown} z {count} epizody",
+      "other": "{shown} z {count} epizod"
+    },
+    "recordings_of_more": {
+      "one": "{shown} z {count}+ záznamu",
+      "few": "{shown} z {count}+ záznamů",
+      "many": "{shown} z {count}+ záznamu",
+      "other": "{shown} z {count}+ záznamů"
+    },
+    "episodes_of_more": {
+      "one": "{shown} z {count}+ epizody",
+      "few": "{shown} z {count}+ epizod",
+      "many": "{shown} z {count}+ epizody",
+      "other": "{shown} z {count}+ epizod"
+    }
+  }
+}

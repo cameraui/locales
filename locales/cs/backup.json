@@ -1,0 +1,182 @@
+{
+  "restore": {
+    "undo_confirm": "Tím se vrátí nastavení z doby před poslední obnovou. Změny provedené od té doby budou ztraceny.",
+    "undo": "Vrátit obnovení",
+    "running_title": "Obnovování zálohy",
+    "confirm_title": "Obnovit tuto zálohu?",
+    "undo_title": "Vracení obnovení",
+    "replaces_setup": "Tím se nahradí aktuální nastavení, záznamy zůstanou. Akci můžete vrátit po dobu 7 dní.",
+    "title": "Obnovit zálohu",
+    "description": "Obnoví konfiguraci, databázi a uživatelské účty ze zálohy camera.ui. Záznamy na tomto serveru zůstanou a před provedením změn uvidíte, co záloha obsahuje.",
+    "last_restore": "Poslední obnovení",
+    "waiting": "Záloha čeká na potvrzení.",
+    "running": "Probíhá obnovování.",
+    "missing_plugins": "Chybějící pluginy ze zálohy",
+    "previous_setup": "Nastavení z doby před poslední obnovou bude zachováno do {date}.",
+    "from_server": "Nebo stáhněte zálohu přímo z jiného serveru camera.ui pomocí jeho kódu pro přesun."
+  },
+  "move": {
+    "run_here_confirm": "camera.ui se restartuje a znovu spustí své kamery a pluginy na tomto serveru. Pokud již převzal řízení nový server, jeden z nich vypněte.",
+    "cancel_confirm": "Přesun se zruší a camera.ui znovu spustí své kamery a pluginy na tomto serveru. Nový server již nebude moci zálohu stáhnout.",
+    "create_code": "Vytvořit kód pro přesun",
+    "new_code": "Nový kód",
+    "withdraw_code": "Zrušit platnost",
+    "run_here": "Znovu spustit zde",
+    "cancel": "Zrušit přesun",
+    "receive_title": "Přesun z jiného serveru",
+    "from_source": "Z {source}",
+    "code": "Kód pro přesun",
+    "code_hint": "Vytvořte jej na starém serveru v nabídce Nastavení → Záloha.",
+    "old_address": "Adresa starého serveru",
+    "old_address_hint": "Nutné pouze v případě, že ji kód nenajde.",
+    "fetch": "Stáhnout zálohu",
+    "code_offered": "Tento server sám nabízí kód pro přesun. Zrušte jeho platnost, abyste zde mohli stáhnout zálohu.",
+    "moved_away": "Tento server byl přesunut na nový. Jeho kamery a pluginy jsou zde zastaveny.",
+    "title": "Přesunout tento server",
+    "description": "Přesune tento server se vším nastavením na nový. Nový server si ze starého vše stáhne a poté tento server zastaví své kamery, pluginy a workery.",
+    "code_instructions": "Zadejte tento kód na novém serveru na uvítací obrazovce nebo v nabídce Nastavení → Záloha. Platí do {time}.",
+    "code_hidden": "Kód pro přesun je platný do {time}. Zobrazuje se pouze jednou, v případě potřeby vytvořte nový.",
+    "taking_over": "Nový server na adrese {target} přebírá řízení. Kamery, pluginy a workery jsou zde zastaveny.",
+    "moved": "Tento server byl {date} přesunut na {target}. Kamery, pluginy a workery jsou zde zastaveny."
+  },
+  "list": {
+    "delete_confirm": "Smazat „{filename}“?",
+    "deleted": "Záloha smazána",
+    "encrypted": "Zašifrováno",
+    "other_key": "Klíč jiného serveru",
+    "not_encrypted": "Nezašifrováno",
+    "title": "Dostupné zálohy",
+    "empty": "Zatím žádné zálohy",
+    "description": "Archivy záloh podle rozvrhu v cílovém adresáři. V nabídce jednotlivých archivů je můžete stáhnout, obnovit nebo odebrat.",
+    "created": "Vytvořeno",
+    "encryption": "Šifrování"
+  },
+  "schedule": {
+    "saved": "Rozvrh zálohování uložen",
+    "saved_in": "Uloženo v {path}",
+    "title": "Rozvrh zálohování",
+    "description": "Vytváří zašifrované zálohy podle rozvrhu a uchovává pouze nejnovější archivy. Stejně jako ruční zálohy neobsahují vaše záznamy.",
+    "enabled_hint": "Vytváří zálohy podle níže uvedeného rozvrhu.",
+    "interval": "Frekvence",
+    "interval_daily": "Denně",
+    "interval_weekly": "Týdně",
+    "interval_monthly": "Měsíčně",
+    "weekday": "Den v týdnu",
+    "day_of_month": "Den v měsíci",
+    "keep": "Ponechat zálohy",
+    "keep_hint": "Počet archivů k ponechání. Starší budou automaticky smazány.",
+    "destination": "Cílová složka",
+    "destination_hint": "Absolutní cesta na serveru, například připojené úložiště NAS. Pro výchozí složku nechte prázdné.",
+    "last_run": "Poslední spuštění: {date}",
+    "last_run_failed": "Poslední spuštění se nezdařilo: {date}",
+    "never_run": "Dosud nespuštěno"
+  },
+  "create": {
+    "created": "Záloha vytvořena",
+    "title": "Vytvořit zálohu",
+    "description": "Zálohuje složku úložiště camera.ui šifrovanou záložním klíčem. Záznamy a jejich historie událostí nejsou zahrnuty, složku se záznamy zkopírujte sami.",
+    "copying_databases": "Kopírování databází…",
+    "packing": "Balení zálohy…",
+    "interrupted": "Zálohování bylo přerušeno z důvodu restartu serveru.",
+    "last_backup": "Poslední záloha",
+    "no_backup": "Dosud žádná záloha",
+    "last_backup_hint": "Kdy byla vytvořena poslední záloha.",
+    "last_backup_ago": "Poslední záloha {ago}"
+  },
+  "progress": {
+    "uploading": "Nahrávání zálohy…",
+    "checking": "Kontrola zálohy…",
+    "restoring": "Obnovování…",
+    "restarting": "Restartování serveru…",
+    "installing_plugins": "Instalace pluginů…",
+    "starting": "Spouštění camera.ui…",
+    "keep_open": "Nezavírejte prosím toto okno."
+  },
+  "move_progress": {
+    "connecting": "Připojování ke starému serveru…",
+    "stopping": "Starý server zastavuje své kamery a pluginy…",
+    "packing": "Starý server balí svou zálohu…",
+    "receiving": "Příjem zálohy…",
+    "checking": "Kontrola zálohy…"
+  },
+  "summary": {
+    "version": "camera.ui {version} na systému {platform}",
+    "accounts": "Přihlásit se pomocí",
+    "notes": "Poznámky",
+    "setting_changed": "Nastaveno na {to} pro tento systém, původně {from}.",
+    "setting_dropped": "Nepřevzato, původně {from}.",
+    "workers_stay": {
+      "one": "{count} worker starého serveru u něj zůstává.",
+      "few": "{count} workery starého serveru u něj zůstávají.",
+      "many": "{count} workeru starého serveru u něj zůstává.",
+      "other": "{count} workerů starého serveru u něj zůstává."
+    },
+    "excluded_folders": "Složky nezahrnuté v záloze",
+    "excluded_folders_hint": "Pokud je zde potřebujete, zkopírujte je sami."
+  },
+  "mode": {
+    "title": "Jak má tento server převzít zálohu?",
+    "suggested": "doporučeno",
+    "pair_again": "Aplikace a workery je po tomto přesunu nutné znovu spárovat.",
+    "old_server_running": "Starý server stále běží na adrese {address}. Před přesunem jej vypněte, nebo zvolte Kopírovat.",
+    "local_network_blocked": "camera.ui nemá povolen přístup k místní síti, takže nemohl zkontrolovat, zda starý server stále běží. Povolte jej v Nastavení systému → Soukromí a zabezpečení → Místní síť.",
+    "old_server_unchecked": "camera.ui nemohl zkontrolovat, zda starý server stále běží. Před přesunem jej vypněte, nebo zvolte Kopírovat."
+  },
+  "mode_name": {
+    "move": "Přesun",
+    "copy": "Kopie"
+  },
+  "mode_hint": {
+    "move": "Tento server zaujme místo starého. Starý server vypněte.",
+    "copy": "Oba servery zůstanou v provozu jako dva samostatné servery."
+  },
+  "result": {
+    "done": "Záloha obnovena.",
+    "undone": "Nastavení z doby před obnovením bylo vráceno.",
+    "plugins_missing": "Záloha obnovena. Některé pluginy se nepodařilo nainstalovat.",
+    "plugins_missing_hint": "Můžete to zkusit znovu v Nastavení → Záloha.",
+    "cloud_hint": "Přihlaste tento server k cameraui.com v Nastavení → Vzdálený přístup.",
+    "nvr_hint": "Pokud má NVR licenci, propojte jej poté v jeho nastavení znovu s cameraui.com.",
+    "failed": "Zálohu se nepodařilo obnovit.",
+    "rolled_back": "camera.ui se se zálohou nespustil. Předchozí nastavení bylo vráceno.",
+    "unknown": "camera.ui opět běží. Přihlaste se pro kontrolu výsledku."
+  },
+  "key": {
+    "required_title": "Vyžadován záložní klíč",
+    "required": "Tato záloha je šifrovaná. Zadejte záložní klíč serveru, ze kterého pochází.",
+    "wrong": "Tento klíč zálohu neotevře.",
+    "find_hint": "Najdete jej na starém serveru v Nastavení → Záloha nebo v uloženém souboru s klíčem.",
+    "open_file": "Otevřít soubor s klíčem",
+    "file_invalid": "Tento soubor neobsahuje záložní klíč.",
+    "open_backup": "Otevřít zálohu",
+    "title": "Záložní klíč",
+    "description": "Stažené zálohy a zálohy podle rozvrhu jsou šifrovány tímto klíčem. Jiný server je může otevřít pouze s ním, proto si uschovejte kopii na bezpečném místě.",
+    "save_file": "Uložit soubor s klíčem",
+    "saved_on": "Uloženo {date}.",
+    "not_saved_hint": "Uložte klíč mimo tento server, například do správce hesel.",
+    "reminder_title": "Uschovejte si záložní klíč",
+    "reminder": "Zálohy tohoto serveru jsou šifrované. Pokud dojde ke ztrátě tohoto serveru, budete tento klíč potřebovat k jejich otevření na jiném. Uložte si jej do správce hesel nebo si uschovejte soubor s klíčem.",
+    "confirm_saved": "Klíč mám uložený",
+    "file_text": "Tento klíč otevírá šifrované zálohy vašeho serveru camera.ui. Uchovávejte jej mimo server."
+  },
+  "plugin": {
+    "other_version": "Bude nainstalována verze {version}, verze {saved} na tomto camera.ui neběží.",
+    "unsupported": "Na tomto systému neběží, jeho kamery si ponechají své nastavení.",
+    "unavailable": "Nelze nainstalovat.",
+    "stays_on_worker": "Nadále běží na workeru {worker}.",
+    "left_on_worker": "Běžel na workeru {worker}, který zůstává u starého serveru. Jeho tamní data se nepřenášejí.",
+    "not_in_backup": "Není v záloze. Zůstane nainstalován, ale spustí se bez svého nastavení.",
+    "no_other_version": "Na tomto camera.ui neběží žádná jiná verze."
+  },
+  "plugin_issue": {
+    "not-in-registry": "Není v registru pluginů.",
+    "gone": "Verze {version} již není v registru k dispozici.",
+    "blocked": "Verze {version} je zablokována: {detail}",
+    "withdrawn": "Verze {version} byla autorem stažena.",
+    "needs-newer-server": "Verze {version} vyžaduje novější camera.ui.",
+    "built-for-older-server": "Verze {version} byla vytvořena pro starší camera.ui.",
+    "engine": "Verze {version} vyžaduje {engine} {required}.",
+    "platform": "Vyžaduje {platform}.",
+    "local": "Byl nainstalován ze souboru. Nainstalujte jej ze souboru znovu."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "menu": {
+    "open_plugin": "Otevřít plugin",
+    "open_sensors": "Zobrazit v senzorech",
+    "edit": "Upravit navigaci",
+    "switch_server": "Přepnout server",
+    "home_assistant": "Nabídka Home Assistant"
+  },
+  "group": {
+    "main": "Hlavní",
+    "manage": "Správa",
+    "personal": "Osobní"
+  },
+  "page": {
+    "about": "O aplikaci",
+    "metrics": "Metriky",
+    "appearance": "Vzhled",
+    "backup": "Záloha",
+    "camview": "Camview",
+    "console": "Konzole",
+    "logs": "Protokoly",
+    "home": "Domů",
+    "training": "Trénování",
+    "menu": "Nabídka",
+    "mqtt": "MQTT",
+    "streaming": "Streamování",
+    "permissions": "Oprávnění",
+    "remote_access": "Vzdálený přístup",
+    "terminal": "Terminál",
+    "users": "Uživatelé a role",
+    "instances": "Instance",
+    "workers": "Workery",
+    "updates": "Aktualizace",
+    "floorplan": "Půdorys"
+  },
+  "page_description": {
+    "account": "Správa vašeho účtu.",
+    "appearance": "Správa vzhledu a rozhraní aplikace.",
+    "backup": "Vytváření, plánování a obnova záloh.",
+    "notifications": "Správa pravidel oznámení a zařízení.",
+    "permissions": "Oprávnění zařízení pro mikrofon, polohu a oznámení.",
+    "mqtt": "Připojení camera.ui k MQTT brokeru.",
+    "streaming": "RTSP, ONVIF, WebRTC a porty.",
+    "assistant": "Chatujte se svými kamerami: model, nástroje a chování.",
+    "recordings": "Správa záznamů a možností úložiště.",
+    "remote_access": "Správa vzdáleného přístupu a nastavení připojení.",
+    "system": "Správa systému a sledování jeho stavu a úloh.",
+    "users": "Správa uživatelů, rolí a relací.",
+    "audit": "Nastavení doby uchovávání záznamů."
+  },
+  "not_found": {
+    "title": "Jejda!"
+  },
+  "about": {
+    "versions": "Verze"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "level": {
+    "info": "Info",
+    "warn": "Varování",
+    "error": "Chyba",
+    "debug": "Debug",
+    "log": "Protokol",
+    "fatal": "Kritická chyba",
+    "trace": "Trace"
+  },
+  "page": {
+    "clear_confirm": "Vymazat protokol?",
+    "cleared": "Protokol vymazán",
+    "beginning": "Začátek protokolu",
+    "jump_to_end": "Skočit na konec",
+    "new_lines": {
+      "one": "{count} nový řádek",
+      "few": "{count} nové řádky",
+      "many": "{count} nového řádku",
+      "other": "{count} nových řádků"
+    },
+    "gone_since": "Tato část protokolu již není k dispozici, začíná v {time}.",
+    "gone": "Tato část protokolu již není k dispozici.",
+    "not_found": "Zdroj protokolu nenalezen.",
+    "load_failed": "Protokol se nepodařilo načíst",
+    "all_sources": "Vše"
+  },
+  "console": {
+    "export": "Exportovat / sdílet",
+    "source_logs": "Protokoly",
+    "empty": "Zatím žádné záznamy v protokolu",
+    "empty_hint": "Nové záznamy se zde zobrazí hned po příchodu.",
+    "logging_off": "Protokolování je vypnuté",
+    "logging_off_hint": "Spusťte je tlačítkem vpravo dole.",
+    "start": "Spustit protokolování",
+    "stop": "Zastavit protokolování",
+    "copied": "Protokoly zkopírovány",
+    "cleared": "Protokoly vymazány",
+    "levels": "Úrovně",
+    "disconnected": "Spojení ztraceno. Opětovné připojování…",
+    "reconnected": "Opět připojeno."
+  },
+  "terminal": {
+    "new_tab": "Nová karta",
+    "tab_name": "Název karty",
+    "session_kept": "Relace běží i po opuštění",
+    "session_not_kept": "Relace se po opuštění ukončí",
+    "default_name": "Terminál {number}",
+    "closed": "Relace ukončena."
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "biometric": {
+    "sign_in": "Přihlásit se pomocí Face ID",
+    "reason": "Přihlášení do camera.ui",
+    "save_title": "Používat biometrické přihlašování?",
+    "save_description": "Uložte přihlašovací údaje do zabezpečeného úložiště tohoto zařízení, abyste se příště mohli přihlásit pomocí Face ID nebo Touch ID.",
+    "not_now": "Nyní ne",
+    "use_passcode": "Použít kód"
+  },
+  "sign_in": {
+    "submit": "Přihlásit se",
+    "remember_me": "Zapamatovat si mě",
+    "wrong_credentials": "Nesprávné uživatelské jméno nebo heslo",
+    "too_many_attempts": "Příliš mnoho pokusů. Zkuste to znovu později.",
+    "home_assistant_hint": "Tento server běží v Home Assistantu. Přihlaste se pomocí uživatele camera.ui: otevřete camera.ui v postranním panelu Home Assistantu a přidejte uživatele v Nastavení → Uživatelé.",
+    "restore_running": "Probíhá obnova zálohy. Přihlaste se po jejím dokončení.",
+    "restore_done": "Záloha obnovena. Přihlaste se pomocí účtu ze zálohy."
+  },
+  "authorize": {
+    "title": "Připojit aplikaci",
+    "request": "Tato aplikace chce používat camera.ui jako uživatel {user}.",
+    "tools_read": "Může používat nástroje asistenta, které pouze čtou.",
+    "tools_write": "Může používat nástroje asistenta, včetně těch, které provádějí změny.",
+    "redirect_web": "Poté budete přesměrováni zpět na tuto adresu:",
+    "redirect_local": "Poté budete přesměrováni zpět do aplikace v tomto zařízení:",
+    "warning": "Povolte to pouze v případě, že jste připojení právě sami zahájili.",
+    "deny": "Odmítnout",
+    "unnamed_app": "Aplikace bez názvu",
+    "done": "Hotovo. Tuto stránku můžete zavřít.",
+    "denied": "Přístup byl odepřen. Tuto stránku můžete zavřít.",
+    "expired": "Platnost tohoto požadavku vypršela. Zahajte připojení v aplikaci znovu.",
+    "unknown_client": "Tato aplikace zde není registrována. Zahajte připojení v aplikaci znovu.",
+    "invalid_redirect": "Aplikace vás chtěla přesměrovat na neregistrovanou adresu. Připojení bylo přerušeno.",
+    "mcp_disabled": "MCP je na tomto serveru vypnuté. Administrátor ho může zapnout v nastavení asistenta.",
+    "invalid_request": "Aplikace odeslala neúplný požadavek na přihlášení. Zahajte připojení v aplikaci znovu.",
+    "busy": "Právě čeká příliš mnoho přihlášení. Zkuste to znovu za několik minut."
+  },
+  "app_lock": {
+    "title": "Aplikace uzamčena",
+    "description": "Pro odemčení camera.ui se ověřte.",
+    "unlock": "Odemknout",
+    "unlock_reason": "Odemknout camera.ui"
+  },
+  "two_factor": {
+    "use_backup_code": "Použít záložní kód",
+    "backup_description": "Zadejte jeden ze svých 8místných záložních kódů.",
+    "backup_code": "Záložní kód",
+    "use_app": "Použít ověřovací aplikaci",
+    "description": "Zadejte 6místný kód z ověřovací aplikace.",
+    "invalid_code": "Neplatný kód, zkuste to znovu",
+    "verify": "Ověřit"
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "view": {
+    "delete_confirm": "Smazat tento pohled?",
+    "edit": "Upravit pohled",
+    "new": "Nový pohled",
+    "name_required": "Zadejte název",
+    "size_required": "Není vybrán žádný pohled",
+    "name_taken": "Pohled s tímto názvem již existuje",
+    "size": "Pohledy",
+    "added": "Pohled přidán",
+    "removed": {
+      "one": "Pohled odebrán",
+      "few": "{count} pohledy odebrány",
+      "many": "{count} pohledu odebráno",
+      "other": "{count} pohledů odebráno"
+    },
+    "updated": "Pohled aktualizován",
+    "find_object": "Najít objekt",
+    "delete": "Smazat pohled",
+    "hide_controls": "Skrýt ovládací prvky",
+    "show_controls": "Zobrazit ovládací prvky",
+    "empty": "Nejsou nastaveny žádné pohledy",
+    "empty_hint": "Vytvořte pohled pro sledování více kamer vedle sebe."
+  },
+  "player": {
+    "detections": "Detekce",
+    "detections_off": "Vypnuto",
+    "detections_on": "Zapnuto",
+    "hide_timeline": "Skrýt časovou osu",
+    "two_way_audio": "Obousměrné audio",
+    "show_timeline": "Zobrazit časovou osu",
+    "ai_descriptions": "Popisy AI",
+    "capture_snapshot": "Pořídit snímek",
+    "cast": "Přehrát na jiné obrazovce",
+    "cast_failed": "Promítání se nezdařilo",
+    "cast_started": "Přehrává se na {name}",
+    "relay_connected": "Připojeno přes relay cameraui.com",
+    "relay_suggestion": "Chybí přímé připojení, takže živý náhled má větší zpoždění. Může pomoci relay v Nastavení → Streamování.",
+    "expand": "Zvětšit",
+    "fast_forward": "Vpřed o 30 s",
+    "hide_pip": "Skrýt obraz v obraze",
+    "in_pip": "Přehrává se v obrazu v obraze",
+    "layers": "Vrstvy",
+    "rewind": "Zpět o 30 s",
+    "refresh_snapshot": "Obnovit snímek",
+    "show_pip": "Zobrazit obraz v obraze",
+    "speed": "Rychlost ({speed}×)",
+    "shrink": "Zmenšit",
+    "toggle_pip": "Přepnout obraz v obraze",
+    "heatmap": "Teplotní mapa",
+    "ask_assistant_prompt": "Co se právě děje na kameře {camera} a co dnes zaznamenala?",
+    "ask_assistant_prompt_playback": "Co se stalo na kameře {camera} kolem {time}? Ukaž mi obrázek z té chvíle a popiš, co vidíš."
+  },
+  "quality_info": {
+    "title": "Rozlišení",
+    "codec": "H.265 zde není podporován, zobrazuje se: {quality}",
+    "connection": "Pomalé připojení, zobrazuje se: {quality}",
+    "coverage": "Zde nenahráno: {from}. Zobrazuje se: {quality}",
+    "speed": "Pro zachování této rychlosti se zobrazuje: {quality}"
+  },
+  "quality": {
+    "auto": "Automaticky",
+    "low": "Nízké rozlišení",
+    "mid": "Střední rozlišení",
+    "high": "Vysoké rozlišení",
+    "snapshot": "Snímek"
+  },
+  "streaming_mode": {
+    "auto": "Automaticky",
+    "mse": "MSE",
+    "webrtc": "WebRTC",
+    "webrtc_tcp": "WebRTC přes TCP"
+  },
+  "error": {
+    "codec_unsupported": "Kodek není podporován",
+    "codec_unsupported_hint": "Toto zařízení nemůže tento stream přehrát.",
+    "recording_codec_unsupported_hint": "Toto zařízení nemůže tento záznam přehrát.",
+    "license_required": "Vyžadována licence",
+    "license_required_hint": "Přehrávání záznamů vyžaduje aktivní licenci NVR.",
+    "no_recording": "Žádný záznam",
+    "no_recording_hint": "V tuto dobu nebyl pořízen žádný záznam.",
+    "playback_failed": "Přehrávání se nezdařilo",
+    "playback_failed_hint": "Záznam se nepodařilo načíst.",
+    "reconnecting": "Opětovné připojování…",
+    "paused": "Stream pozastaven",
+    "paused_hint": "Kliknutím na stream pokračujte.",
+    "unavailable": "Stream není dostupný",
+    "unavailable_reason": "Stream není dostupný: {reason}",
+    "forbidden": "Žádný přístup k záznamům",
+    "forbidden_hint": "Váš účet nemá oprávnění přehrávat záznamy z této kamery.",
+    "live_forbidden": "Žádný přístup k živému náhledu",
+    "live_forbidden_hint": "Váš účet nemá oprávnění sledovat tuto kameru živě.",
+    "nvr_updating": "NVR plugin se aktualizuje",
+    "nvr_updating_hint": "Záznamy budou k dispozici po dokončení aktualizace."
+  },
+  "shortcut": {
+    "edit": "Upravit zkratky",
+    "finish_editing": "Ukončit úpravy",
+    "title": "Zkratky"
+  },
+  "ptz": {
+    "title": "PTZ",
+    "go_home": "Přejít do výchozí pozice",
+    "presets": "Předvolby",
+    "following": "Sleduje {target}"
+  },
+  "tile": {
+    "activity_like_view": "Podle zobrazení",
+    "add_camera": "Přidat kameru",
+    "activity_like_view_hint": "Dlaždice používá režim z lišty.",
+    "empty": "Prázdné místo",
+    "remove": "Odebrat místo",
+    "in_other_tile": "V jiné dlaždici",
+    "cameras": "Kamery v této dlaždici"
+  },
+  "edit": {
+    "in_view": "V tomto zobrazení",
+    "drag_hint": "Přetáhněte kameru na její místo, nebo na ni klikněte pro umístění na nejbližší volné místo.",
+    "tap_hint": "Podržte kameru a přetáhněte ji na volné místo, nebo na ni klepněte.",
+    "tab_view": "Zobrazení",
+    "change_grid_size": "Změnit velikost mřížky",
+    "remove_all_cameras": "Odebrat všechny kamery",
+    "add_all_cameras": "Přidat všechny kamery",
+    "arrange": "Přeuspořádat",
+    "arrange_automatically": "Uspořádat automaticky",
+    "fit_aspect_ratios": "Přizpůsobit poměry stran"
+  },
+  "picture": {
+    "title": "Obraz",
+    "live": "Živě",
+    "live_hint": "Zobrazuje stream podle nastaveného režimu aktivity.",
+    "snapshot_interval": "Snímek každých {duration}",
+    "fit": "Obraz v kartě"
+  },
+  "fit": {
+    "aspect": "Zachovat poměr stran",
+    "aspect_hint": "Černé pruhy, pokud má karta jiný tvar.",
+    "contain": "Přizpůsobit dovnitř",
+    "contain_hint": "Celý obraz v kartě, v případě potřeby černé pruhy.",
+    "cover": "Oříznout a vyplnit",
+    "cover_hint": "Vyplní kartu, ořízne okraje.",
+    "fill": "Roztáhnout na celou plochu",
+    "fill_hint": "Vyplní kartu, deformuje obraz."
+  },
+  "popup": {
+    "pin": "Ponechat otevřené",
+    "unpin": "Zavírat automaticky",
+    "open_in_app": "Otevřít v aplikaci",
+    "close_all": "Zavřít vše",
+    "mute": "Vypnout zvuk",
+    "unmute": "Zapnout zvuk"
+  }
+}

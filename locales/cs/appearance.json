@@ -1,0 +1,56 @@
+{
+  "navigation": {
+    "bottom_bar_pages_hint": "Zleva doprava. Nabídka je vždy poslední a zobrazuje všechny stránky.",
+    "settings_pages_hint": "Zobrazí stránky nastavení jako samostatnou skupinu v postranním panelu.",
+    "collapsible_group_hint": "Tuto skupinu lze v postranním panelu sbalit.",
+    "bottom_bar_pages": "Stránky na liště",
+    "settings_pages": "Stránky nastavení v navigaci",
+    "title": "Navigace",
+    "description": "Co zobrazuje postranní panel a které jeho skupiny lze sbalit. Rozvržení se ukládá k vašemu účtu.",
+    "bottom_bar_description": "Které stránky zobrazuje lišta dole na obrazovce. Rozvržení se ukládá k vašemu účtu."
+  },
+  "interface": {
+    "start_page_hint": "Stránka zobrazená po přihlášení a při otevření camera.ui.",
+    "settings_page_hint": "Výchozí stránka zobrazená při otevření nastavení.",
+    "table_rows_hint": "Kolik řádků tabulka zobrazuje na stránku.",
+    "sidebar_collapsed_hint": "Ponechá postranní panel sbalený i na větších obrazovkách.",
+    "home_page_hint": "Kterou stránku zobrazí Domů na tomto zařízení jako první.",
+    "start_page": "Úvodní stránka",
+    "settings_page": "Výchozí stránka nastavení",
+    "table_rows": "Řádků tabulky na stránku",
+    "sidebar_collapsed": "Ponechat postranní panel sbalený",
+    "home_page": "Domů se otevírá s",
+    "title": "Rozhraní",
+    "description": "Úvodní stránky, velikost tabulek a postranní panel camera.ui na tomto zařízení. Ostatní zařízení si zachovají vlastní nastavení."
+  },
+  "theme": {
+    "system_hint": "Řídí se světlým nebo tmavým režimem vašeho zařízení.",
+    "system": "Podle systému",
+    "title": "Motiv",
+    "description": "Barvy camera.ui na tomto zařízení. Při zapnutém nastavení podle systému se řídí světlým nebo tmavým režimem vašeho zařízení.",
+    "light": "Světlý",
+    "dark": "Tmavý"
+  },
+  "collapsible_group": {
+    "main": "„Hlavní“ sbalitelné",
+    "manage": "„Správa“ sbalitelné",
+    "system": "„Systém“ sbalitelné",
+    "settings": "„Nastavení“ sbalitelné"
+  },
+  "language": {
+    "system": "Jazyk zařízení",
+    "title": "Jazyk",
+    "description": "Jazyk rozhraní pro vašeho uživatele. Oznámení chodí v jazyce instance, který najdete v nastavení v části Systém."
+  },
+  "picture_in_picture": {
+    "title": "Obraz v obraze",
+    "description": "Ponechá obraz spuštěný v malém okénku při opuštění aplikace. Platí pouze pro toto zařízení.",
+    "live": "Živý náhled",
+    "live_hint": "Spustí se, když opustíte aplikaci během živého náhledu kamery.",
+    "recordings_hint": "Spustí se, když opustíte aplikaci během přehrávání záznamu.",
+    "privacy_zones": "Kamery se zónami soukromí",
+    "privacy_zones_hint": "Malé okno zobrazuje obraz bez černých ploch.",
+    "app_lock": "I při zamčené aplikaci",
+    "app_lock_hint": "Obraz zůstane viditelný, i když je aplikace zamčená."
+  }
+}

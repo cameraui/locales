@@ -1,0 +1,111 @@
+{
+  "page": {
+    "title": "Protokol auditu",
+    "description": "Kdo co a kdy změnil, včetně odmítnutých pokusů a neúspěšných přihlášení.",
+    "empty": "Zatím nic nezaznamenáno",
+    "empty_hint": "Zde se zobrazují změny, přihlášení a odmítnuté pokusy.",
+    "no_matches": "Žádné odpovídající záznamy",
+    "no_matches_hint": "Odeberte filtr, abyste viděli více.",
+    "search": "Jméno, zařízení nebo adresa",
+    "show": "Zobrazit v protokolu auditu",
+    "settings": "Nastavení protokolu auditu",
+    "open": "Otevřít protokol auditu",
+    "kept": {
+      "one": "Záznamy se uchovávají {count} den.",
+      "few": "Záznamy se uchovávají {count} dny.",
+      "many": "Záznamy se uchovávají {count} dne.",
+      "other": "Záznamy se uchovávají {count} dní."
+    }
+  },
+  "filter": {
+    "user": "Všichni uživatelé",
+    "camera": "Všechny kamery",
+    "area": "Všechny oblasti",
+    "result": "Všechny výsledky",
+    "period": "Kdykoliv",
+    "account": "Přihlášení a účet"
+  },
+  "period": {
+    "today": "Dnes",
+    "week": "Posledních 7 dní",
+    "month": "Posledních 30 dní"
+  },
+  "result": {
+    "done": "Hotovo",
+    "refused": "Odmítnuto",
+    "failed": "Nezdařilo se",
+    "unknown": "Odesláno"
+  },
+  "via": {
+    "token": "API token",
+    "app": "Připojená aplikace",
+    "assistant": "Asistent",
+    "session": "Zařízení"
+  },
+  "field": {
+    "area": "Oblast",
+    "call": "Volání",
+    "fields": "Změněná pole",
+    "changes": "Změny",
+    "repeated_label": "Opakováno",
+    "cameras": "Kamery",
+    "targets": "Týká se",
+    "unknown_user": "Neznámý uživatel",
+    "repeated": {
+      "one": "{count}krát do {time}",
+      "few": "{count}krát do {time}",
+      "many": "{count}krát do {time}",
+      "other": "{count}krát do {time}"
+    }
+  },
+  "detail": {
+    "same_user": "Vše od tohoto uživatele",
+    "same_camera": "Vše k této kameře",
+    "unread": "Podrobnosti tohoto volání nelze přečíst."
+  },
+  "retention": {
+    "days": "Uchovávat záznamy (dny)",
+    "hint": "Starší záznamy budou smazány.",
+    "saved": "Uloženo"
+  },
+  "verb": {
+    "viewed": "{area}: zobrazeno",
+    "added": "{area}: přidáno nebo spuštěno",
+    "changed": "{area}: změněno",
+    "removed": "{area}: odebráno"
+  },
+  "action": {
+    "sign_in": "Přihlášení",
+    "sign_in_failed": "Přihlášení se nezdařilo",
+    "sign_out": "Odhlášení",
+    "session_ended": "Odhlášení zařízení",
+    "password_reset": "Obnovení hesla",
+    "preview_started": "Zobrazení camera.ui jako jiný uživatel",
+    "token_created": "Vytvoření API tokenu",
+    "user_added": "Přidání uživatele",
+    "user_changed": "Změna uživatele",
+    "user_removed": "Odebrání uživatele",
+    "role_added": "Vytvoření role",
+    "role_changed": "Změna role",
+    "role_removed": "Smazání role",
+    "camera_added": "Přidání kamery",
+    "camera_removed": "Odebrání kamery",
+    "sensor_switched": "Přepnutí senzoru",
+    "share_added": "Sdílení kamery",
+    "share_removed": "Zrušení odkazu ke sdílení",
+    "recordings_exported": "Export záznamů",
+    "recordings_deleted": "Smazání záznamů nebo událostí",
+    "recordings_locked": "Změna nebo uzamčení záznamů",
+    "automation_run": "Spuštění automatizace",
+    "plugin_installed": "Instalace pluginu",
+    "plugin_removed": "Odebrání pluginu",
+    "plugin_restarted": "Restart pluginu",
+    "backup_created": "Vytvoření zálohy",
+    "backup_restored": "Obnovení zálohy",
+    "backup_downloaded": "Stažení zálohy",
+    "backup_key_loaded": "Načtení klíče zálohy",
+    "server_restarted": "Restart serveru",
+    "updates_installed": "Instalace aktualizací",
+    "terminal_opened": "Otevření terminálu"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "placement": {
+    "local": "Běží na masteru",
+    "pending": "Umisťuje se na {worker}",
+    "provisioning": "Instaluje se na {worker}",
+    "provisioning_version": "Instaluje se verze {version} na {worker}",
+    "starting": "Spouští se na {worker}",
+    "adopting": "Znovu se připojuje k {worker}",
+    "bound": "Běží na {worker}",
+    "restarting": "Restartuje se na {worker}",
+    "held": "Čeká se na {worker} od {time}",
+    "held_until": "Čeká se na {worker} do {time}",
+    "releasing": "Zastavuje se na {worker}",
+    "failed": "Na {worker} se nezdařilo",
+    "waiting": "Čeká se na worker {worker}"
+  },
+  "settings": {
+    "address_required": "Nebyla zjištěna žádná adresa LAN. Před aktivací workerů nastavte adresu masteru ručně.",
+    "title": "Konfigurace",
+    "enable": "Zapnout workery",
+    "enable_hint": "Umožněte ostatním strojům připojit se jako workery a převzít dekódování videí nebo pluginy.",
+    "connection_port": "Port pro připojení workeru",
+    "master_address": "Adresa masteru",
+    "master_address_hint": "Adresa, kterou workery používají k dosažení tohoto masteru (IP adresa LAN nebo hostname).",
+    "master_address_placeholder": "např. 192.168.1.10",
+    "ok": "OK",
+    "port_change_warning": "Po změně portu je nutné spárované workery spárovat znovu.",
+    "server_addresses_hint": "Které IP adresy workeru používají pluginy na něm běžící, například HomeKit. Prázdné znamená všechny."
+  },
+  "assign": {
+    "cameras": "Přiřazení kamer",
+    "cameras_description": "Přesuňte dekódování videa kamery na worker, abyste rozložili zátěž CPU. Ponechte na \"Místní\" pro dekódování na tomto masteru. Detekce běží tam, kde běží detekční plugin.",
+    "incompatible": "nekompatibilní",
+    "local": "Místní",
+    "plugins": "Přiřazení pluginů",
+    "plugins_description": "Spusťte celý plugin na workeru namísto tohoto masteru, např. detektor vyžadující hardware, který tomuto masteru chybí, nebo dostupný pouze na jiné platformě. Worker plugin nainstaluje a spustí; zde jej stále konfigurujete jako obvykle. Jsou nabízeni pouze kompatibilní workery.",
+    "local_only": "Nainstalováno ze souboru, běží pouze na tomto masteru",
+    "fallback": "Záložní",
+    "fallback_hint": "Spustit na tomto masteru, dokud je worker pryč",
+    "fallback_unavailable": "Tento master nemůže tento plugin spustit",
+    "fallback_no_worker": "Pouze s přiřazeným workerem"
+  },
+  "page": {
+    "frame_link_hint": "Snímky putují po síti do {plugin} ({host}): {types}",
+    "no_workers": "Žádné workery nejsou k dispozici",
+    "platform": "Platforma",
+    "edit": "Upravit worker",
+    "restart": "Restartovat worker",
+    "workloads": "Úlohy",
+    "not_running": "Neběží",
+    "connections_blocked": "Workery se nemohou připojit: {error}. camera.ui se pokouší o připojení."
+  },
+  "pairing": {
+    "generate_code": "Vygenerovat párovací kód",
+    "title": "Spárovat nový worker",
+    "description": "Vygenerujte párovací kód a spusťte s ním worker. Každý kód funguje pro jeden worker. Interní message broker se při párování workeru krátce restartuje.",
+    "code": "Párovací kód",
+    "desktop_address": "Adresa masteru pro desktopovou aplikaci",
+    "desktop_address_hint": "Desktopová aplikace jako worker používá tuto adresu a párovací kód.",
+    "expires": "Vyprší za {duration}, jednorázové použití",
+    "snippet": "Konfigurace workeru",
+    "snippet_hint": "Vložte do souboru camera.ui.yaml workeru, poté jej spusťte příkazem \"cameraui --worker run\".",
+    "replaces": "Nahrazuje",
+    "replaces_none": "Nový worker",
+    "replaces_hint": "Vyžaduje se pouze tehdy, když zařízení nahrazuje existující worker. Kód poté převezme tento worker.",
+    "fingerprint": "Otisk masteru",
+    "fingerprint_hint": "Worker při párování zaznamená stejný otisk.",
+    "expired": "Vypršela platnost, vygenerujte nový kód"
+  },
+  "delete": {
+    "title": "Odebrat worker",
+    "confirm": "Odebrat \"{name}\"? Již se nebude moci připojit a jeho kamery poběží opět na tomto stroji. Interní message broker se krátce restartuje."
+  },
+  "update": {
+    "needed": "Worker běží na verzi {version}, aktualizujte jej tak, aby odpovídal serveru",
+    "available": "K dispozici je aktualizace na v{version}",
+    "action": "Aktualizovat na {version}",
+    "action_short": "Aktualizovat worker",
+    "running": "Aktualizuje se, po dokončení se worker restartuje",
+    "failed": "Aktualizace se nezdařila: {error}",
+    "installing": "Instaluje se aktualizace",
+    "staged": "Aktualizace nainstalována, restartuje se",
+    "restarting": "Restartuje se kvůli aktualizaci",
+    "rolled_back": "Aktualizace na {version} byla vrácena zpět: {reason}",
+    "not_applied": "Aktualizace na {version} nebyla použita: {reason}"
+  },
+  "state": {
+    "expected": "Připojování",
+    "unreachable": "Nedostupný",
+    "restarting": "Restartuje se",
+    "outdated": "Zastaralý",
+    "releasing": "Uvolňuje se",
+    "released": "Zakázáno",
+    "conflict": "Běží dvakrát"
+  },
+  "state_detail": {
+    "unreachable": "Nedostupný od {time}",
+    "no_answers": "Odpovědi nepřicházejí",
+    "offline": "Offline od {time}",
+    "outdated": "Zastaralý: v{version}, je nutná aktualizace",
+    "conflict": "{name} běží na dvou zařízeních",
+    "moves_at": "Od {time} jeho úkoly běží jinde"
+  },
+  "workload": {
+    "provisioning": "Instaluje se",
+    "spawning": "Spouští se",
+    "running": "Běží",
+    "stopping": "Zastavuje se",
+    "backoff": "Čeká se na restart",
+    "stopped": "Zastaveno",
+    "failed": "Selhalo"
+  },
+  "move": {
+    "running": "Přesouvá se {name} na {host}",
+    "running_local": "Přesouvá se {name} na tento master",
+    "title": {
+      "one": "Přesunout plugin",
+      "few": "Přesunout pluginy",
+      "many": "Přesunout pluginy",
+      "other": "Přesunout pluginy"
+    },
+    "confirm": "Přesunout {plugin} z {from} do {to}? Soubory, které si ponechá na {from}, tam zůstanou, jako například stažené modely. Na {to} se spustí bez nich.",
+    "confirm_many": "Přesunout tyto pluginy? Soubory, které si ponechají na svém současném hostiteli, tam zůstanou, jako například stažené modely. Na novém hostiteli se spustí bez nich.",
+    "item": "{plugin} z {from} do {to}",
+    "action": "Přesunout"
+  },
+  "state_reason": {
+    "no_answers": "Worker je přítomen, ale neodpovídá",
+    "not_answering": "Neodpovídá",
+    "not_connected": "Nepřipojil se po spuštění camera.ui",
+    "not_back": "Po restartu se nevrátil",
+    "updating": "Restartuje se kvůli aktualizaci",
+    "stopped": "Byl zastaven",
+    "asleep": "Přešel do režimu spánku"
+  },
+  "placement_reason": {
+    "offline": "Worker je offline",
+    "outdated": "Worker vyžaduje aktualizaci",
+    "conflict": "Worker běží na dvou zařízeních",
+    "disabled": "Worker je zakázán",
+    "failed": "Na tomto workeru selhalo",
+    "capability": "Worker není pro tento účel nastaven",
+    "no_address": "V nastavení workeru chybí adresa masteru",
+    "platform": "Plugin neběží na systému tohoto workeru",
+    "plugin_api": "Verze pluginu a workeru se neshodují",
+    "downloading": "Stahuje se",
+    "dependencies": "Instalují se závislosti"
+  }
+}

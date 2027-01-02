@@ -1,0 +1,310 @@
+{
+  "outlet": {
+    "in_use": "Používá se",
+    "on": "Zapnuto",
+    "off": "Vypnuto"
+  },
+  "thermostat": {
+    "heating_to": "Vytápění na {value}",
+    "cooling_to": "Chlazení na {value}",
+    "keeping": "Udržuje {value}",
+    "humidity": "Vlhkost {value}",
+    "off": "Vypnuto",
+    "heat": "Vytápění",
+    "cool": "Chlazení",
+    "heat_cool": "Vytápění a chlazení",
+    "auto": "Automaticky",
+    "dry": "Sušení",
+    "fan_only": "Pouze ventilátor",
+    "idle": "Nečinný",
+    "heating": "Vytápí",
+    "cooling": "Chladí",
+    "drying": "Suší",
+    "fan": "Ventilátor",
+    "preheating": "Předhřívání",
+    "defrosting": "Odmrazování"
+  },
+  "humidifier": {
+    "keeping": "Udržuje {value}",
+    "humidifying_to": "Zvlhčování na {value}",
+    "drying_to": "Sušení na {value}",
+    "off": "Vypnuto",
+    "idle": "Nečinný",
+    "humidifying": "Zvlhčuje",
+    "drying": "Suší",
+    "on": "Zapnuto"
+  },
+  "shared": {
+    "current": "Aktuálně",
+    "current_value": "Nyní {value}",
+    "all_clear": "Vše v pořádku",
+    "ready": "Připraveno",
+    "camera_disabled": "Kamera zakázána",
+    "on": "Zapnuto",
+    "off": "Vypnuto"
+  },
+  "valve": {
+    "closes_in": "Zavře se za {duration}",
+    "open": "Otevřeno",
+    "closed": "Zavřeno",
+    "opening": "Otevírá se",
+    "closing": "Zavírá se",
+    "on": "Zapnuto",
+    "off": "Vypnuto"
+  },
+  "chime": {
+    "playing": "Přehrává se",
+    "rang": "Zazvoněno",
+    "off": "Vypnuto",
+    "ringing": "Zvoní",
+    "ready": "Připraveno"
+  },
+  "ptz": {
+    "moving": "Pohybuje se",
+    "ready": "Připraveno"
+  },
+  "fan": {
+    "speed_step": "Rychlost {step} z {total}",
+    "oscillating": "Osciluje",
+    "forward": "Vpřed",
+    "reverse": "Vzad",
+    "on": "Zapnuto",
+    "off": "Vypnuto"
+  },
+  "mediaPlayer": {
+    "muted": "Ztlumeno",
+    "off": "Vypnuto",
+    "on": "Zapnuto",
+    "idle": "Nečinný",
+    "playing": "Přehrává se",
+    "paused": "Pozastaveno",
+    "buffering": "Ukládá se do vyrovnávací paměti",
+    "tv": "Televize",
+    "speaker": "Reproduktor",
+    "receiver": "Receiver",
+    "projector": "Projektor"
+  },
+  "scene": {
+    "ran": "Spuštěno",
+    "ran_ago": "Spuštěno před {ago}",
+    "ready": "Připraveno",
+    "running": "Spuštěno"
+  },
+  "doorbell": {
+    "rang": "Zazvoněno",
+    "ringing": "Zvoní",
+    "ready": "Připraveno",
+    "idle": "Nečinný"
+  },
+  "lock": {
+    "secured": "Zamčeno",
+    "unsecured": "Odemčeno",
+    "unknown": "Neznámý",
+    "jammed": "Zablokováno",
+    "locking": " Zamyká se…",
+    "unlocking": "Odemyká se…"
+  },
+  "garage": {
+    "open": "Otevřeno",
+    "closed": "Zavřeno",
+    "opening": "Otevírá se",
+    "closing": "Zavírá se",
+    "stopped": "Zastaveno",
+    "obstructed": "Překážka"
+  },
+  "securitySystem": {
+    "stay_arm": "Doma",
+    "away_arm": "Pryč",
+    "night_arm": "Noc",
+    "disarmed": "Deaktivováno",
+    "alarm_triggered": "Alarm spuštěn",
+    "arming": "Aktivuje se…",
+    "disarming": "Deaktivuje se…"
+  },
+  "battery": {
+    "not_chargeable": "Nelze nabíjet",
+    "not_charging": "Nenabíjí se",
+    "charging": "Nabíjí se",
+    "full": "Plně nabito",
+    "low": "Nízká"
+  },
+  "button": {
+    "single": "Jedno stisknutí",
+    "double": "Dvojité stisknutí",
+    "long": "Dlouhé stisknutí",
+    "idle": "Nečinný"
+  },
+  "access": {
+    "granted": "Přístup povolen",
+    "denied": "Přístup odepřen",
+    "fingerprint": "Otisk prstu",
+    "nfc": "NFC",
+    "pin": "PIN",
+    "face": "Obličej",
+    "app": "Aplikace",
+    "idle": "Nečinný"
+  },
+  "airQuality": {
+    "excellent": "Výborná",
+    "good": "Dobrá",
+    "fair": "Uspokojivá",
+    "inferior": "Podprůměrná",
+    "poor": "Špatná"
+  },
+  "light": {
+    "temperature": "Bílá",
+    "color": "Barva",
+    "on": "Zapnuto",
+    "off": "Vypnuto"
+  },
+  "cover": {
+    "open": "Otevřeno",
+    "closed": "Zavřeno",
+    "opening": "Otevírá se",
+    "closing": "Zavírá se",
+    "stopped": "Zastaveno",
+    "obstructed": "Překážka"
+  },
+  "airPurifier": {
+    "inactive": "Vypnuto",
+    "idle": "Nečinný",
+    "purifying": "Čistí",
+    "on": "Zapnuto",
+    "off": "Vypnuto",
+    "change_filter": "Vyměnit filtr"
+  },
+  "waterHeater": {
+    "off": "Vypnuto",
+    "eco": "Eco",
+    "electric": "Elektrický",
+    "gas": "Plyn",
+    "heat_pump": "Tepelné čerpadlo",
+    "high_demand": "Vysoký odběr",
+    "performance": "Výkon",
+    "auto": "Automaticky",
+    "heat": "Vytápění",
+    "on": "Zapnuto",
+    "away": "Pryč"
+  },
+  "vacuum": {
+    "cleaning": "Čistí",
+    "docked": "V doku",
+    "idle": "Nečinný",
+    "paused": "Pozastaveno",
+    "returning": "Vrací se",
+    "error": "Chyba"
+  },
+  "lawnMower": {
+    "mowing": "Seče",
+    "docked": "V doku",
+    "paused": "Pozastaveno",
+    "returning": "Vrací se",
+    "error": "Chyba"
+  },
+  "humidity": {
+    "dry": "Sucho",
+    "comfortable": "Pohodlné",
+    "humid": "Vlhko"
+  },
+  "illuminance": {
+    "dark": "Tma",
+    "dim": "Šero",
+    "bright": "Světlo"
+  },
+  "carbonDioxide": {
+    "good": "Dobrá",
+    "fair": "Uspokojivá",
+    "poor": "Špatná"
+  },
+  "contact": {
+    "open": "Otevřeno",
+    "closed": "Zavřeno"
+  },
+  "switch": {
+    "on": "Zapnuto",
+    "off": "Vypnuto"
+  },
+  "siren": {
+    "on": "Zapnuto",
+    "off": "Vypnuto"
+  },
+  "power": {
+    "on": "Zapnuto",
+    "off": "Vypnuto"
+  },
+  "occupancy": {
+    "occupied": "Obsazeno",
+    "empty": "Prázdno"
+  },
+  "display": {
+    "empty": "Prázdné"
+  },
+  "motion": {
+    "detected": "Zjištěno",
+    "idle": "Neaktivní"
+  },
+  "object": {
+    "detected": "Zjištěno",
+    "idle": "Neaktivní"
+  },
+  "audio": {
+    "detected": "Zjištěno",
+    "idle": "Neaktivní"
+  },
+  "face": {
+    "detected": "Zjištěno",
+    "idle": "Neaktivní"
+  },
+  "licensePlate": {
+    "detected": "Zjištěno",
+    "idle": "Neaktivní"
+  },
+  "classifier": {
+    "detected": "Zjištěno",
+    "idle": "Neaktivní"
+  },
+  "gas": {
+    "detected": "Zjištěno",
+    "clear": "V pořádku"
+  },
+  "carbonMonoxide": {
+    "detected": "Zjištěno",
+    "clear": "V pořádku"
+  },
+  "heat": {
+    "detected": "Zjištěno",
+    "clear": "V pořádku"
+  },
+  "cold": {
+    "detected": "Zjištěno",
+    "clear": "V pořádku"
+  },
+  "vibration": {
+    "detected": "Zjištěno",
+    "clear": "V pořádku"
+  },
+  "tamper": {
+    "detected": "Zjištěno",
+    "clear": "V pořádku"
+  },
+  "problem": {
+    "detected": "Zjištěno",
+    "clear": "V pořádku"
+  },
+  "glassBreak": {
+    "clear": "V pořádku",
+    "detected": "Rozbití skla"
+  },
+  "smoke": {
+    "detected": "Zjištěn kouř",
+    "clear": "Bez kouře"
+  },
+  "leak": {
+    "detected": "Zjištěn únik",
+    "clear": "Bez úniku"
+  },
+  "presence": {
+    "home": "Doma",
+    "away": "Pryč"
+  }
+}

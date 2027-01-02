@@ -1,0 +1,93 @@
+{
+  "direct": {
+    "no_address": "Odpojeno",
+    "through_cloudflare_hint": "Poskytne tomuto serveru veřejnou adresu prostřednictvím Cloudflare.",
+    "own_domain_hint": "Použijte vlastní doménu směřující na HTTPS port tohoto serveru přes DNS nebo reverzní proxy.",
+    "through_cloudflare": "Cloudflare",
+    "own_domain": "Vlastní doména",
+    "title": "Přímé připojení",
+    "description": "Vaše vlastní veřejná adresa pro tento server prostřednictvím tunelu Cloudflare nebo vlastní domény. Pokud je zapnutý cloudový přístup, zůstane tato možnost také aktivní.",
+    "enabled_hint": "Poskytne tomuto serveru veřejnou adresu, aby byl dostupný mimo vaši síť.",
+    "kept_on": "Zůstane zapnuto, dokud je zapnutý cloudový přístup.",
+    "own_address_unreachable": "Vaše vlastní adresa je nedostupná. Zkontrolujte ji, do té doby bude připojení probíhat přes Cloudflare.",
+    "external_url": "Externí URL",
+    "external_url_hint": "Veřejná adresa, na které je tento server právě dosažitelný.",
+    "method": "Způsob připojení"
+  },
+  "cloud": {
+    "unregister_confirm": "Zrušit registraci tohoto serveru v camera.ui Cloud?",
+    "enable_confirm": "Zapnout cloudový přístup? Vaše aplikace pak tento server najdou odkudkoliv. Bez vlastní adresy bude připojení probíhat přes Cloudflare.",
+    "enable_after_pairing_confirm": "Cloudový přístup je stále vypnutý. Zapnout ho, aby vaše aplikace našly tento server i mimo domov? Bez vlastní adresy bude připojení probíhat přes Cloudflare.",
+    "disable_remote_confirm": "Vypnout cloudový přístup? Právě jste přes něj připojeni, takže vaše relace skončí a budete přesměrováni na přihlášení ke cloudu.",
+    "disable_local_confirm": "Vypnout cloudový přístup? Vzdálené relace přihlášené přes camera.ui Cloud budou ukončeny. Místní připojení zůstanou zachována.",
+    "register_server": "Registrovat server",
+    "unregister": "Zrušit registraci",
+    "unregister_server": "Zrušit registraci serveru",
+    "enabled_hint": "Zapne cloudový přístup pro tento server.",
+    "server_registered": "Server registrován",
+    "server_unregistered": "Registrace serveru zrušena",
+    "server_name_saved": "Název serveru uložen",
+    "title": "Cloud",
+    "description": "Zaregistrujte tento server ke svému účtu camera.ui a přistupujte k němu odkudkoliv bez nutnosti nastavování routeru. Mobilní aplikace jej využívají mimo domov.",
+    "registration_hint": "Zda je tento server registrován v camera.ui Cloud pro vzdálený přístup.",
+    "server_name_hint": "Vlastní název pro tento server zobrazený v přehledu cloudu.",
+    "tunnel": "Tunel",
+    "tunnel_hint": "Zda je tento server připojen k camera.ui Cloud. Vaše aplikace to potřebují k jeho nalezení mimo domov.",
+    "tunnel_connected": "Připojeno",
+    "tunnel_disconnected": "Odpojeno",
+    "not_registered": "Neregistrováno",
+    "reconnect_needed": "Vyžadováno opětovné ověření",
+    "registered": "Registrováno"
+  },
+  "cloudflare": {
+    "connect": "Připojit Cloudflare",
+    "quick_hint": "Dočasný tunel bez účtu Cloudflare.",
+    "token_hint": "Vlastní doména pomocí tokenu tunelu z panelu Cloudflare.",
+    "managed_hint": "Vlastní doména připojená přihlášením do Cloudflare. Tunel a DNS se nastaví automaticky.",
+    "quick_viewers_hint": "Při sledování zvenčí zhruba čtyřmi diváky současně je stabilnější pojmenovaný tunel.",
+    "hostname_hint": "Doména již musí být ve vašem účtu Cloudflare nastavená jako zóna.",
+    "tunnel_token_hint": "Z panelu Cloudflare.",
+    "tunnel_id_hint": "ID právě aktivního tunelu.",
+    "tunnel_token_stored_hint": "Token je uložen. Ponechte prázdné pro zachování nebo zadejte nový pro jeho nahrazení.",
+    "authorize_hint": "Otevřete níže uvedenou URL v prohlížeči a autorizujte zónu pro \"{hostname}\".",
+    "creating_tunnel": "Vytváří se tunel…",
+    "setting_dns": "Nastavuje se DNS záznam pro {hostname}…",
+    "url": "Cloudflare URL",
+    "variant": "Varianta Cloudflare",
+    "quick": "Rychlý tunel",
+    "token": "Pojmenovaný tunel (token)",
+    "managed": "Pojmenovaný tunel (OAuth)",
+    "tunnel_id": "ID tunelu",
+    "tunnel_token": "Token tunelu",
+    "waiting_for_authorization": "Čeká se na autorizaci…",
+    "protocol_hint": "Způsob připojení tunelu k Cloudflare.",
+    "protocol_auto": "Automaticky"
+  },
+  "network": {
+    "server_addresses_hint": "Které IP adresy tohoto stroje mohou aplikace používat a kde jsou nabízeny streamy z kamer. Prázdné pole znamená všechny. Vynechání VPN adresy zde přeruší streamování přes tuto VPN.",
+    "local_address_hint": "Název, který vaše síť překládá, například za reverzní proxy. Aplikace jej upřednostňují před obyčejnou IP adresou, pokud odpovídá. Vyžaduje certifikát odpovídající názvu a propouštění WebSocket připojení. Streamy z kamer nadále používají IP adresy uvedené výše.",
+    "server_addresses": "Adresy serveru",
+    "local_address": "Místní adresa",
+    "title": "Síť",
+    "description": "Jak aplikace a prohlížeče přistupují k tomuto serveru ve vaší síti. Adresy také určují, kde jsou nabízeny streamy z kamer, místní adresa určuje pouze to, s čím komunikují aplikace."
+  },
+  "pairing": {
+    "expired": "Párovací kód vypršel, zkuste to znovu",
+    "denied": "Párování bylo zamítnuto",
+    "instructions": "Naskenujte QR kód nebo otevřete párovací URL níže v prohlížeči a přihlaste se ke svému účtu camera.ui.",
+    "code": "Párovací kód",
+    "code_hint": "Platí po omezenou dobu. QR kód a párovací URL ho již obsahují.",
+    "url": "Párovací URL",
+    "waiting": "Čeká se na potvrzení… ({remaining})"
+  },
+  "connection": {
+    "test_succeeded": "Test připojení prošel",
+    "test_failed": "Test připojení selhal: {message}",
+    "title": "Stav připojení"
+  },
+  "connection_type": {
+    "local": "Místní",
+    "lan": "Místní síť",
+    "external": "Vzdálené"
+  }
+}

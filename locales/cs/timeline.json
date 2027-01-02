@@ -1,0 +1,55 @@
+{
+  "page": {
+    "fine_scrubbing": "Jemné posouvání",
+    "from_to": "Od {from} do {to}",
+    "since": "od {time}",
+    "jump_to_event": "Přejít na událost",
+    "choose_date": "Zvolit datum",
+    "jump": "Přejít",
+    "views": "Zobrazení",
+    "trim_start": "Začátek: {time}",
+    "trim_end": "Konec: {time}"
+  },
+  "notice": {
+    "camera_offline": "Žádný záznam",
+    "storage_paused": "Záznam pozastaven",
+    "recording_error": "Záznam selhal",
+    "recording_lost": "Záznam ztracen",
+    "privacy_mode": "Režim soukromí",
+    "recorded_elsewhere": "Na jiném hostiteli",
+    "mixed": "Prušení"
+  },
+  "quality": {
+    "high": "Vysoká",
+    "mid": "Střední",
+    "low": "Nízká"
+  },
+  "notice_text": {
+    "plugin_started": "NVR plugin spuštěn",
+    "storage_missing": "Cesta k úložišti chybí, nahrává se do výchozí složky",
+    "camera_offline": "Kamera je offline, bez záznamu",
+    "server_offline": "Žádný záznam, camera.ui není dosažitelné",
+    "quality_missing": "Záznam bez kvality: {qualities}",
+    "storage_full": "Úložiště je plné, záznam pozastaven",
+    "storage_unreachable": "Cesta k úložišti je nedostupná, záznam pozastaven",
+    "lost": "Disk je příliš pomalý, bez záznamu",
+    "quality_lost": "Disk je příliš pomalý, bez kvality: {qualities}",
+    "lost_duration": "Disk je příliš pomalý, {duration} nenahráno",
+    "recorded_on_worker": "Zaznamenáno na workeru {worker}, zde se nezobrazuje",
+    "recorded_on_server": "Zaznamenáno na serveru camera.ui, zde se nezobrazuje",
+    "requested": "Záznam na vyžádání ({qualities})",
+    "requested_automation": "Záznam na vyžádání ({qualities}), spuštěno automatizací {automation}",
+    "requested_locked": "Záznam na vyžádání ({qualities}), uzamčeno",
+    "recording_error": "Záznam se nezdařil: {error}",
+    "quality_lost_duration": "Disk je příliš pomalý, {duration} bez kvality: {qualities}",
+    "requested_automation_locked": "Záznam na vyžádání ({qualities}), spuštěno automatizací {automation}, uzamčeno"
+  },
+  "filter": {
+    "title": "Filtr",
+    "by_zone": "Filtrovat podle zóny",
+    "by_zone_hint": "Označte oblasti na obrazu kamery.",
+    "matches_only": "Pouze shody",
+    "scope_camera": "Pouze zobrazená kamera",
+    "scope_all": "Všechny kamery v zobrazení"
+  }
+}

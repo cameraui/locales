@@ -1,0 +1,94 @@
+{
+  "page": {
+    "edit": "Upravit půdorys",
+    "saved": "Půdorys uložen",
+    "lock": "Zamknout plán",
+    "unlock": "Odemknout plán",
+    "note": "Poznámka",
+    "note_hint": "Co plán nedokáže zobrazit. Umělá inteligence to bere v potaz při popisu události.",
+    "palette": "Přidat do plánu",
+    "north_hint": "Přetažením nastavte sever.",
+    "north": "Sever na {angle}"
+  },
+  "camera": {
+    "blind_spots": "Mrtvé úhly",
+    "all_placed": "Všechny kamery jsou umístěny",
+    "view": "Pohled",
+    "remove": "Odebrat z plánu",
+    "room_hint": "Přetáhněte kameru do místnosti a toto se přesune s ní.",
+    "direction": "Směr ({angle})",
+    "field_of_view": "Zorné pole ({angle})",
+    "range": "Dosah ({value})"
+  },
+  "level": {
+    "empty": "Zatím žádná podlaží",
+    "label": "Podlaží",
+    "add": "Přidat podlaží",
+    "up": "O jedno podlaží výše",
+    "down": "O jedno podlaží níže",
+    "rename": "Přejmenovat podlaží",
+    "remove": "Odebrat podlaží",
+    "name_placeholder": "např. Přízemí",
+    "clear": "Vyčistit toto podlaží",
+    "required": "Nejprve přidejte podlaží."
+  },
+  "room": {
+    "new": "Nová místnost",
+    "not_drawn": "Tato místnost ještě není v plánu nakreslena.",
+    "belongs_to": "Patří k",
+    "kind": "Druh",
+    "detached": "Obdélník teď stojí samostatně a stal se \"{name}\"",
+    "belongs_to_hint": "Více obdélníků může tvořit jednu místnost, například dvůr ve tvaru L.",
+    "part_count": {
+      "one": "Nakresleno jako {count} obdélník.",
+      "few": "Nakresleno jako {count} obdélníky.",
+      "many": "Nakresleno jako {count} obdélníku.",
+      "other": "Nakresleno jako {count} obdélníků."
+    },
+    "size": "Velikost",
+    "none": "Žádná místnost",
+    "delete": "Smazat místnost",
+    "name": "Název místnosti"
+  },
+  "conflict": {
+    "unsaved_title": "Neuložené změny",
+    "unsaved_message": "Vaše změny v půdorysu ještě nejsou uloženy.",
+    "changed_elsewhere": "Půdorys byl změněn na jiném zařízení",
+    "title": "Půdorys byl změněn jinde",
+    "message": "Uložení přepíše ostatní změny. Zahodíte-li své, načtou se ty druhé.",
+    "rooms_message": "Místnosti byly změněny na jiném zařízení. Zahodíte-li své změny, načtou se ty druhé.",
+    "save_anyway": "Přesto uložit"
+  },
+  "connection": {
+    "title": "Propojení",
+    "type": "Typ",
+    "type_hint": "Místnosti, které spolu sdílejí pouze stěnu, nejsou propojeny.",
+    "level_hint": "Mezi dvěma podlažími je propojení vždy schodiště.",
+    "width": "Šířka ({value})",
+    "width_hint": "Přetáhněte ji podél stěny, tažením za body upravíte šířku.",
+    "remove": "Odebrat propojení"
+  },
+  "connection_type": {
+    "door": "Dveře",
+    "opening": "Otevřený průchod",
+    "stairs": "Schodiště"
+  },
+  "room_kind": {
+    "indoor": "Uvnitř",
+    "outdoor": "Venku, na pozemku",
+    "public": "Vnější svět"
+  },
+  "room_kind_hint": {
+    "indoor": "Místnost v budově.",
+    "outdoor": "Součást pozemku, ale pod širým nebem.",
+    "public": "Ulice, chodník, soused. Lidé odtud přicházejí, aniž by byli předtím viděni. Nakreslete bránu tam, kde vstupují dovnitř."
+  },
+  "sensor": {
+    "all_placed": "Všechny senzory jsou umístěny",
+    "room_hint": "Senzor kamery zůstává v místnosti své kamery.",
+    "camera_room_missing": "Nejprve nakreslete místnost kamery tohoto senzoru. Senzor kamery zůstává v místnosti své kamery.",
+    "connection": "Patří k průchodu",
+    "connection_hint": "Kontakt nebo zámek vypovídá o těchto konkrétních dveřích.",
+    "remove": "Odebrat senzor"
+  }
+}

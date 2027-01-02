@@ -1,0 +1,42 @@
+{
+  "page": {
+    "enjoy": "Užijte si to!",
+    "finished": "camera.ui je nastaveno a připraveno.",
+    "finished_plugins": {
+      "one": "Vybraný plugin bude nainstalován po dokončení. Stav vidíte v sekci Pluginů.",
+      "few": "Vybrané {count} pluginy budou nainstalovány po dokončení. Stav vidíte v sekci Pluginů.",
+      "many": "Vybraných {count} pluginů bude nainstalováno po dokončení. Stav vidíte v sekci Pluginů.",
+      "other": "Vybraných {count} pluginů bude nainstalováno po dokončení. Stav vidíte v sekci Pluginů."
+    },
+    "restore_backup": "Obnovit ze zálohy",
+    "move_server": "Z jiného serveru",
+    "new_installation": "Nová instalace",
+    "description": "Platforma pro kamery a NVR s důrazem na lokální provoz.",
+    "start": "Spustit",
+    "start_description": "Spusťte novou instalaci, obnovte zálohu nebo převezměte jiný server camera.ui."
+  },
+  "plugins": {
+    "audio": "Zvuky",
+    "audio_hint": "Rozpoznává například štěkání, tříštění skla nebo kouřové hlásiče.",
+    "cameras": "Jaké kamery máte?",
+    "cameras_hint": "Plugin pro danou značku zpřístupní ovládání a události kamery.",
+    "connect": "S čím chcete camera.ui propojit?",
+    "detect": "Co má camera.ui detekovat?",
+    "home_assistant_hint": "Přenese kamery a senzory z Home Assistantu.",
+    "homekit_hint": "Zobrazí vaše kamery a senzory v aplikaci Domácnost.",
+    "brand_missing": "Chybí vaše značka? Kamery s RTSP nebo ONVIF a mnoho dalších, jako jsou Tapo, Hikvision nebo GoPro, můžete přidat později v sekci Kamery.",
+    "brand_missing_link": "Které kamery fungují?",
+    "more": "Další pluginy",
+    "choose": "Vybrat pluginy",
+    "more_hint": "Vyberte další pluginy z obchodu, včetně komunitních.",
+    "motion": "Pohyb",
+    "motion_hint": "Spouští záznamy a detekci.",
+    "objects": "Osoby, vozidla, zvířata a obličeje",
+    "objects_hint": "Pomocí {plugin}, který odpovídá vašemu hardwaru.",
+    "other_brand": "Jiná značka (ONVIF)"
+  },
+  "step": {
+    "finish": "Dokončit",
+    "welcome": "Vítejte"
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "history": {
+    "last_day": "Posledních 24 hodin",
+    "since": "Od {time}",
+    "span": "{from} až {to}",
+    "empty": "Zatím žádná historie",
+    "minimum": "Min. {value}",
+    "maximum": "Max. {value}",
+    "now": "Nyní",
+    "just_now": "Právě teď",
+    "last_time": "Naposledy: {ago}",
+    "recent": "Nedávné",
+    "nothing_yet": "Zatím nic",
+    "range_day": "24 h",
+    "range_week": "7 dní",
+    "range_all": "Vše",
+    "chart": "Graf",
+    "list": "Seznam"
+  },
+  "edit": {
+    "name": "Název senzoru",
+    "native_id": "ID",
+    "control": "Ovládání",
+    "control_offline": "Senzor není připojen."
+  },
+  "virtual": {
+    "created": "Virtuální senzor vytvořen",
+    "name_placeholder": "např. Vchodové dveře",
+    "capabilities": "Schopnosti",
+    "capabilities_none": "Žádné",
+    "capabilities_hint": "Co senzor nabízí v camera.ui, HomeKitu a Home Assistantu.",
+    "inputs": "Názvy vstupů",
+    "inputs_hint": "Po každém názvu stiskněte Enter. HomeKit a Home Assistant nabízejí stejné vstupy.",
+    "kind": "Typ",
+    "kind_none": "Nenastaveno",
+    "kind_hint": "camera.ui, HomeKit a Home Assistant zobrazují senzor jako toto.",
+    "owner": "Virtuální",
+    "create": "Vytvořit virtuální senzor"
+  },
+  "page": {
+    "search": "Hledat senzory",
+    "all_types": "Všechny typy",
+    "empty": "Zatím žádné senzory",
+    "empty_hint": "Vytvořte virtuální senzor nebo nainstalujte plugin senzoru.",
+    "no_matches": "Žádné senzory neodpovídají hledání nebo aktivnímu filtru.",
+    "select": "Vybrat senzory",
+    "selected_failed": {
+      "one": "{count} senzor selhal",
+      "few": "{count} senzory selhaly",
+      "many": "{count} senzoru selhalo",
+      "other": "{count} senzorů selhalo"
+    },
+    "show_hidden": {
+      "one": "Zobrazit {count} skrytý senzor",
+      "few": "Zobrazit {count} skryté senzory",
+      "many": "Zobrazit {count} skrytého senzoru",
+      "other": "Zobrazit {count} skrytých senzorů"
+    },
+    "hide_hidden": "Skrýt skryté senzory",
+    "hide_selected": "Skrýt vybrané",
+    "selected_hidden": {
+      "one": "{count} senzor skryt",
+      "few": "{count} senzory skryty",
+      "many": "{count} senzoru skryto",
+      "other": "{count} senzorů skryto"
+    },
+    "settings": "Nastavení senzoru",
+    "hide_camera_sensors": "Skrýt senzory kamery",
+    "hide_camera_sensors_hint": "Nezobrazovat v seznamu senzory, které plugin zaregistroval u kamery.",
+    "only_enabled_camera_sensors": "Zobrazit pouze aktivní senzory kamery",
+    "only_enabled_camera_sensors_hint": "Skrýt senzory kamery, které její kamera nepoužívá.",
+    "show_sensors": "Zobrazit senzory",
+    "hide_sensors": "Skrýt senzory"
+  },
+  "adopt": {
+    "empty": "Zatím žádné převzaté senzory",
+    "adopted_title": "Převzaté senzory",
+    "discovered_title": "Objeveno",
+    "discovered": "Objeveno",
+    "scanning": "Skenování…",
+    "scanning_hint": "Hledají se senzory prostřednictvím vašich pluginů. Může to chvíli trvat.",
+    "discovered_empty": "Zatím nebyly objeveny žádné senzory",
+    "rescan": "Skenovat znovu",
+    "title": "Přidat senzor",
+    "source": "Z {plugin}",
+    "device_source": {
+      "one": "{count} senzor z {plugin}",
+      "few": "{count} senzory z {plugin}",
+      "many": "{count} senzoru z {plugin}",
+      "other": "{count} senzorů z {plugin}"
+    },
+    "room_area": "V {plugin}: {area}",
+    "added": "\"{name}\" přidáno",
+    "add_selected": "Přidat vybrané",
+    "add_selected_confirm": {
+      "one": "Přidat {count} senzor? Objeví se v seznamu senzorů a lze jej přiřadit kamerám.",
+      "few": "Přidat {count} senzory? Objeví se v seznamu senzorů a lze je přiřadit kamerám.",
+      "many": "Přidat {count} senzoru? Objeví se v seznamu senzorů a lze je přiřadit kamerám.",
+      "other": "Přidat {count} senzorů? Objeví se v seznamu senzorů a lze je přiřadit kamerám."
+    },
+    "selected_added": {
+      "one": "{count} senzor přidán",
+      "few": "{count} senzory přidány",
+      "many": "{count} senzoru přidáno",
+      "other": "{count} senzorů přidáno"
+    },
+    "device_title": "Přidat zařízení"
+  },
+  "state": {
+    "connected": "Připojeno",
+    "disconnected": "Nepřipojeno",
+    "unavailable": "Nedostupné",
+    "removed": "Odebráno v {plugin}"
+  },
+  "delete": {
+    "selected_confirm": {
+      "one": "Smazat {count} senzor? Připojené senzory kamery budou přeskočeny.",
+      "few": "Smazat {count} senzory? Připojené senzory kamery budou přeskočeny.",
+      "many": "Smazat {count} senzoru? Připojené senzory kamery budou přeskočeny.",
+      "other": "Smazat {count} senzorů? Připojené senzory kamery budou přeskočeny."
+    },
+    "selected_deleted": {
+      "one": "{count} senzor smazán",
+      "few": "{count} senzory smazány",
+      "many": "{count} senzoru smazáno",
+      "other": "{count} senzorů smazáno"
+    },
+    "sensor": "Smazat senzor",
+    "connected_camera_sensor": "Senzory kamery nelze smazat, pokud jsou připojeny.",
+    "sensor_confirm": "Senzor a jeho přiřazení budou odstraněny. Pokud jej plugin stále nabízí, zobrazí se znovu jako objevený.",
+    "device": "Smazat zařízení",
+    "these_sensors": "Smazat tyto senzory",
+    "device_confirm": "Zařízení a jeho senzory budou odstraněny: {names}. Pokud je plugin stále nabízí, zobrazí se znovu jako objevené.",
+    "virtual_sensor_confirm": "Senzor a jeho přiřazení budou odstraněny.",
+    "virtual_device_confirm": "Zařízení a jeho senzory budou odstraněny: {names}."
+  },
+  "assign": {
+    "unassigned": "Není přiřazeno ke kameře",
+    "assigned_only": "Přiřazeno pouze k {cameras}",
+    "partly_assigned": "Ne všechny jeho senzory jsou přiřazeny k těmto kamerám",
+    "cameras": "Přiřazené kamery",
+    "cameras_placeholder": "Vybrat kamery",
+    "cameras_hint": "Senzor se zobrazí u těchto kamer a může spustit jejich detekci.",
+    "cameras_locked_hint": "Zaregistrováno na této kameře jejím pluginem. Přiřazení nelze změnit.",
+    "room_hint": "Kde se senzor nachází. Umístěním na půdorys nastavíte i místnost.",
+    "room_locked_hint": "Senzor kamery je vždy v místnosti své kamery.",
+    "device_room_hint": "Platí pro všechny jeho senzory.",
+    "camera_count": {
+      "one": "{count} kamera",
+      "few": "{count} kamery",
+      "many": "{count} kamery",
+      "other": "{count} kamer"
+    }
+  },
+  "expose": {
+    "hidden": "Skryto v HomeKit, Home Assistant a MQTT",
+    "partly_hidden": "Některé jeho senzory jsou skryty v HomeKit, Home Assistant a MQTT",
+    "sensor": "Zpřístupnit senzor",
+    "sensor_hint": "Zobrazit v HomeKit, Home Assistant a MQTT.",
+    "device": "Zpřístupnit senzory",
+    "device_hint": "Zobrazit všechny senzory tohoto zařízení v HomeKit, Home Assistant a MQTT."
+  },
+  "notification": {
+    "hint": "Každý účet zapíná nebo vypíná tento senzor ve svých nastaveních oznámení. Pro podmínky, jako je pouze v noci, použijte automatizaci.",
+    "settings": "Nastavení oznámení",
+    "create_automation": "Vytvořit automatizaci"
+  },
+  "device": {
+    "sensor_count": {
+      "one": "{count} senzor",
+      "few": "{count} senzory",
+      "many": "{count} senzoru",
+      "other": "{count} senzorů"
+    },
+    "partial_state": "{state}: {affected} z {total}",
+    "main_sensor": "Hlavní senzor",
+    "short_name_hint": "Zobrazuje se za názvem zařízení.",
+    "name": "Název zařízení",
+    "name_hint": "Jeho senzory zobrazují tento název před svým vlastním.",
+    "firmware": "Firmware",
+    "none": "Žádné zařízení",
+    "new": "Nové zařízení",
+    "hint": "Senzory zařízení tvoří jedno příslušenství v HomeKit a jedno zařízení v Home Assistant.",
+    "group_selected": "Seskupit do zařízení",
+    "selected_moved": {
+      "one": "{count} senzor přesunut",
+      "few": "{count} senzory přesunuty",
+      "many": "{count} senzoru přesunuto",
+      "other": "{count} senzorů přesunuto"
+    }
+  }
+}
