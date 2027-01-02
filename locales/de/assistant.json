@@ -178,7 +178,9 @@
     "model": "Der Anbieter bietet dieses Modell nicht an.",
     "too_long": "Dieses Gespräch ist zu lang für das Modell. Starte ein neues.",
     "provider": "Beim Anbieter ist ein Fehler aufgetreten. Versuche es noch einmal.",
-    "incomplete": "Die Antwort ist abgebrochen. Versuche es noch einmal."
+    "incomplete": "Die Antwort ist abgebrochen. Versuche es noch einmal.",
+    "cost_limit": "Das Kostenlimit dieses Kontos ist aufgebraucht.",
+    "too_fast": "Zu viele Fragen auf einmal. Versuch es in einer Minute nochmal."
   },
   "memory": {
     "title": "Was der Assistent über dich weiß",

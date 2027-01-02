@@ -12,7 +12,13 @@
     },
     "title": "Registered users",
     "description": "Everyone who can sign in to this server. Their role decides what they see and may change.",
-    "remove_confirm": "Remove {name}? {name} is signed out everywhere and their API tokens stop working."
+    "remove_confirm": "Remove {name}? {name} is signed out everywhere and their API tokens stop working.",
+    "shared": "Shared account",
+    "shared_hint": "Nobody signed in with it can change the account, its views or its notifications.",
+    "assistant_limit": "Assistant cost limit",
+    "assistant_limit_hint": "What the assistant may cost this user, estimated from list prices.",
+    "limit_per_day": "Per day",
+    "limit_per_month": "Per month"
   },
   "password": {
     "change": "Change password",
@@ -24,13 +30,16 @@
     "reset": "Reset password",
     "reset_confirm": "{name} is signed out everywhere and gets a start password. At the next sign-in {name} sets a new one.",
     "start": "Start password",
-    "start_description": "Pass this password on to {name}. It is only shown once and has to be replaced at the first sign-in."
+    "start_description": "Pass this password on to {name}. It is only shown once and has to be replaced at the first sign-in.",
+    "shared_reset_confirm": "Everyone using {name} is signed out and needs the new password.",
+    "shared_start_description": "Pass this password on to everyone who uses {name}. It is only shown once."
   },
   "profile": {
     "change_username": "Change username",
     "updated": "Profile updated",
     "title": "Profile",
-    "description": "Your username, profile picture and password for camera.ui. A click on the picture at the top picks a new one."
+    "description": "Your username, profile picture and password for camera.ui. A click on the picture at the top picks a new one.",
+    "shared_description": "Several people use this account. Only an administrator can change it."
   },
   "session": {
     "you": "You",
@@ -50,7 +59,8 @@
       "one": "Sign out {count} other device",
       "other": "Sign out {count} other devices"
     },
-    "others_signed_out": "Other devices signed out"
+    "others_signed_out": "Other devices signed out",
+    "shared_description": "Your own sign-in. Others who use this account are not listed."
   },
   "role": {
     "admin": "Admin",

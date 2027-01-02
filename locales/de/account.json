@@ -12,7 +12,13 @@
     },
     "title": "Registrierte Benutzer",
     "description": "Alle, die sich an diesem Server anmelden können. Die Rolle bestimmt, was sie sehen und ändern dürfen.",
-    "remove_confirm": "{name} entfernen? {name} wird überall abgemeldet und die API-Tokens von {name} gelten nicht mehr."
+    "remove_confirm": "{name} entfernen? {name} wird überall abgemeldet und die API-Tokens von {name} gelten nicht mehr.",
+    "shared": "Geteiltes Konto",
+    "shared_hint": "Wer damit angemeldet ist, kann Konto, Ansichten und Benachrichtigungen nicht ändern.",
+    "assistant_limit": "Kostenlimit für den Assistenten",
+    "assistant_limit_hint": "Was der Assistent für diesen Benutzer kosten darf, geschätzt nach Listenpreisen.",
+    "limit_per_day": "Pro Tag",
+    "limit_per_month": "Pro Monat"
   },
   "password": {
     "change": "Passwort ändern",
@@ -24,13 +30,16 @@
     "reset": "Passwort zurücksetzen",
     "reset_confirm": "{name} wird überall abgemeldet und bekommt ein Startpasswort. Beim nächsten Anmelden legt {name} ein neues fest.",
     "start": "Startpasswort",
-    "start_description": "Gib dieses Passwort an {name} weiter. Es wird nur einmal angezeigt und muss beim ersten Anmelden ersetzt werden."
+    "start_description": "Gib dieses Passwort an {name} weiter. Es wird nur einmal angezeigt und muss beim ersten Anmelden ersetzt werden.",
+    "shared_reset_confirm": "Alle, die {name} benutzen, werden abgemeldet und brauchen das neue Passwort.",
+    "shared_start_description": "Gib dieses Passwort an alle weiter, die {name} benutzen. Es wird nur einmal angezeigt."
   },
   "profile": {
     "change_username": "Benutzernamen ändern",
     "updated": "Profil aktualisiert",
     "title": "Profil",
-    "description": "Dein Benutzername, Profilbild und Passwort für camera.ui. Ein Klick auf das Bild oben wählt ein neues."
+    "description": "Dein Benutzername, Profilbild und Passwort für camera.ui. Ein Klick auf das Bild oben wählt ein neues.",
+    "shared_description": "Dieses Konto benutzen mehrere. Nur ein Administrator kann es ändern."
   },
   "session": {
     "you": "Du",
@@ -50,7 +59,8 @@
       "one": "{count} anderes Gerät abmelden",
       "other": "{count} andere Geräte abmelden"
     },
-    "others_signed_out": "Andere Geräte abgemeldet"
+    "others_signed_out": "Andere Geräte abgemeldet",
+    "shared_description": "Deine eigene Anmeldung. Andere, die dieses Konto benutzen, stehen hier nicht."
   },
   "role": {
     "admin": "Admin",

@@ -178,7 +178,9 @@
     "model": "The provider does not offer this model.",
     "too_long": "This conversation is too long for the model. Start a new one.",
     "provider": "The provider had an error. Try again.",
-    "incomplete": "The answer broke off. Try again."
+    "incomplete": "The answer broke off. Try again.",
+    "cost_limit": "The cost limit of this account is used up.",
+    "too_fast": "Too many questions at once. Try again in a minute."
   },
   "memory": {
     "title": "What the assistant remembers about you",
