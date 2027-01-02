@@ -1,0 +1,111 @@
+{
+  "editor": {
+    "hint": "Tažením nakreslete rámeček, klepnutím na rámeček nebo jeho štítek jej upravíte, dvojitým klepnutím přiblížíte. Označte vše viditelné, včetně zaparkovaných a oříznutých vozidel.",
+    "correct_hint": "Opravte nebo odstraňte nesprávné rámečky a přesto ověřte; osoba na plakátu nebo obrazovce není osobou. Ověřením bez rámečků označíte falešný poplach.",
+    "plate_text": "Text SPZ",
+    "show_previous_boxes": "Zobrazit rámečky z předchozího snímku této kamery",
+    "hide_boxes": "Skrýt rámečky",
+    "show_boxes": "Zobrazit rámečky",
+    "take_box": "Převzít",
+    "take_suggestion": "Přidat nejistou detekci",
+    "verify": "Ověřit",
+    "remove_box": "Odebrat rámeček",
+    "picture_removed": "Tento obrázek byl mezitím odstraněn."
+  },
+  "shortcut": {
+    "select_next": "Vybrat další rámeček",
+    "move": "Přesunout rámeček",
+    "resize": "Změnit velikost rámečku",
+    "change_label": "Procházet štítky",
+    "delete": "Smazat rámeček",
+    "deselect": "Zrušit výběr",
+    "verify": "Ověřit a další",
+    "navigate": "Předchozí / další obrázek (bez výběru)",
+    "previous_boxes": "Rámečky z předchozího snímku této kamery",
+    "take_previous_boxes": "Převzít všechny",
+    "toggle_boxes": "Skrýt nebo zobrazit všechny rámečky"
+  },
+  "submission": {
+    "empty": "Zatím žádné příspěvky. Odeslané obrázky zůstanou zobrazeny zde.",
+    "load_failed": "Příspěvky se nepodařilo načíst. Zkontrolujte připojení ke cloudu.",
+    "in_training": "V trénování",
+    "delete": "Smazat příspěvek",
+    "count": {
+      "one": "{count} příspěvek",
+      "few": "{count} příspěvky",
+      "many": "{count} příspěvku",
+      "other": "{count} příspěvků"
+    },
+    "all_servers": "Všechny servery",
+    "this_server": "{name} (tento server)",
+    "removed_servers": "Odebrané servery",
+    "removed_server": "Odebraný server",
+    "title": "Moje příspěvky"
+  },
+  "page": {
+    "empty": "Zatím žádní kandidáti k trénování",
+    "empty_hint": "Zde se shromažďují obrázky s detekcemi. Pokud některé odešlete, pomohou trénovat další modely. Nic se neodesílá automaticky.",
+    "no_matches_hint": "Změňte vyhledávání nebo filtr.",
+    "search": "Hledat podle kamery…",
+    "select": "Vybrat kandidáty",
+    "delete_selected": "Smazat vybrané kandidáty",
+    "delete_selected_confirm": {
+      "one": "Smazat {count} kandidáta?",
+      "few": "Smazat {count} kandidáty?",
+      "many": "Smazat {count} kandidáta?",
+      "other": "Smazat {count} kandidátů?"
+    },
+    "deleted": {
+      "one": "{count} kandidát smazán",
+      "few": "{count} kandidáti smazáni",
+      "many": "{count} kandidáta smazáno",
+      "other": "{count} kandidátů smazáno"
+    },
+    "hint": "Pomozte zlepšit detekci: otevřete obrázek, opravte jeho rámečky, ověřte je a odešlete vpravo dole. Je to dobrovolné, nic se neodesílá automaticky."
+  },
+  "status": {
+    "all": "Vše",
+    "new": "Nové",
+    "verified": "Ověřeno"
+  },
+  "submit": {
+    "action": "Odeslat",
+    "selected": "Odeslat vybrané do komunitního fondu",
+    "ready": {
+      "one": "Odeslat {count} ověřený obrázek",
+      "few": "Odeslat {count} ověřené obrázky",
+      "many": "Odeslat {count} ověřeného obrázku",
+      "other": "Odeslat {count} ověřených obrázků"
+    },
+    "verify_first": "Nejprve ověřte obrázky",
+    "progress": "Nahrávání {done} z {total}…",
+    "failed_count": {
+      "one": "{count} selhal",
+      "few": "{count} selhaly",
+      "many": "{count} selhalo",
+      "other": "{count} selhalo"
+    },
+    "queued": "Ve frontě",
+    "uploading": "Nahrávání",
+    "failed": "Nahrávání selhalo",
+    "confirm": {
+      "one": "Odeslat {count} ověřený obrázek do komunitního trénovacího fondu? Obrázky a rámečky jsou svázány s vaším účtem cameraui.com a lze je kdykoliv znovu smazat.",
+      "few": "Odeslat {count} ověřené obrázky do komunitního trénovacího fondu? Obrázky a rámečky jsou svázány s vaším účtem cameraui.com a lze je kdykoliv znovu smazat.",
+      "many": "Odeslat {count} ověřeného obrázku do komunitního trénovacího fondu? Obrázky a rámečky jsou svázány s vaším účtem cameraui.com a lze je kdykoliv znovu smazat.",
+      "other": "Odeslat {count} ověřených obrázků do komunitního trénovacího fondu? Obrázky a rámečky jsou svázány s vaším účtem cameraui.com a lze je kdykoliv znovu smazat."
+    },
+    "submitted": {
+      "one": "{count} obrázek odeslán",
+      "few": "{count} obrázky odeslány",
+      "many": "{count} obrázku odesláno",
+      "other": "{count} obrázků odesláno"
+    }
+  },
+  "collect": {
+    "title": "Sbírka",
+    "enabled": "Sbírat kandidáty",
+    "enabled_hint": "Ukládá obrázky s detekcemi, abyste je mohli označit.",
+    "second_look": "Kontrolovat obrázky dvakrát",
+    "second_look_hint": "Prohledá každý uložený obrázek znovu a hledá přehlédnuté objekty. Vypněte pro úsporu zdrojů."
+  }
+}

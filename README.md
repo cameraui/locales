@@ -6,6 +6,7 @@ The texts of camera.ui in every language, as one npm package and one Go module.
 | -------- | ---- |
 | English  | `en` |
 | German   | `de` |
+| Czech    | `cs` |
 
 A language is missing, or a sentence sounds wrong? See [CONTRIBUTING.md](./CONTRIBUTING.md). You need no code for it, and a translation does not have to be complete.
 

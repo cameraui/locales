@@ -1,0 +1,68 @@
+{
+  "webrtc": {
+    "add_turn_server": "Přidat TURN server",
+    "description": "Živý náhled a obousměrné audio běží přes WebRTC. STUN a TURN servery pomáhají s připojením mimo vaši síť.",
+    "stun_servers": "STUN servery",
+    "stun_servers_hint": "Najděte veřejnou adresu tohoto serveru. Po každé adrese stiskněte Enter.",
+    "stun_servers_invalid": "Každá adresa začíná na stun: nebo stuns:",
+    "turn_servers": "TURN servery",
+    "turn_servers_hint": "Zprostředkovat připojení, když nefunguje žádná přímá cesta, například v mobilních sítích.",
+    "turn_addresses_invalid": "Každá adresa začíná na turn: nebo turns:",
+    "turn_addresses_hint": "Adresy tohoto serveru pro UDP, TCP nebo TLS. Po každé adrese stiskněte Enter.",
+    "port_hint": "Port pro živý náhled přes WebRTC.",
+    "addresses_hint": "Adresy s portem, které aplikace zkoušejí pro WebRTC. stun:2004 přidá veřejnou adresu. Po každé adrese stiskněte Enter."
+  },
+  "rtsp": {
+    "description": "Ostatní aplikace odebírají streamy z kamer z camera.ui přes RTSP. S uživatelským jménem a heslem je získají pouze aplikace, které znají obojí.",
+    "port_hint": "Port, který ostatní aplikace používají pro streamy z kamer.",
+    "default_query": "Výchozí dotaz",
+    "default_query_hint": "Co ostatní aplikace obdrží, když jejich RTSP adresa nevyžaduje nic jiného.",
+    "login_hint": "Ostatní aplikace se přihlašují ke streamům s tímto přihlašovacím jménem.",
+    "login_change_confirm": "Aplikace využívající RTSP přihlášení potřebují nové přihlašovací údaje."
+  },
+  "rtsp_query": {
+    "video_audio": "Video a audio",
+    "video": "Pouze video",
+    "mp4": "MP4 kodeky (H.264, H.265, AAC)",
+    "all_audio": "Video a každá zvuková stopa",
+    "all_tracks": "Každá video a zvuková stopa",
+    "custom": "Vlastní dotaz"
+  },
+  "onvif": {
+    "enabled": "ONVIF server",
+    "description": "Jiné aplikace mohou přidat camera.ui jako jedno ONVIF zařízení se všemi kamerami, nebo jedinou kameru pod její vlastní adresou.",
+    "enabled_hint": "Jedno ONVIF zařízení se všemi kamerami a jejich streamy.",
+    "port_hint": "Port ONVIF serveru.",
+    "address_hint": "Jiné aplikace přidávají kamery s touto adresou."
+  },
+  "relay": {
+    "title": "Relay přes cameraui.com",
+    "enabled_hint": "Živý náhled a obousměrné audio mimo vaši síť využívají relay, pokud přímé připojení nefunguje.",
+    "ready": "Připraveno",
+    "unavailable": "Není k dispozici",
+    "not_connected": "Není připojeno k camera.ui Cloud",
+    "status_hint": "Zda je relay právě dosažitelné."
+  },
+  "ports": {
+    "title": "Další porty",
+    "description": "Další porty, které go2rtc otevírá pro streamy z kamer. Každý musí být na tomto počítači volný.",
+    "srtp": "SRTP (HomeKit)",
+    "srtp_hint": "HomeKit streamuje přes tento port."
+  },
+  "rtmp": {
+    "description": "Aplikace odesílají RTMP streamy do camera.ui nebo z něj odebírají streamy kamer.",
+    "enabled": "RTMP server",
+    "enabled_hint": "Spustí RTMP server v camera.ui.",
+    "port_hint": "Port RTMP serveru.",
+    "address_hint": "Aplikace na konec přidávají název streamu jako v jeho RTSP URL.",
+    "enable_confirm": "RTMP server nemá přihlášení. Dokud je zapnutý, kdokoli ve vaší síti může odebírat streamy z kamer a posílat vlastní."
+  },
+  "api": {
+    "description": "Jiné aplikace odebírají streamy z kamer přímo z go2rtc API, například jako HLS.",
+    "network_access": "Dosažitelné v síti",
+    "network_access_hint": "Jinak má k API přístup pouze samotné camera.ui.",
+    "address_hint": "Pro HLS aplikace přidávají /api/stream.m3u8?src= a název streamu jako v jeho RTSP URL.",
+    "login_hint": "Aplikace se k API přihlašují pomocí těchto přihlašovacích údajů.",
+    "network_access_confirm": "Go2rtc API může také měnit nastavení streamovacího jádra. Dokud je dosažitelné, může jej používat kdokoli ve vaší síti, kdo zná přihlašovací údaje, a bez přihlášení kdokoliv."
+  }
+}

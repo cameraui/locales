@@ -1,0 +1,73 @@
+{
+  "test": {
+    "no_sound": "Nebyly zjištěny žádné zvuky",
+    "action": "Detekovat",
+    "settings": "Konfigurace rozhraní",
+    "nothing_detected": "Na tomto obrázku nebylo nic zjištěno",
+    "no_settings": "Konfigurace rozhraní není k dispozici",
+    "query_placeholder": "Popište, co vidíte…",
+    "no_vector": "Pro tento obrázek není k dispozici žádný vektor",
+    "find_similar": "Najít podobně vypadající osoby",
+    "picture_without_outline": "Pro tento obrázek nejsou k dispozici obrysy",
+    "no_outline": "Bez obrysu",
+    "whole_picture": "Celý obrázek",
+    "embeddings": {
+      "one": "{count} embedding",
+      "few": "{count} embeddingy",
+      "many": "{count} embeddingů",
+      "other": "{count} embeddingů"
+    },
+    "dimensions": {
+      "one": "{count} dimenze",
+      "few": "{count} dimenze",
+      "many": "{count} dimenzí",
+      "other": "{count} dimenzí"
+    },
+    "score_match": "Shoda",
+    "score_possible": "Možná shoda",
+    "score_no_match": "Bez shody",
+    "picture_alt": "Testovací obrázek",
+    "video_unsupported": "Tento prohlížeč nemůže přehrát video",
+    "audio_unsupported": "Tento prohlížeč nemůže přehrát zvuk"
+  },
+  "file": {
+    "required_audio": "Je vyžadován zvukový soubor",
+    "too_large": "Soubor je příliš velký",
+    "required_image": "Je vyžadován obrázek",
+    "only_one_audio": "Je povolen pouze jeden zvukový soubor",
+    "only_one_image": "Je povolen pouze jeden obrázek",
+    "only_one_video": "Je povoleno pouze jedno video",
+    "required_video": "Je vyžadováno video"
+  },
+  "drop": {
+    "audioDetection": "Přetáhněte nebo vyberte zvukový soubor pro detekci",
+    "clipDetection": "Přetáhněte nebo vyberte obrázek pro semantické vyhledávání",
+    "classifierDetection": "Přetáhněte nebo vyberte obrázek ke klasifikaci",
+    "faceDetection": "Přetáhněte nebo vyberte obrázek pro detekci obličejů",
+    "faceRecognition": "Přetáhněte nebo vyberte obrázek k rozpoznání obličeje",
+    "personEmbedding": "Přetáhněte nebo vyberte obrázek jedné osoby",
+    "segmentation": "Přetáhněte nebo vyberte obrázek pro vyznačení obrysů objektů",
+    "licensePlateDetection": "Přetáhněte nebo vyberte obrázek pro detekci registračních značek",
+    "objectDetection": "Přetáhněte nebo vyberte obrázek pro detekci objektů",
+    "motionDetection": "Přetáhněte nebo vyberte video pro detekci pohybu"
+  },
+  "face": {
+    "landmark_confidence": "Jistota klíčových bodů {percent}",
+    "recognize": "Přiřadit",
+    "nobody_recognized": "Nikoho se nepodařilo rozpoznat",
+    "none_found": "Na tomto obrázku nebyl nalezen žádný obličej",
+    "needs_nvr": "Rozpoznávání vyžaduje plugin NVR, ve kterém jsou uloženy registrované osoby"
+  },
+  "tab": {
+    "motion_detection": "Detekce pohybu",
+    "object_detection": "Detekce objektů",
+    "audio_detection": "Detekce zvuku",
+    "face_detection": "Detekce obličejů",
+    "face_recognition": "Rozpoznávání obličejů",
+    "person_embedding": "Opětovná identifikace osob",
+    "segmentation": "Segmentace",
+    "license_plate_detection": "Detekce registračních značek",
+    "classifier_detection": "Klasifikace obrázků",
+    "clip_detection": "Semantické vyhledávání CLIP"
+  }
+}

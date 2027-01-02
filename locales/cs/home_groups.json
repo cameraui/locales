@@ -1,0 +1,374 @@
+{
+  "lights": {
+    "all": "Všechna světla",
+    "count": {
+      "one": "{count} světlo",
+      "few": "{count} světla",
+      "many": "{count} světla",
+      "other": "{count} světel"
+    },
+    "count_on_of": {
+      "one": "{count} z {total} svítí",
+      "few": "{count} z {total} svítí",
+      "many": "{count} z {total} svítí",
+      "other": "{count} z {total} svítí"
+    },
+    "all_off": "Vše vypnuto",
+    "switch_all": "Přepnout všechna světla",
+    "count_on": {
+      "one": "{count} svítí",
+      "few": "{count} svítí",
+      "many": "{count} svítí",
+      "other": "{count} svítí"
+    },
+    "title": "Světla"
+  },
+  "climate": {
+    "count_on": {
+      "one": "{count} zapnuto",
+      "few": "{count} zapnuto",
+      "many": "{count} zapnuto",
+      "other": "{count} zapnuto"
+    },
+    "all_off": "Vše vypnuto",
+    "title": "Vytápění",
+    "count_heating_of": {
+      "one": "{count} z {total} topí",
+      "few": "{count} z {total} topí",
+      "many": "{count} z {total} topí",
+      "other": "{count} z {total} topí"
+    },
+    "count_heating": {
+      "one": "{count} topí",
+      "few": "{count} topí",
+      "many": "{count} topí",
+      "other": "{count} topí"
+    },
+    "all_at_temperature": "Vše na nastavené teplotě",
+    "at_temperature": "Na požadované teplotě",
+    "eco": "Eko",
+    "target": "Cíl {value}",
+    "mode_all": "Režim pro všechny"
+  },
+  "media": {
+    "count_on": {
+      "one": "{count} zapnutý",
+      "few": "{count} zapnuté",
+      "many": "{count} zapnutého",
+      "other": "{count} zapnutých"
+    },
+    "title": "Média",
+    "playing": "Hraje: {names}",
+    "all_off": "Vše vypnuto",
+    "pause_all": "Pozastavit vše",
+    "volume_of": "Hlasitost: {name}"
+  },
+  "locks": {
+    "all_closed": "Vše zavřeno",
+    "title": "Zámky",
+    "all_locked": "Vše zamčeno",
+    "count_unlocked": {
+      "one": "{count} odemčený",
+      "few": "{count} odemčené",
+      "many": "{count} odemčeného",
+      "other": "{count} odemčených"
+    },
+    "count_open": {
+      "one": "{count} otevřený",
+      "few": "{count} otevřené",
+      "many": "{count} otevřeného",
+      "other": "{count} otevřených"
+    },
+    "unlocked_after_name": "odemčeno",
+    "lock_all": "Zamknout vše",
+    "hold": "Podržet",
+    "member_locked": "{name}: zamčeno, podržením odemknete",
+    "member_unlocked": "{name}: odemčeno, klepnutím zamknete",
+    "member_jammed": "{name}: zaseknuto, klepnutím zkuste znovu",
+    "unlock_one": "Odemknout {name}, podržet",
+    "lock_one": "Zamknout {name}",
+    "retry_one": "Opakovat {name}"
+  },
+  "covers": {
+    "title": "Žaluzie",
+    "all_closed": "Vše zavřeno",
+    "all_open": "Vše otevřeno",
+    "count_open": {
+      "one": "{count} otevřená",
+      "few": "{count} otevřené",
+      "many": "{count} otevřené",
+      "other": "{count} otevřených"
+    },
+    "count_closed": {
+      "one": "{count} zavřená",
+      "few": "{count} zavřené",
+      "many": "{count} zavřené",
+      "other": "{count} zavřených"
+    },
+    "closed": "Zavřeno",
+    "open_after_percent": "otevřeno",
+    "percent_open": "Otevřeno na {percent}",
+    "open_all": "Otevřít vše",
+    "stop_all": "Zastavit vše",
+    "close_all": "Zavřít vše",
+    "position_all": "Poloha všech žaluzií"
+  },
+  "readings": {
+    "title": "Klima v místnostech",
+    "room_count": {
+      "one": "{count} místnost",
+      "few": "{count} místnosti",
+      "many": "{count} místnosti",
+      "other": "{count} místností"
+    },
+    "co2_fair": "CO₂ uspokojivé",
+    "co2_poor": "CO₂ špatné",
+    "air_inferior": "Špatný vzduch",
+    "air_poor": "Velmi špatný vzduch",
+    "motion": "Pohyb",
+    "motion_ago": "Pohyb před {ago}"
+  },
+  "openings": {
+    "door_open": "Dveře otevřeny",
+    "door_closed": "Dveře zavřeny",
+    "window_open": "Okno otevřeno",
+    "window_closed": "Okno zavřeno",
+    "gate_open": "Brána otevřena",
+    "gate_closed": "Brána zavřena",
+    "title": "Dveře a okna",
+    "all_closed": "Vše zavřeno",
+    "count_open": {
+      "one": "{count} otevřený",
+      "few": "{count} otevřené",
+      "many": "{count} otevřeného",
+      "other": "{count} otevřených"
+    },
+    "count_open_names": {
+      "one": "{count} otevřený: {names}",
+      "few": "{count} otevřené: {names}",
+      "many": "{count} otevřeného: {names}",
+      "other": "{count} otevřených: {names}"
+    },
+    "open_for": "po dobu {duration}",
+    "close_garage": {
+      "one": "Zavřít garážová vrata",
+      "few": "Zavřít garážová vrata",
+      "many": "Zavřít garážová vrata",
+      "other": "Zavřít garážová vrata"
+    },
+    "close_garage_short": {
+      "one": "Zavřít garáž",
+      "few": "Zavřít garáže",
+      "many": "Zavřít garáže",
+      "other": "Zavřít garáže"
+    },
+    "count_open_of": {
+      "one": "{count} z {total} otevřený",
+      "few": "{count} z {total} otevřené",
+      "many": "{count} z {total} otevřeného",
+      "other": "{count} z {total} otevřených"
+    },
+    "member_open_for": "{name}: otevřeno po dobu {duration}",
+    "member_open": "{name}: otevřeno",
+    "member_closed": "{name}: zavřeno"
+  },
+  "switches": {
+    "title": "Spínače",
+    "count_on_of": {
+      "one": "{count} z {total} zapnutý",
+      "few": "{count} z {total} zapnuté",
+      "many": "{count} z {total} zapnutého",
+      "other": "{count} z {total} zapnutých"
+    },
+    "all_off": "Vše vypnuto",
+    "count_on": {
+      "one": "{count} zapnutý",
+      "few": "{count} zapnuté",
+      "many": "{count} zapnutého",
+      "other": "{count} zapnutých"
+    },
+    "count_in_use": {
+      "one": "{count} v provozu",
+      "few": "{count} v provozu",
+      "many": "{count} v provozu",
+      "other": "{count} v provozu"
+    },
+    "switch_all": "Přepnout vše"
+  },
+  "switch_type": {
+    "switch": "Spínače",
+    "outlet": "Zásuvky",
+    "fan": "Ventilátory",
+    "airPurifier": "Čističky vzduchu",
+    "humidifier": "Zvlhčovače vzduchu"
+  },
+  "safety": {
+    "title": "Detektory",
+    "count": {
+      "one": "{count} detektor",
+      "few": "{count} detektory",
+      "many": "{count} detektoru",
+      "other": "{count} detektorů"
+    },
+    "count_offline": {
+      "one": "{count} offline",
+      "few": "{count} offline",
+      "many": "{count} offline",
+      "other": "{count} offline"
+    },
+    "all_quiet_count": {
+      "one": "Vše v klidu, {count} detektor",
+      "few": "Vše v klidu, {count} detektory",
+      "many": "Vše v klidu, {count} detektoru",
+      "other": "Vše v klidu, {count} detektorů"
+    },
+    "member_quiet": "{name}: v klidu",
+    "silence_sirens": {
+      "one": "Utišit sirénu",
+      "few": "Utišit sirény",
+      "many": "Utišit sirény",
+      "other": "Utišit sirény"
+    },
+    "count_quiet": {
+      "one": "{count} v klidu",
+      "few": "{count} v klidu",
+      "many": "{count} v klidu",
+      "other": "{count} v klidu"
+    }
+  },
+  "alert": {
+    "smoke": "Kouř",
+    "carbonMonoxide": "CO",
+    "gas": "Plyn",
+    "heat": "Horko",
+    "cold": "Chlad",
+    "glassBreak": "Rozbití skla",
+    "tamper": "Sabotáž",
+    "problem": "Problém",
+    "leak": "Voda"
+  },
+  "alarm": {
+    "title": "Alarm",
+    "sirens": "Sirény",
+    "names_open": {
+      "one": "{names} otevřeno",
+      "few": "{names} otevřeno",
+      "many": "{names} otevřeno",
+      "other": "{names} otevřeno"
+    },
+    "triggered": "Spuštěno",
+    "triggered_by": "Spuštěno: {cause}",
+    "triggered_short": "Alarm",
+    "disarm_hold": "Deaktivovat, podržet",
+    "sirens_on": "Zapnuto: {names}",
+    "count_off": {
+      "one": "{count} vypnutý",
+      "few": "{count} vypnuté",
+      "many": "{count} vypnutého",
+      "other": "{count} vypnutých"
+    },
+    "sirens_off": {
+      "one": "{count} siréna vypnuta",
+      "few": "{count} sirény vypnuty",
+      "many": "{count} sirény vypnuto",
+      "other": "{count} sirén vypnuto"
+    },
+    "count_on": {
+      "one": "{count} zapnutý",
+      "few": "{count} zapnuté",
+      "many": "{count} zapnutého",
+      "other": "{count} zapnutých"
+    },
+    "all_off": "Vše vypnuto",
+    "on_after_name": "zapnuto",
+    "silence_all": "Utišit vše",
+    "sound_all": "Spustit vše",
+    "silence_sirens": "Utišit všechny sirény",
+    "sound_sirens": "Spustit všechny sirény, podržet",
+    "silence_one": "Utišit {name}",
+    "sound_one": "Spustit {name}, podržet"
+  },
+  "alarm_since": {
+    "armed_home": "Doma od {time}",
+    "armed_away": "Pryč od {time}",
+    "armed_night": "Noc od {time}",
+    "disarmed": "Deaktivováno od {time}",
+    "triggered": "Alarm od {time}"
+  },
+  "alarm_arm": {
+    "armed_home": "Aktivovat režim doma",
+    "armed_away": "Aktivovat režim mimo domov",
+    "armed_night": "Aktivovat noční režim"
+  },
+  "robots": {
+    "title": "Roboti",
+    "error": "Chyba: {name}",
+    "active_names": "Aktivní: {names}",
+    "count_active": {
+      "one": "{count} aktivní",
+      "few": "{count} aktivní",
+      "many": "{count} aktivního",
+      "other": "{count} aktivních"
+    },
+    "all_docked": "Všichni v doku",
+    "docked": "V doku",
+    "none_active": "Žádný není aktivní",
+    "start_all": "Spustit vše",
+    "charging": "nabíjení {level}",
+    "pause_one": "Pozastavit {name}",
+    "start_one": "Spustit {name}"
+  },
+  "member": {
+    "state": "{name}: {state}",
+    "state_battery": "{name}: {state}, baterie {level}"
+  },
+  "valves": {
+    "title": "Zavlažování",
+    "all_off": "Vše vypnuto",
+    "running": {
+      "one": "{names} běží",
+      "few": "{names} běží",
+      "many": "{names} běží",
+      "other": "{names} běží"
+    },
+    "remaining": "Zbývá",
+    "stop_all": "Zastavit vše",
+    "start_one": "Spustit {name}",
+    "stop_one": "Zastavit {name}",
+    "start_one_for": {
+      "one": "Spustit {name}, {count} minuta",
+      "few": "Spustit {name}, {count} minuty",
+      "many": "Spustit {name}, {count} minuty",
+      "other": "Spustit {name}, {count} minut"
+    },
+    "stop_one_left": "Zastavit {name}, zbývá {duration}",
+    "duration_all": "Doba trvání pro všechny zóny"
+  },
+  "presence": {
+    "title": "Přítomnost",
+    "all_home": "Všichni doma",
+    "nobody_home": "Nikdo není doma",
+    "all_away": "Všichni pryč",
+    "count_home": {
+      "one": "{count} doma",
+      "few": "{count} doma",
+      "many": "{count} doma",
+      "other": "{count} doma"
+    },
+    "all_here": "Všichni zde",
+    "nobody_here": "Nikdo zde",
+    "of_total_home": "z {total} doma",
+    "home_since": "Doma od {time}",
+    "away_since": "Pryč od {time}"
+  },
+  "states": {
+    "title": "Stavy",
+    "all_quiet": "Vše v klidu",
+    "count_active": {
+      "one": "{count} aktivní",
+      "few": "{count} aktivní",
+      "many": "{count} aktivního",
+      "other": "{count} aktivních"
+    }
+  }
+}

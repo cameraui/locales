@@ -1,0 +1,113 @@
+{
+  "attempt": {
+    "title": "Podrobnosti připojení",
+    "server_view": "Co server vidí",
+    "not_connected": "Nepřipojeno",
+    "last_attempt": "Poslední pokus",
+    "empty": "Zatím nebyl zaznamenán žádný pokus o připojení.",
+    "scope_lan": "Místní",
+    "scope_wan": "Internet",
+    "state_connected": "Připojeno",
+    "state_failed": "Selhalo",
+    "state_pending": "Běží",
+    "state_none": "Žádný",
+    "outcome_connected": "připojeno",
+    "outcome_reachable": "dosažitelné, nepoužívá se",
+    "outcome_timeout": "žádná včasná odpověď",
+    "outcome_superseded": "zastaveno, jiné bylo rychlejší",
+    "outcome_pending": "běží",
+    "outcome_failed": "selhalo",
+    "copy": "Kopírovat podrobnosti",
+    "copied": "Podrobnosti zkopírovány",
+    "copy_failed": "Podrobnosti se nepodařilo zkopírovat"
+  },
+  "switch": {
+    "manage": "Spravovat instance",
+    "switching": "Přepínání na {name}…",
+    "go_back": "Zpět",
+    "unreachable": "{name} není z tohoto zařízení dosažitelný",
+    "not_allowed": "{name} tuto stránku zatím nepovoluje. Přidejte tam {origin} pod povolené weby.",
+    "timed_out": "Přepnutí na {name} vypršelo",
+    "unencrypted_title": "Přepnout bez šifrování?",
+    "unencrypted_description": "Připojení k {name} není šifrované, ostatní ve stejné síti by mohli číst data. Pokračujte pouze v síti, které důvěřujete."
+  },
+  "connection": {
+    "reconnecting": "Opětovné připojování…",
+    "syncing": "Synchronizace…",
+    "restarting": "Restartování…",
+    "connecting": "Připojování k domovskému serveru…",
+    "connecting_to": "Připojování k {name}…",
+    "connected_lan": "Připojeno přes místní síť",
+    "connected_wan": "Připojeno přes internet",
+    "unreachable": "Domovský server není dosažitelný",
+    "pick_server": "Vybrat jiný server",
+    "changing_address": "Mimo domov běží tento server přes Quick Tunnel, jehož adresa se mění při každém restartu. Tunel s tokenem nebo vlastní doména ji zachová.",
+    "not_connected": "Nepřipojeno. Nic nebylo odesláno.",
+    "no_answer": "Server neodpovídá."
+  },
+  "trouble": {
+    "home_only": "Tento server se otevírá pouze doma nebo přes VPN. Nastavte vzdálený přístup v Nastavení → Vzdálený přístup.",
+    "server_offline": "camera.ui Cloud nyní nemůže najít váš server. Zkontrolujte, zda běží."
+  },
+  "version": {
+    "title": "Doporučena aktualizace",
+    "server": "Tato aplikace vyžaduje camera.ui {required} nebo novější, na serveru běží {found}.",
+    "nvr": "Tato aplikace vyžaduje NVR plugin {required} nebo novější, na serveru je {found}.",
+    "hint": "Některé funkce do té doby nemusí fungovat.",
+    "dismiss": "Rozumím"
+  },
+  "two_factor": {
+    "title": "Dvoufázové ověření",
+    "code_hint": "Účet na \"{name}\" je chráněn dvoufázovým ověřením. Zadejte 6místný kód z vaší ověřovací aplikace.",
+    "completed": "Připojeno k {name}",
+    "failed": "Dvoufázové ověření se nezdařilo",
+    "pending": "Čeká se na dvoufázové potvrzení",
+    "enter_code": "Zadat kód"
+  },
+  "edit": {
+    "title": "Upravit instanci",
+    "url_placeholder": "https://example.com:8443",
+    "credentials_unchanged": "Nezměněno",
+    "credentials_required": "Zadejte uživatelské jméno a heslo"
+  },
+  "message": {
+    "added": "Instance přidána",
+    "updated": "Instance aktualizována",
+    "removed": "Instance odstraněna"
+  },
+  "delete": {
+    "confirm": "Odstranit tuto instanci?",
+    "selected": "Odstranit vybrané",
+    "selected_confirm": {
+      "one": "Odstranit {count} vybranou instanci?",
+      "few": "Odstranit {count} vybrané instance?",
+      "many": "Odstranit {count} vybrané instance?",
+      "other": "Odstranit {count} vybraných instancí?"
+    }
+  },
+  "page": {
+    "title": "Instance",
+    "add": "Přidat instanci",
+    "select": "Vybrat instance",
+    "search": "Hledat instance…",
+    "empty": "Zatím žádné další servery",
+    "empty_hint": "Přidejte další server camera.ui a přepínejte na něj bez nutnosti nového přihlášení."
+  },
+  "card": {
+    "active": "Aktivní",
+    "blocked": "Blokováno",
+    "offline": "Server je offline nebo nedostupný.",
+    "loading": "Načítání…",
+    "credentials_missing": "Chcete-li vidět stav, přidejte uživatelské jméno a heslo."
+  },
+  "certificate": {
+    "untrusted": "Certifikátu není důvěřováno. Pokud je toto váš server, zadejte jeho přihlašovací údaje znovu v Upravit.",
+    "new_title": "Důvěřovat tomuto certifikátu?",
+    "new_description": "camera.ui zatím nezná certifikát tohoto serveru. Porovnejte otisk s tím, který druhý server zobrazuje v části Instance, a poté pokračujte.\n\n`{fingerprint}`",
+    "changed_title": "Certifikát se změnil",
+    "changed_description": "Tento server nyní zobrazuje jiný certifikát. Pokračujte pouze v případě, že jste tam sami nastavili nový.\n\nPředchozí: `{previous}`\n\nNyní: `{fingerprint}`",
+    "trust": "Důvěřovat a připojit",
+    "own_fingerprint": "Otisk tohoto serveru",
+    "own_fingerprint_hint": "Jiný server vás požádá o porovnání této hodnoty, když tento přidáte tam."
+  }
+}

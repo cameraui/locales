@@ -1,0 +1,84 @@
+{
+  "plugins": {
+    "crashed_title": "Plugin havaroval",
+    "crashed_body": "{plugin} neočekávaně havaroval",
+    "recovered_title": "Plugin obnoven",
+    "recovered_body": "{plugin} je po havárii opět online",
+    "not_started_title": "Plugin se nespustil",
+    "needs_plugin_update": "{plugin} vyžaduje aktualizaci pro spolupráci s touto verzí camera.ui",
+    "needs_server_update": "{plugin} vyžaduje novější verzi camera.ui"
+  },
+  "updates": {
+    "update_title": "Aktualizace",
+    "beta_update_title": "Beta aktualizace",
+    "server_available": "camera.ui {version} je k dispozici",
+    "server_available_unknown": "Nová aktualizace camera.ui je k dispozici",
+    "app_ready": "camera.ui {version} je připraveno k instalaci",
+    "plugin_title": "Aktualizace pluginu",
+    "plugin_available": "Nové aktualizace pluginů jsou k dispozici",
+    "worker_title": "Aktualizace workera",
+    "worker_available": "Nové aktualizace workerů jsou k dispozici",
+    "failed_title": "Aktualizace se nezdařila",
+    "failed_body": "Položky {names} nebylo možné aktualizovat."
+  },
+  "backup": {
+    "failed_title": "Záloha podle rozvrhu se nezdařila"
+  },
+  "cloud": {
+    "reauth_title": "Vyžadováno přihlášení ke Cloud",
+    "reauth_body": "Tento server byl odhlášen z cameraui.com. Znovu jej připojte v Nastavení, Vzdálený přístup."
+  },
+  "remote": {
+    "down_title": "Vzdálený přístup je nedostupný",
+    "down_body": "camera.ui není dosažitelná zvenčí vaší sítě po dobu 10 minut.",
+    "up_title": "Vzdálený přístup obnoven",
+    "up_body": "camera.ui je opět dosažitelná zvenčí vaší sítě."
+  },
+  "workers": {
+    "online_title": "Worker je opět online",
+    "online_body": "{worker} je opět online.",
+    "offline_title": "Worker je offline",
+    "lost_no_heartbeat": "{worker} přestal odpovídat.",
+    "lost_not_connected": "{worker} se nepřipojil po spuštění camera.ui.",
+    "lost_fenced": "{worker} nedostává odpovědi od hlavního serveru.",
+    "lost_not_back": "{worker} se nevrátil po restartu.",
+    "lost_other": "{worker} {reason}.",
+    "all_moved": "Jeho kamery a pluginy běží na hlavním serveru, dokud se nevrátí.",
+    "all_waiting": "Jeho kamery a pluginy na něj čekají.",
+    "some_moved": "Některé jeho kamery a pluginy běží na hlavním serveru, zbytek na něj čeká."
+  },
+  "sensors": {
+    "smoke": "Detekován kouř",
+    "carbonMonoxide": "Detekován oxid uhelnatý",
+    "gas": "Detekován plyn",
+    "heat": "Detekováno teplo",
+    "leak": "Detekována voda",
+    "glassBreak": "Detekováno rozbití skla",
+    "tamper": "Detekována sabotáž",
+    "vibration": "Detekována vibrace",
+    "cold": "Detekován chlad",
+    "problem": "Nahlášen problém",
+    "occupancy": "Obsazeno",
+    "contact": "Otevřeno",
+    "alarm": "Alarm spuštěn",
+    "locked": "Zamčeno",
+    "unlocked": "Odemčeno",
+    "jammed": "Zablokováno",
+    "ring": "Někdo zvoní u dveří",
+    "open": "Otevřeno",
+    "obstruction": "Detekována překážka",
+    "granted": "Přístup povolen",
+    "denied": "Přístup odepřen",
+    "motion": "Detekován pohyb",
+    "presence": "Detekována přítomnost"
+  },
+  "flood": {
+    "title": "{source} odeslal {count} oznámení během jedné minuty",
+    "held": {
+      "one": "Jedno bylo zadrženo.",
+      "few": "{count} byla zadržena.",
+      "many": "{count} bylo zadrženo.",
+      "other": "{count} jich bylo zadrženo."
+    }
+  }
+}

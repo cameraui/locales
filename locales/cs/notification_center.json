@@ -1,0 +1,121 @@
+{
+  "send": {
+    "title": "Šablona oznámení",
+    "subtitle": "Podtitul",
+    "severity": "Závažnost",
+    "tag": "Tag",
+    "image_url": "URL obrázku",
+    "data": "Data",
+    "data_key": "Klíč",
+    "add_field": "Přidat pole",
+    "targets": "Cíle",
+    "targets_hint": "Vyberte, která zařízení obdrží tento test. Ponechte prázdné pro odeslání všem registrovaným zařízením.",
+    "all_devices": "Všechna zařízení",
+    "no_devices": "Pro tento plugin nejsou registrována žádná zařízení",
+    "plugin_settings": "Nastavení pluginu",
+    "send_test": "Odeslat test",
+    "sent": "Zkušební oznámení odesláno",
+    "test_title": "Zkušební oznámení",
+    "test_body": "Toto je zkušební oznámení z camera.ui"
+  },
+  "send_severity": {
+    "info": "Informace",
+    "warn": "Varování",
+    "error": "Chyba",
+    "critical": "Kritická (obejde klidové hodiny)"
+  },
+  "list": {
+    "clear_bell": "Vyčistit zvonek",
+    "mark_all_read": "Označit vše jako přečtené",
+    "mark_read": "Označit jako přečtené",
+    "alarm": "Alarm",
+    "disabled": "Oznámení jsou vypnutá",
+    "disabled_hint": "Zapněte je, abyste zde dostávali upozornění.",
+    "show_all": "Zobrazit vše",
+    "app_update_title": "Aktualizace aplikace",
+    "app_update_body": "Je k dispozici nová verze aplikace camera.ui",
+    "settings": "Nastavení oznámení",
+    "search": "Hledat oznámení",
+    "select": "Vybrat oznámení",
+    "mark_selected_read": "Označit vybrané jako přečtené",
+    "delete_all": "Smazat vše",
+    "delete_all_confirm": "Smazat všechna oznámení?",
+    "empty": "Žádná oznámení",
+    "empty_hint": "Zde se zobrazují oznámení z vašich kamer a pluginů.",
+    "no_matches_hint": "Změňte filtr nebo vyhledávání.",
+    "mark_unread": "Označit jako nepřečtené",
+    "reported_once": "Jednou v {time}",
+    "reported_repeatedly": {
+      "one": "{count}krát, naposledy v {time}",
+      "few": "{count}krát, naposledy v {time}",
+      "many": "{count}krát, naposledy v {time}",
+      "other": "{count}krát, naposledy v {time}"
+    },
+    "other_messages": {
+      "one": "{count} další zpráva",
+      "few": "{count} další zprávy",
+      "many": "{count} další zprávy",
+      "other": "{count} dalších zpráv"
+    },
+    "more_of_series": {
+      "one": "+{count} další",
+      "few": "+{count} další",
+      "many": "+{count} dalších",
+      "other": "+{count} dalších"
+    },
+    "new_count": {
+      "one": "{count} nové",
+      "few": "{count} nová",
+      "many": "{count} nového",
+      "other": "{count} nových"
+    }
+  },
+  "detail": {
+    "show_in_list": "Zobrazit v oznámeních",
+    "recording": "Záznam",
+    "live_view": "Živý náhled",
+    "open_log": "Otevřít protokol",
+    "messages": "Zprávy",
+    "source": "Zdroj",
+    "received": "Přijato",
+    "first_seen": "První výskyt",
+    "last_seen": "Poslední výskyt",
+    "occurrences": "Počet výskytů"
+  },
+  "prompt": {
+    "message_once": "Plugin {source} nahlásil v {date}: \"{message}\". Podívej se na jeho protokol z té doby a řekni mi, co to znamená a co s tím mohu dělat.",
+    "message_repeated": {
+      "one": "Plugin {source} nahlásil mezi {first} a {last} {count}krát: \"{message}\". Podívej se na jeho protokol z té doby a řekni mi, co to znamená a co s tím mohu dělat.",
+      "few": "Plugin {source} nahlásil mezi {first} a {last} {count}krát: \"{message}\". Podívej se na jeho protokol z té doby a řekni mi, co to znamená a co s tím mohu dělat.",
+      "many": "Plugin {source} nahlásil mezi {first} a {last} {count}krát: \"{message}\". Podívej se na jeho protokol z té doby a řekni mi, co to znamená a co s tím mohu dělat.",
+      "other": "Plugin {source} nahlásil mezi {first} a {last} {count}krát: \"{message}\". Podívej se na jeho protokol z té doby a řekni mi, co to znamená a co s tím mohu dělat."
+    },
+    "camera_message_once": "Plugin {source} nahlásil pro kameru {camera} v {date}: \"{message}\". Podívej se na protokol kamery z té doby a řekni mi, co to znamená a co s tím mohu dělat.",
+    "camera_message_repeated": {
+      "one": "Plugin {source} nahlásil pro kameru {camera} mezi {first} a {last} {count}krát: \"{message}\". Podívej se na protokol kamery z té doby a řekni mi, co to znamená a co s tím mohu dělat.",
+      "few": "Plugin {source} nahlásil pro kameru {camera} mezi {first} a {last} {count}krát: \"{message}\". Podívej se na protokol kamery z té doby a řekni mi, co to znamená a co s tím mohu dělat.",
+      "many": "Plugin {source} nahlásil pro kameru {camera} mezi {first} a {last} {count}krát: \"{message}\". Podívej se na protokol kamery z té doby a řekni mi, co to znamená a co s tím mohu dělat.",
+      "other": "Plugin {source} nahlásil pro kameru {camera} mezi {first} a {last} {count}krát: \"{message}\". Podívej se na protokol kamery z té doby a řekni mi, co to znamená a co s tím mohu dělat."
+    },
+    "messages": "Plugin {source} nahlásil mezi {first} a {last} tyto zprávy:\n{messages}\nPodívej se na jeho protokol z té doby a řekni mi, co znamenají a co s tím mohu dělat.",
+    "camera_messages": "Plugin {source} nahlásil pro kameru {camera} mezi {first} a {last} tyto zprávy:\n{messages}\nPodívej se na protokol kamery z té doby a řekni mi, co znamenají a co s tím mohu dělat.",
+    "line_once": "- \"{text}\", jednou",
+    "line_repeated": {
+      "one": "- \"{text}\", {count}krát",
+      "few": "- \"{text}\", {count}krát",
+      "many": "- \"{text}\", {count}krát",
+      "other": "- \"{text}\", {count}krát"
+    },
+    "notification": "Přišlo mi toto oznámení od {source} ({time}): \"{text}\". Co to znamená a mám s tím něco dělat?"
+  },
+  "filter": {
+    "all": "Vše",
+    "unread": "Nepřečtené",
+    "problems": "Varování a chyby",
+    "cameras": "Kamery",
+    "plugins": "Pluginy",
+    "system": "Systém",
+    "automations": "Automatizace",
+    "sensors": "Senzory"
+  }
+}

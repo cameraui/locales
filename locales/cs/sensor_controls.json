@@ -1,0 +1,106 @@
+{
+  "tile": {
+    "more_options": {
+      "one": "další {count}",
+      "few": "další {count}",
+      "many": "další {count}",
+      "other": "dalších {count}"
+    },
+    "remove_from_image": "Odebrat z obrázku",
+    "toggle": "Zapnout nebo vypnout",
+    "target": "Cíl",
+    "show_live": "Zobrazit živě",
+    "show_snapshot": "Zobrazit snímek",
+    "controls": "Ovládání"
+  },
+  "lock": {
+    "more_locks": {
+      "one": "další {count} zámek",
+      "few": "další {count} zámky",
+      "many": "dalšího {count} zámku",
+      "other": "dalších {count} zámků"
+    },
+    "hold_to_unlock": "Podržením odemknout",
+    "tap_to_lock": "Klepnutím zamknout",
+    "lock": "Zamknout",
+    "unlock": "Odemknout"
+  },
+  "doorbell": {
+    "ring": "Zazvonit"
+  },
+  "cover": {
+    "open": "Otevřít",
+    "close": "Zavřít",
+    "slats": "Lamely",
+    "stop": "Zastavit",
+    "hold_to_open": "Podržením otevřít",
+    "tap_to_close": "Klepnutím zavřít"
+  },
+  "valve": {
+    "open": "Otevřít",
+    "close": "Zavřít",
+    "hold_to_open": "Podržením otevřít"
+  },
+  "thermostat": {
+    "colder": "Chladněji",
+    "warmer": "Tepleji"
+  },
+  "humidifier": {
+    "drier": "Sušeji",
+    "more_humid": "Vlhčeji"
+  },
+  "chime": {
+    "play": "Přehrát",
+    "stop": "Zastavit"
+  },
+  "display": {
+    "message": "Zpráva",
+    "show": "Zobrazit",
+    "clear": "Vymazat",
+    "until_cleared": "Do vymazání"
+  },
+  "securitySystem": {
+    "disarm": "Deaktivovat",
+    "hold_to_disarm": "Podržením deaktivovat"
+  },
+  "siren": {
+    "hold_to_sound": "Podržením spustit",
+    "tap_to_silence": "Klepnutím vypnout",
+    "sound": "Spustit",
+    "silence": "Vypnout",
+    "silence_short": "Vypnuto"
+  },
+  "result": {
+    "waiting": "čeká se na zařízení",
+    "failed": "Zařízení nahlásilo chybu",
+    "unconfirmed": "Neaplikováno"
+  },
+  "light": {
+    "warm": "Teplá",
+    "neutral": "Neutrální",
+    "cool": "Studená"
+  },
+  "scene": {
+    "run": "Spustit"
+  },
+  "vacuum": {
+    "start": "Spustit",
+    "pause": "Pozastavit",
+    "stop": "Zastavit",
+    "dock": "Do stanice",
+    "locate": "Najít",
+    "spot": "Bodové čištění"
+  },
+  "lawnMower": {
+    "start": "Spustit",
+    "pause": "Pozastavit",
+    "dock": "Do stanice"
+  },
+  "mediaPlayer": {
+    "play": "Přehrát",
+    "pause": "Pozastavit",
+    "stop": "Zastavit",
+    "next": "Další",
+    "previous": "Předchozí"
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "conversation": {
+    "all_deleted": "Všechny konverzace smazány",
+    "title": "Konverzace",
+    "new": "Nová konverzace",
+    "empty": "Zatím žádné konverzace.",
+    "delete": "Smazat konverzaci",
+    "rename": "Přejmenovat konverzaci",
+    "pin": "Připnout konverzaci",
+    "unpin": "Odpnout konverzaci",
+    "name": "Název konverzace",
+    "delete_all": "Smazat všechny konverzace",
+    "delete_all_confirm": "Tímto krokem smažete všechny konverzace ze svého účtu. Pokračovat?",
+    "search": "Hledat konverzace",
+    "no_matches": "Hledání neodpovídá žádná konverzace.",
+    "pinned": "Připnuté",
+    "last_week": "Posledních 7 dní",
+    "last_month": "Posledních 30 dní",
+    "older": "Starší",
+    "hide": "Skrýt konverzace",
+    "show": "Zobrazit konverzace"
+  },
+  "profile": {
+    "saved": "Profil uložen",
+    "title": "Profil",
+    "none": "Žádný profil",
+    "save": "Uložit jako profil",
+    "update": "Aktualizovat profil",
+    "delete": "Smazat profil",
+    "name_placeholder": "Název profilu",
+    "save_hint": "Uloží model, nástroje a pokyny této konverzace."
+  },
+  "chat": {
+    "ask": "Zeptat se asistenta",
+    "open_full_view": "Otevřít plné zobrazení",
+    "small_window": "Malé okno",
+    "side_panel": "Postranní panel",
+    "scroll_to_latest": "Přejít na nejnovější",
+    "paused_elsewhere": "Tato konverzace čeká na rozhodnutí v jiném okně nebo na jiném zařízení.",
+    "continued_elsewhere": "Tato konverzace pokračovala na jiném zařízení a nyní zobrazuje nejnovější stav.",
+    "load_failed": "Tuto konverzaci se nepodařilo načíst. Otevřete ji znovu pro opakování pokusu."
+  },
+  "setting": {
+    "enabled_hint": "Zapnuto. Zeptejte se znovu a asistent tuto funkci použije.",
+    "admin_hint": "Vypnuto. Správce to může zapnout v části Nastavení → Asistent.",
+    "terminalEnabled": "Příkazy shellu",
+    "memoryEnabled": "Pamatovat si fakta o uživatelích",
+    "sendImages": "Odesílat obrázky modelu",
+    "webSearchEnabled": "Vyhledávání na webu",
+    "model": "Model",
+    "title": "Nastavení konverzace",
+    "instructions": "Pokyny",
+    "instructions_placeholder": "Odpovídejte jednou větou, sledujte pouze kameru na zahradě."
+  },
+  "setting_hint": {
+    "terminalEnabled": "Vypnuto. Při zapnutí asistent kontroluje disk, síť a procesy na serveru, každý příkaz až po vašem schválení.",
+    "memoryEnabled": "Vypnuto. Při zapnutí si asistent pamatuje fakta, jako jsou jména, napříč konverzacemi.",
+    "sendImages": "Vypnuto. Při zapnutí model vidí obrázky a může je popsat. U cloudového modelu opouštějí instanci.",
+    "webSearchEnabled": "Vypnuto. Při zapnutí asistent vyhledává informace na internetu prostřednictvím poskytovatele modelu, například informace o firmwaru nebo chybových zprávách."
+  },
+  "notice": {
+    "vision": "{model} nevidí obrázky",
+    "vision_hint": "Obrázky se zobrazují zde, model dostává pouze text výsledků nástrojů.",
+    "vision_attachment_hint": "Detektory pluginů stále běží na přiložených obrázcích, samotný model je však nevidí.",
+    "tools": "{model} nemůže volat nástroje",
+    "tools_hint": "Dotazy na kamery, záznamy a nastavení zůstanou bez odpovědi. Vyberte jiný model v nabídce nástrojů."
+  },
+  "reference": {
+    "download_clip": "Stáhnout klip",
+    "open_recording": "Otevřít záznam",
+    "open_episode": "Otevřít epizodu",
+    "missing": "Tento záznam již není k dispozici."
+  },
+  "composer": {
+    "placeholder": "Zeptejte se na cokoliv…",
+    "disclaimer": "Odpovědi pocházejí z jazykového modelu a mohou být nepřesné. Pokud na tom záleží, zkontrolujte záznam.",
+    "enter_hint": "odeslat",
+    "shift_enter_hint": "nový řádek",
+    "voice_start": "Mluvit místo psaní",
+    "voice_stop": "Zastavit poslech",
+    "voice_denied": "Diktování není povoleno. Zkontrolujte oprávnění pro mikrofon a rozpoznávání řeči.",
+    "voice_failed": "Diktování se nezdařilo ({error})",
+    "attach": "Připojit obrázek, zvuk nebo video",
+    "attach_too_large": "Soubor je příliš velký, limit je {max} MB",
+    "attach_too_many": {
+      "one": "Maximálně {count} soubor na zprávu",
+      "few": "Maximálně {count} soubory na zprávu",
+      "many": "Maximálně {count} souboru na zprávu",
+      "other": "Maximálně {count} souborů na zprávu"
+    },
+    "attach_unsupported": "Pouze obrázky, zvuk a video",
+    "attachment_audio": "Zvukový soubor",
+    "attachment_video": "Videosoubor",
+    "queued_attachment": "Zpráva s přílohou",
+    "remove_queued": "Odebrat z fronty"
+  },
+  "answer": {
+    "thinking": "Přemýšlí",
+    "working": "Pracuje",
+    "regenerate": "Vygenerovat znovu",
+    "send": "Odeslat",
+    "delete_exchange": "Smazat otázku a odpověď",
+    "branch": "Vytvořit větev odsud",
+    "branch_unsaved": "Tato konverzace ještě není uložená, nejprve odešlete zprávu.",
+    "stopped": "Odpověď zastavena.",
+    "cut": "Odpověď byla zkrácena.",
+    "blocked": "Poskytovatel tuto odpověď zablokoval.",
+    "step_count": {
+      "one": "{count} krok",
+      "few": "{count} kroky",
+      "many": "{count} kroku",
+      "other": "{count} kroků"
+    }
+  },
+  "tool": {
+    "arguments": "Argumenty",
+    "running": "běží",
+    "waiting_approval": "čeká na vaše potvrzení",
+    "rejected": "odmítnuto",
+    "failed": "se nezdařilo",
+    "unfinished": "nedokončeno",
+    "count": {
+      "one": "{count} nástroj",
+      "few": "{count} nástroje",
+      "many": "{count} nástroje",
+      "other": "{count} nástrojů"
+    },
+    "title": "Nástroje",
+    "source_count": {
+      "one": "{count} zdroj",
+      "few": "{count} zdroje",
+      "many": "{count} zdroje",
+      "other": "{count} zdrojů"
+    }
+  },
+  "approval": {
+    "title": "Povolit „{tool}“?",
+    "hint": "Asistent chce provést změnu. Zkontrolujte podrobnosti a poté potvrďte nebo odmítněte.",
+    "edit_hint": "Upravte hodnoty, s nimiž se nástroj spustí, a poté povolte.",
+    "invalid_json": "Toto není platný JSON.",
+    "reject": "Odmítnout",
+    "pending": "Nejprve povolte nebo odmítněte výše uvedenou akci."
+  },
+  "welcome": {
+    "greeting_morning": "Dobré ráno.",
+    "greeting_day": "Dobrý den.",
+    "greeting_evening": "Dobrý večer.",
+    "greeting_night": "Ještě nespíte.",
+    "question": "Co chcete vědět o svém domově?",
+    "disabled": "Asistent je vypnutý",
+    "not_configured": "Asistent ještě není nastaven",
+    "setup_hint": "Přidejte model v nastavení. Lokální Ollama nevyžaduje účet.",
+    "setup_user_hint": "Požádejte správce o jeho nastavení.",
+    "suggestion_today": "Co se dnes stalo doma?",
+    "suggestion_offline": "Jsou všechny kamery online?",
+    "suggestion_sensors": "Které senzory jsou právě aktivní?",
+    "suggestion_tools": "Co umíte?",
+    "suggestion_week": "Ukaž mi nejdůležitější události tohoto týdne s obrázky"
+  },
+  "usage": {
+    "tokens": "{input} vstup, {output} výstup",
+    "speed": "{rate} t/s",
+    "cost": "cca {cost}",
+    "search_count": {
+      "one": "{count} webové vyhledávání.",
+      "few": "{count} webová vyhledávání.",
+      "many": "{count} webového vyhledávání.",
+      "other": "{count} webových vyhledávání."
+    },
+    "details": "Model: {model}. Kola modelu: {turns}. Volání nástrojů: {tools}. Tokeny v mezipaměti: {cached}. Uvažovací tokeny: {reasoning}. Náklady jsou odhadem podle veřejných ceníkových cen."
+  },
+  "tool_group": {
+    "core": "camera.ui",
+    "terminal": "Příkazy shellu",
+    "docs": "Dokumentace",
+    "web": "Vyhledávání na webu"
+  },
+  "question": {
+    "action": "Odpovědět",
+    "placeholder": "Nebo napište odpověď",
+    "pending": "Nejprve odpovězte nebo přeskočte otázku výše."
+  },
+  "failure": {
+    "overloaded": "Poskytovatel je právě přetížen. Zkuste to znovu za chvíli.",
+    "rate_limit": "Příliš mnoho požadavků na poskytovatele. Zkuste to znovu za minutu.",
+    "billing": "Účet u poskytovatele nemá žádný kredit.",
+    "auth": "Poskytovatel odmítl API klíč. Zkontrolujte jej v nastavení asistenta.",
+    "model": "Poskytovatel tento model nenabízí.",
+    "too_long": "Tato konverzace je pro model příliš dlouhá. Začněte novou.",
+    "provider": "U poskytovatele došlo k chybě. Zkuste to znovu.",
+    "incomplete": "Odpověď byla přerušena. Zkuste to znovu.",
+    "cost_limit": "Limit nákladů tohoto účtu byl vyčerpán.",
+    "too_fast": "Příliš mnoho otázek najednou. Zkuste to znovu za minutu."
+  },
+  "memory": {
+    "title": "Co si o vás asistent pamatuje",
+    "empty": "Zatím nic. Zde se zobrazí fakta, která zmíníte nebo si necháte zapamatovat.",
+    "forget": "Zapomenout",
+    "forget_all": "Zapomenout vše"
+  }
+}

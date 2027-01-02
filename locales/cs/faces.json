@@ -1,0 +1,130 @@
+{
+  "page": {
+    "known": "Známé obličeje",
+    "unknown": "Neznámé obličeje",
+    "empty": "Zatím nejsou zaregistrovány žádné obličeje",
+    "empty_hint": "Obličeje se zde objeví, jakmile kamera s rozpoznáváním obličejů někoho uvidí.",
+    "unavailable": "Obličeje nejsou k dispozici",
+    "known_empty": "Zatím nejsou zaregistrovány žádné známé obličeje.",
+    "unknown_empty": "Nebyly detekovány žádné neznámé obličeje.",
+    "unknown_deleted": "Všechny neznámé obličeje smazány",
+    "select_pictures": "Vybrat obrázky"
+  },
+  "person": {
+    "empty": "Zatím žádné obrázky.",
+    "picture_count": {
+      "one": "{count} obrázek",
+      "few": "{count} obrázky",
+      "many": "{count} obrázku",
+      "other": "{count} obrázků"
+    },
+    "training_picture_count": {
+      "one": "{count} tréninkový obrázek",
+      "few": "{count} tréninkové obrázky",
+      "many": "{count} tréninkového obrázku",
+      "other": "{count} tréninkových obrázků"
+    },
+    "few_pictures_hint": {
+      "one": "Doporučuje se alespoň {count} obrázek. S méně obrázky je tato osoba často přehlížena.",
+      "few": "Doporučují se alespoň {count} obrázky. S méně obrázky je tato osoba často přehlížena.",
+      "many": "Doporučuje se alespoň {count} obrázku. S méně obrázky je tato osoba často přehlížena.",
+      "other": "Doporučuje se alespoň {count} obrázků. S méně obrázky je tato osoba často přehlížena."
+    },
+    "delete": "Smazat osobu",
+    "delete_confirm": "Smaže {name} včetně všech obrázků této osoby.",
+    "name_placeholder": "Zadejte jméno",
+    "choose_name": "Vyberte nebo zadejte jméno",
+    "enter_name": "Zadejte jméno osoby",
+    "deleted": "Osoba smazána",
+    "picture_removed": "Tréninkový obrázek odebrán"
+  },
+  "upload": {
+    "invalid_format": "Použijte obrázek ve formátu JPEG, PNG nebo WebP.",
+    "file_too_large": "Soubor je větší než {maxSize} MB.",
+    "title": "Přidat obličej",
+    "drop_hint": "Přetáhněte sem obrázek nebo klikněte pro výběr",
+    "action": "Zaregistrovat",
+    "enrolled": "Obličej zaregistrován",
+    "picture": "Obrázek"
+  },
+  "assign": {
+    "action": "Přiřadit",
+    "filed_under": "Již uloženo pod {names}.",
+    "filed_under_count": {
+      "one": "Již uloženo pod {names}: {affected} z {count} obličeje.",
+      "few": "Již uloženo pod {names}: {affected} z {count} obličejů.",
+      "many": "Již uloženo pod {names}: {affected} z {count} obličejů.",
+      "other": "Již uloženo pod {names}: {affected} z {count} obličejů."
+    },
+    "partly_visible": "Tento obličej je viditelný jen částečně.",
+    "partly_visible_count": {
+      "one": "Částečně viditelný: {affected} z {count} obličeje.",
+      "few": "Částečně viditelné: {affected} z {count} obličejů.",
+      "many": "Částečně viditelné: {affected} z {count} obličejů.",
+      "other": "Částečně viditelné: {affected} z {count} obličejů."
+    },
+    "assigned": "Obličej přiřazen",
+    "group_count": {
+      "one": "{count} obličej ve skupině",
+      "few": "{count} obličeje ve skupině",
+      "many": "{count} obličeje ve skupině",
+      "other": "{count} obličejů ve skupině"
+    },
+    "group": "Přiřadit skupinu",
+    "ungrouped": "Bez skupiny",
+    "remove_from_group": "Odebrat ze skupiny",
+    "ungrouped_hint": "Záběry, které zatím nezapadají do žádné skupiny."
+  },
+  "mark": {
+    "hint": "Označené obrázky mohou zhoršit rozpoznávání. Klepnutím na značku zjistíte důvod.",
+    "harmful_count": {
+      "one": "{count} obrázek může zhoršit rozpoznávání",
+      "few": "{count} obrázky mohou zhoršit rozpoznávání",
+      "many": "{count} obrázku může zhoršit rozpoznávání",
+      "other": "{count} obrázků může zhoršit rozpoznávání"
+    },
+    "to_check_count": {
+      "one": "{count} ke kontrole",
+      "few": "{count} ke kontrole",
+      "many": "{count} ke kontrole",
+      "other": "{count} ke kontrole"
+    },
+    "filed_under": "Také uloženo pod {names}, ponechte pouze pro jednu osobu",
+    "unclear": "Nejasný obličej, bude lepší jej odstranit",
+    "unlike": "Rozpoznávání jej nedokáže propojit s ostatními obrázky a nepoužívá jej",
+    "partly_visible": "Obličej je částečně viditelný, ponechte pouze pokud chybí lepší obrázky",
+    "same_as": "Stejné jako jiný obrázek, jeden stačí"
+  },
+  "index": {
+    "rescan": "Znovu prohledat stávající události",
+    "title": "Znovu vložit obličeje",
+    "description": "Znovu vloží zaregistrované obrázky pro používaný model rozpoznávání. Obrázky, které již mají vektor, budou přeskočeny.",
+    "up_to_date": "Všechny zaregistrované obrázky jsou aktuální. Nic nebylo nutné vkládat.",
+    "running_hint": "Zaregistrované obrázky se všímají. Rozpoznávání bude do dokončení neúplné.",
+    "checking": "Kontrolují se zaregistrované obrázky…",
+    "progress": "Vkládání {done}/{total}",
+    "result": {
+      "one": "Vložen {done} z {count} obrázku.",
+      "few": "Vloženy {done} z {count} obrázků.",
+      "many": "Vloženo {done} z {count} obrázku.",
+      "other": "Vloženo {done} z {count} obrázků."
+    },
+    "skipped_hint": "Některé obrázky osob {names} neobsahují žádný obličej, který by tento model dokázal přečíst, a byly odstraněny. Budou nadále rozpoznávány ze svých ostatních obrázků.",
+    "unusable_hint": "Žádný použitelný obrázek pro {names}. Přidejte bližší, jinak zůstanou nerozpoznáni.",
+    "rescanned_count": {
+      "one": "{count} obličej aktualizován v existujících událostech",
+      "few": "{count} obličeje aktualizovány v existujících událostech",
+      "many": "{count} obličeje aktualizovány v existujících událostech",
+      "other": "{count} obličejů aktualizováno v existujících událostech"
+    },
+    "rescan_empty": "Nebyla nalezena žádná nová shoda"
+  },
+  "ignore": {
+    "action": "Ignorovat",
+    "group": "Ignorovat skupinu",
+    "title": "Ignorované obličeje",
+    "hint": "Tyto obličeje se již neshromažďují. Obnovením je můžete opět zobrazit.",
+    "ignored": "Obličej ignorován",
+    "restored": "Obličej obnoven"
+  }
+}

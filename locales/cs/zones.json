@@ -1,0 +1,88 @@
+{
+  "editor": {
+    "labels": "Štítky",
+    "new": "Nový",
+    "hint": "Bez zón se počítá celý obrázek. Zóny pohybu a objektů omezují, kde se detekce počítají, alarmové zóny určují, co vás upozorní, soukromé zóny zakrývají oblast a čáry hlásí objekty, které jimi procházejí.",
+    "empty": "Na této kameře zatím nejsou žádné zóny ani čáry.",
+    "delete_confirm": "Smazat tuto položku?",
+    "edit": "Upravit zóny",
+    "color": "Barva",
+    "delete_line": "Smazat čáru",
+    "delete_zone": "Smazat zónu",
+    "updated": "Zóna aktualizována",
+    "incomplete": "Tyto zóny vyžadují alespoň 3 body: {zones}"
+  },
+  "entry": {
+    "motion": "Zóna pohybu",
+    "object": "Zóna objektu",
+    "privacy": "Zóna soukromí",
+    "alert": "Alarmová zóna",
+    "line": "Přechod čáry",
+    "autotrack": "Zóna automatického sledování"
+  },
+  "kind": {
+    "motion": "Pohyb",
+    "object": "Objekt",
+    "alert": "Alarm",
+    "autotrack": "Automatické sledování"
+  },
+  "object": {
+    "base_labels": "Základní",
+    "labels_hint": "V této zóně se počítají pouze vybrané typy. Pokud nevyberete žádný, počítá se zde každý typ. Obličeje a značky rozhodují o tom, zda to, co se zde počítá, získá také jméno.",
+    "identification": "Identifikace",
+    "recognize_faces": "Rozpoznávat obličeje",
+    "read_plates": "Číst registrační značky",
+    "match_hint": "Rozhoduje, kdy se objekt počítá pro tuto zónu. \"Dotkne se\" jej akceptuje, jakmile do ní zasáhne jakákoliv část, \"zcela uvnitř\" až poté, co je v zóně celý rámeček."
+  },
+  "tab": {
+    "motion_hint": "Zóny pohybu určují, kde se pohyb počítá. Bez nich se počítá celý obrázek.",
+    "object_hint": "Zóny objektů určují, které typy se kde počítají. Bez zóny se každý typ počítá všude. Se zónou se typ počítá pouze uvnitř zóny, která jej uvádí, a zóna bez typů počítá každý typ.",
+    "alert_hint": "Alarmové zóny určují, co vás upozorní, nikdy nemění detekci ani záznam. Bez zóny upozorňuje každý detekovaný typ. Se zónou upozorňují pouze typy vybrané zde, a to pouze zevnitř zóny.",
+    "privacy_hint": "Soukromé zóny jsou oblasti, které camera.ui zakrývá. Bez nich není skryto nic. Uvnitř nich je živý náhled, přehrávání a obrázky zakryty a detekce jsou zahozeny, pokud si je neuchováte.",
+    "lines_hint": "Čára hlásí objekty, které ji překročí ve zvoleném směru. Bez ní se nehlásí nic. Čára nikdy nefiltruje detekci.",
+    "motion": "Pohyb",
+    "object": "Objekty",
+    "alert": "Alarmy",
+    "privacy": "Soukromí",
+    "lines": "Čáry",
+    "autotrack": "Automatické sledování",
+    "autotrack_hint": "Zóny automatického sledování určují, kde kamera začne sledovat. Sledování pokračuje i za jejich hranicemi. Bez zóny sleduje všude. Nakreslete je na obrázek výchozí pozice."
+  },
+  "alert": {
+    "labels_hint": "Vybrané typy upozorňují pouze tehdy, když jsou uvnitř této zóny. Pokud nevyberete žádný, upozorňuje odsud každý typ.",
+    "attributes": "Kdo nebo co přesně",
+    "faces_hint": "Pokud není vybráno nic, upozorňuje každý obličej. Výběrem osob lze upozornění omezit, \"Neznámý\" zahrnuje každého, koho rozpoznávání nedokáže pojmenovat.",
+    "faces_known": "Jakýkoliv známý obličej",
+    "faces_unknown": "Neznámé obličeje",
+    "plates": "Registrační značky",
+    "plates_hint": "Pokud není zapsáno nic, upozorňuje každá značka. Zadejte značky pro omezení.",
+    "plates_placeholder": "Zadejte značku a stiskněte Enter",
+    "conflict": "Tato kamera nerozpoznává {labels}, takže tyto typy nikdy neupozorní. Přidejte je do zóny objektů nebo je zde odeberte.",
+    "match_hint": "Rozhoduje, kdy je objekt dostatečně uvnitř pro spustění upozornění. \"Stojí v\" používá bod, kde se objekt dotýká země, takže osoba, jejíž tělo zasahuje do zóny, ale nohy jsou venku, upozornění nespustí. \"Dotýká se\" je nejvolnější, \"zcela uvnitř\" nejpřísnější."
+  },
+  "line": {
+    "labels_hint": "Tuto čáru spouštějí pouze vybrané typy. Pokud nevyberete žádný, spouští ji každý typ.",
+    "direction": "Směr přechodu",
+    "direction_hint": "Kterým směrem musí objekt čáru překročit, aby byl hlášen. Oboustranně hlásí každý přechod, jednosměrná nastavení hlásí pouze tento směr.",
+    "direction_both": "A ↔ B, oběma směry"
+  },
+  "match": {
+    "title": "Považovat za uvnitř, když",
+    "anchor": "Objekt stojí v zóně",
+    "intersect": "Objekt se dotýká zóny",
+    "contain": "Objekt je zcela uvnitř"
+  },
+  "privacy": {
+    "detections": "Detekce uvnitř",
+    "detections_hint": "Co se stane s objekty nalezenými uvnitř této zóny. Zahozeno znamená, že se nikdy nestanou událostí, nadále počítat znamená, že jsou detekovány obvyklým způsobem a zakrytý je pouze obrázek.",
+    "detections_dropped": "Budou zahozeny",
+    "detections_kept": "Nadále se počítají",
+    "fallback": "Pokud nelze obrázek zakrýt",
+    "fallback_send": "Přesto odeslat",
+    "fallback_drop": "Neodesílat žádný obrázek",
+    "fallback_hint": "Některé formáty kamer nelze maskovat. Buď obrázek dorazí nezakrytý a vy jej smažete, nebo pro daný okamžik neexistuje žádný obrázek."
+  },
+  "autotrack": {
+    "labels_hint": "Kamera z této zóny sleduje pouze vybrané typy. Pokud nevyberete žádný, sleduje každý typ."
+  }
+}

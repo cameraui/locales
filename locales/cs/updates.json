@@ -1,0 +1,92 @@
+{
+  "app": {
+    "available": "Aktualizace k dispozici",
+    "installed": "Nová verze camera.ui je připravena",
+    "action": "Aktualizovat nyní",
+    "applying": "Aplikuje se aktualizace…",
+    "version_hint": "Verze této aplikace.",
+    "beta": "Beta aktualizace",
+    "beta_hint": "Získejte verze před jejich vydáním: aktualizace serveru a v mobilní aplikaci také aktualizace rozhraní.",
+    "server_version_hint": "Verze camera.ui na serveru."
+  },
+  "page": {
+    "all_up_to_date": "Vše je aktuální",
+    "check_now": "Zkontrolovat aktualizace",
+    "checked_at": "Naposledy zkontrolováno v {time}",
+    "no_changelog": "Seznam změn není k dispozici",
+    "pending": {
+      "one": "Dostupná {count} aktualizace",
+      "few": "Dostupné {count} aktualizace",
+      "many": "Dostupné {count} aktualizace",
+      "other": "Dostupných {count} aktualizací"
+    },
+    "server_needs_node": "camera.ui v{version} vyžaduje novější Node.js",
+    "server_last_hint": "Server se aktualizuje jako poslední a restartuje se.",
+    "up_to_date": "Aktuální",
+    "update_all": "Aktualizovat vše",
+    "update_anyway": "Přesto aktualizovat",
+    "updated_to": "Aktualizováno na v{version}"
+  },
+  "blocked": {
+    "desktop": "Aktualizace pomocí desktopové aplikace",
+    "launcher": "Bez launcheru, aktualizujte na jeho vlastním zařízení",
+    "legacy": "Aktualizujte jednou na jeho vlastním zařízení"
+  },
+  "progress": {
+    "cancelling": "Rušení…",
+    "done": "Aktualizace dokončena",
+    "install_done": "Instalace dokončena",
+    "install_failed": {
+      "one": "Instalace ({count}) se nezdařila",
+      "few": "{count} instalace se nezdařily",
+      "many": "{count} instalace se nezdařily",
+      "other": "{count} instalací se nezdařilo"
+    },
+    "installing_plugins": {
+      "one": "Instaluje se {count} plugin…",
+      "few": "Instalují se {count} pluginy…",
+      "many": "Instaluje se {count} pluginu…",
+      "other": "Instaluje se {count} pluginů…"
+    },
+    "installing_name": "Instaluje se {name}…",
+    "preparing_updates": "Připravují se aktualizace…",
+    "updating_step": "Aktualizuje se {name} ({done}/{total})",
+    "installing_updates": {
+      "one": "Instaluje se {count} aktualizace…",
+      "few": "Instalují se {count} aktualizace…",
+      "many": "Instaluje se {count} aktualizace…",
+      "other": "Instaluje se {count} aktualizací…"
+    },
+    "preparing": "Připravuje se…",
+    "steps_done": "Dokončeno {done} z {total}",
+    "server_last": "server se aktualizuje jako poslední a restartuje se",
+    "updating_name": "Aktualizuje se {name}…"
+  },
+  "left_behind": {
+    "desktop": "aktualizuje se pomocí desktopové aplikace",
+    "failed": "jeho aktualizace se nezdařila",
+    "launcher": "běží bez launcheru",
+    "legacy": "je nutné jednou aktualizovat na jeho vlastním zařízení",
+    "offline": "offline",
+    "pending": "zatím neaktualizováno"
+  },
+  "confirm": {
+    "workers_description": "Tyto workery si zachovají svou verzi a již se nebudou připojovat k camera.ui v{version}:",
+    "workers_title": "Workery zůstávají pozadu",
+    "workers_unknown": "camera.ui v{version} neuvádí, které workery akceptuje. Tyto workery si zachovají svou verzi a nemusí se již připojit:"
+  },
+  "failure": {
+    "not_back": "Po restartu se nevrátil do {minutes} min",
+    "no_restart": "Nedošlo k restartu do {minutes} min, důvod ukazuje protokol na workeru",
+    "no_word": "Žádná odpověď od workeru po dobu {minutes} min",
+    "too_long": "Není dokončeno po {minutes} min",
+    "desktop_protocol": "Desktopová aplikace se vrátila ve verzi {version}, která s tímto serverem nespolupracuje",
+    "desktop_unchanged": "Desktopová aplikace po restartu stále běží na verzi {version}",
+    "still_old": "Po restartu stále běží na verzi {version}",
+    "rolled_back": "Stále běží na verzi {version}, aktualizace byla vrácena zpět: {reason}",
+    "not_applied": "Stále běží na verzi {version}, aktualizaci se nepodařilo použít: {reason}",
+    "worker_removed": "Worker byl odebrán",
+    "workers_left_behind": "Přeskočeno, tyto workery by se již nepřipojily: {workers}",
+    "server_not_applied": "Server se restartoval bez aktualizace"
+  }
+}

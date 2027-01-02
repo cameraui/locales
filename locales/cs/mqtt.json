@@ -1,0 +1,52 @@
+{
+  "connection": {
+    "test_succeeded": "Připojeno k MQTT brokeru",
+    "test_failed": "Připojení se nezdařilo: {message}",
+    "host": "Host",
+    "client_id": "Client ID",
+    "topic_prefix": "Předpona tématu",
+    "topic_prefix_hint": "Všechna témata camera.ui začínají touto předponou.",
+    "verify_certificate": "Ověřit certifikát serveru",
+    "verify_certificate_hint": "Vypínejte pouze u brokerů s certifikátem podepsaným sám sebou.",
+    "ca_certificate": "Certifikát CA (PEM)",
+    "client_certificate": "Klientský certifikát (PEM)",
+    "client_key": "Klientský klíč (PEM)",
+    "keep_key_hint": "Ponechte prázdné pro zachování uloženého klíče."
+  },
+  "broker": {
+    "title": "MQTT broker",
+    "description": "Připojí camera.ui k MQTT brokeru – k vestavěnému nebo k vašemu stávajícímu. Home Assistant rozpozná kamery a senzory pomocí discovery.",
+    "status_hint": "Zda je camera.ui právě připojena k MQTT brokeru.",
+    "enabled_hint": "Odesílá události z camera.ui a stavy kamer a senzorů do vašeho MQTT brokeru.",
+    "external": "Externí broker",
+    "embedded": "Vestavěný broker"
+  },
+  "state": {
+    "connected": "Připojeno",
+    "connecting": "Připojování…",
+    "reconnecting": "Opětovné připojování…",
+    "disabled": "Vypnuto",
+    "error": "Chyba"
+  },
+  "embedded": {
+    "description": "camera.ui spouští vlastní MQTT broker. Připojte svá MQTT zařízení pomocí níže uvedené adresy a přihlašovacích údajů.",
+    "address": "Adresa brokera",
+    "address_hint": "Zadejte tuto adresu a přihlašovací údaje do svých MQTT zařízení.",
+    "running": "Vestavěný broker běží na portu {port}",
+    "running_with_tls": "Vestavěný broker běží na portech {port} a {tlsPort} (TLS)",
+    "tls_failed": "Port TLS se nepodařilo otevřít: {message}",
+    "tls": "TLS",
+    "tls_hint": "Šifrovaná spojení na druhém portu.",
+    "tls_port": "Port TLS",
+    "unencrypted": "Nešifrovaně ze sítě",
+    "unencrypted_hint": "Vypněte tuto možnost, jakmile všechna vaše zařízení začnou používat TLS.",
+    "tls_address": "Adresa brokera (TLS)",
+    "tls_address_hint": "Zařízení vyžadují certifikát camera.ui z Nastavení → Systém."
+  },
+  "home_assistant": {
+    "discovery": "Home Assistant discovery",
+    "discovery_hint": "Automaticky vytvoří zařízení a entity v Home Assistantu.",
+    "prefix": "Předpona discovery",
+    "prefix_hint": "Musí odpovídat předponě discovery nastavené v Home Assistantu (výchozí: homeassistant)."
+  }
+}

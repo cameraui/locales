@@ -1,0 +1,219 @@
+{
+  "library": {
+    "groups": "Skupiny",
+    "scenes": "Scény",
+    "drag_hint": "Přetáhněte widget na jeho místo nebo na něj klikněte pro přidání na konec.",
+    "tap_hint": "Podržte widget a přetáhněte jej na jeho místo, nebo na něj klepněte.",
+    "title": "Widgety",
+    "search": "Hledat widgety",
+    "on_page": "Na této stránce"
+  },
+  "scene": {
+    "kind": "Scéna",
+    "run": "Spustit {name}",
+    "started": "Spuštěno",
+    "failed": "Selhalo {ago}"
+  },
+  "floorplan": {
+    "open": "Otevřít půdorys podlaží {level}",
+    "empty": "Na tomto podlaží zatím nejsou žádné místnosti.",
+    "lit_count": {
+      "one": "{count} místnost s rozsvíceným světlem",
+      "few": "{count} místnosti s rozsvíceným světlem",
+      "many": "{count} místnosti s rozsvíceným světlem",
+      "other": "{count} místností s rozsvíceným světlem"
+    },
+    "motion_rooms": "Pohyb: {rooms}",
+    "open_rooms": "Otevřeno: {rooms}",
+    "more_rooms": {
+      "one": "O jednu místnost více",
+      "few": "Další {count} místnosti",
+      "many": "Dalších {count} místnosti",
+      "other": "Dalších {count} místností"
+    },
+    "motion_count": {
+      "one": "Pohyb v {count} místnosti",
+      "few": "Pohyb ve {count} místnostech",
+      "many": "Pohyb ve {count} místnostech",
+      "other": "Pohyb v {count} místnostech"
+    },
+    "open_count": {
+      "one": "{count} otevřená místnost",
+      "few": "{count} otevřené místnosti",
+      "many": "{count} otevřené místnosti",
+      "other": "{count} otevřených místností"
+    }
+  },
+  "camera": {
+    "options": "Možnosti kamery",
+    "actions": "Akce kamery",
+    "disable": "Deaktivovat kameru",
+    "enable": "Aktivovat kameru",
+    "members": "Kamery v této kartě",
+    "rotate": "Přepínat kamery",
+    "rotate_off": "Ručně",
+    "rotate_seconds": {
+      "one": "Každou sekundu",
+      "few": "Každé {count} sekundy",
+      "many": "Každé {count} sekundy",
+      "other": "Každých {count} sekund"
+    },
+    "rotate_minutes": {
+      "one": "Každou minutu",
+      "few": "Každé {count} minuty",
+      "many": "Každé {count} minuty",
+      "other": "Každých {count} minut"
+    },
+    "follow": "Přejít na kameru",
+    "follow_off": "Nikdy",
+    "follow_motion": "Při pohybu",
+    "follow_detection": "Při detekci",
+    "empty": "Na této stránce nejsou žádné kamery",
+    "empty_hint": "Upravte stránku a zobrazte je znovu.",
+    "watch_live": "Sledovat živě",
+    "back_to_snapshot": "Zpět na snímek",
+    "talk": "Mluvit",
+    "stop_talking": "Ukončit hovor",
+    "fullscreen": "Celá obrazovka"
+  },
+  "page": {
+    "house": "Domov",
+    "tabs": "Stránky",
+    "empty": "Zatím zde nic není",
+    "empty_hint": "Upravte stránku a přidejte prvky z libovolné místnosti.",
+    "edit": "Upravit stránku",
+    "kiosk": "Režim kiosku",
+    "exit_kiosk": "Ukončit režim kiosku",
+    "show_device": "Zobrazit {name}",
+    "number": "Stránka {number}",
+    "loading": "Načítá se řídicí panel"
+  },
+  "room": {
+    "empty": "Tato místnost je prázdná",
+    "empty_hint": "Kamery a senzory se zde zobrazí, jakmile je přidáte.",
+    "none": "Bez místnosti",
+    "arrange_hint": "Přetažením úchytu změníte pořadí.",
+    "arrange": "Uspořádat místnosti",
+    "all": "Všechny místnosti",
+    "current": "Místnost: {name}",
+    "hidden": "Skryté",
+    "earlier": "Předchozí místnosti",
+    "more": "Další místnosti",
+    "hide": "Skrýt {name}",
+    "show": "Zobrazit {name}"
+  },
+  "edit": {
+    "remove_widget": "Odebrat widget",
+    "change_size": "Změnit velikost",
+    "page": "Stránka",
+    "new_devices": "Zobrazovat nová zařízení",
+    "new_devices_hint": "Nové kamery a zařízení z této místnosti se objeví automaticky.",
+    "show_categories": "Zobrazovat kategorie",
+    "show_categories_hint": "Lišta se světly, klimatem, zabezpečením a dalšími.",
+    "clear_page": "Vyprázdnit stránku",
+    "reset_page": "Obnovit stránku",
+    "arrange_hint": "Zaplnit mezery a uklidit stránku"
+  },
+  "size": {
+    "small": "Malá",
+    "mini": "Mini",
+    "row": "Řádek",
+    "tile": "Dlaždice",
+    "widget": "Widget",
+    "medium": "Střední",
+    "large": "Velká",
+    "full": "Plná šířka"
+  },
+  "note": {
+    "title": "Upozornění",
+    "empty": "Vše v pořádku",
+    "count": {
+      "one": "{count} upozornění",
+      "few": "{count} upozornění",
+      "many": "{count} upozornění",
+      "other": "{count} upozornění"
+    }
+  },
+  "note_kind": {
+    "alarm": "Alarm",
+    "open": "Otevřeno",
+    "unlocked": "Odemčeno",
+    "battery": "Slabá baterie",
+    "offline": "Nedostupné"
+  },
+  "dock": {
+    "title": "Kategorie",
+    "add": "Přidat kategorii",
+    "remove": "Odebrat {name}",
+    "none": "Zatím žádné",
+    "empty": "Zatím zde nic není."
+  },
+  "dock_category": {
+    "light": "Světla",
+    "climate": "Klima",
+    "security": "Zabezpečení",
+    "locks": "Zámky",
+    "openings": "Dveře a okna",
+    "media": "Média"
+  },
+  "profile": {
+    "default": "Výchozí",
+    "numbered": "Profil {number}",
+    "current_automatic": "Profil: {name}, automaticky",
+    "current_kept": "Profil: {name}, pevně na tomto zařízení",
+    "automatic": "Automaticky",
+    "automatic_shows": "Zobrazuje se {name}",
+    "default_hint": "Když neodpovídá žádné pravidlo",
+    "no_rule": "Pouze ručně",
+    "new": "Nový profil",
+    "edit": "Upravit profil",
+    "delete": "Smazat profil",
+    "delete_confirm": "Smazat profil {name}? Zařízení, která jej zobrazují, přejdou na jiný.",
+    "start": "Začít s",
+    "start_empty": "Prázdný",
+    "start_copy": "Kopie profilu {name}",
+    "rule": "Zobrazovat automaticky",
+    "rule_hint": "Neobsazená pole se nepočítají. Bez pravidla vybíráte profil ručně.",
+    "orientation_any": "Libovolná",
+    "orientation_portrait": "Na výšku",
+    "orientation_landscape": "Na šířku",
+    "range_min": "od",
+    "range_max": "do",
+    "window_portrait": "Toto okno: {width} × {height} px, na výšku",
+    "window_landscape": "Toto okno: {width} × {height} px, na šířku",
+    "use_window": "Použít toto okno",
+    "rule_width_range": "šířka {min} až {max} px",
+    "rule_width_from": "šířka od {min} px",
+    "rule_width_to": "šířka do {max} px",
+    "rule_height_range": "výška {min} až {max} px",
+    "rule_height_from": "výška od {min} px",
+    "rule_height_to": "výška do {max} px"
+  },
+  "group": {
+    "default_name": "Skupina",
+    "count_on_of": {
+      "one": "{count} z {total} zapnuto",
+      "few": "{count} z {total} zapnuto",
+      "many": "{count} z {total} zapnuto",
+      "other": "{count} z {total} zapnuto"
+    },
+    "name": "Název skupiny",
+    "take_out": "Odebrat {name} ze skupiny",
+    "device": {
+      "one": "Zařízení s {count} senzorem",
+      "few": "Zařízení se {count} senzory",
+      "many": "Zařízení s {count} senzoru",
+      "other": "Zařízení se {count} senzory"
+    },
+    "create": "Vytvořit skupinu",
+    "join": "Přidat do {name}",
+    "dissolve": "Rozpustit skupinu",
+    "create_as": "Seskupit jako {name}",
+    "members": "Členové",
+    "join_actions": "Přidat ke kamerám"
+  },
+  "clock": {
+    "title": "Hodiny",
+    "week": "Týden {week}"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "time": {
+    "ago": "před {time}",
+    "hours_minutes": "{hours} h {minutes} min",
+    "minutes": "{minutes} min",
+    "seconds": {
+      "one": "{count} sekunda",
+      "few": "{count} sekundy",
+      "many": "{count} sekundy",
+      "other": "{count} sekund"
+    },
+    "earlier": "DŘÍVE",
+    "earlier_this_week": "Dříve tento týden",
+    "just_now": "PRÁVĚ TEĎ",
+    "now": "TEĎ",
+    "yesterday_at": "Včera v {time}"
+  },
+  "home": {
+    "more_offline": "{camera} a {count} dalších offline",
+    "camera_offline": "{camera} offline",
+    "events": {
+      "one": "{count} událost",
+      "few": "{count} události",
+      "many": "{count} události",
+      "other": "{count} událostí"
+    },
+    "cameras_of": "{count} z {total} kamer",
+    "online_of": "{count} z {total} online",
+    "persons": {
+      "one": "{count} osoba",
+      "few": "{count} osoby",
+      "many": "{count} osoby",
+      "other": "{count} osob"
+    },
+    "recording": {
+      "one": "{count} nahrává",
+      "few": "{count} nahrávají",
+      "many": "{count} nahrává",
+      "other": "{count} nahrává"
+    },
+    "vehicles": {
+      "one": "{count} vozidlo",
+      "few": "{count} vozidla",
+      "many": "{count} vozidla",
+      "other": "{count} vozidel"
+    },
+    "attention": "POZOR",
+    "all_quiet": "Vše je v klidu.",
+    "camera_back": "Kamera je opět online",
+    "all_normal": "Vše vypadá v pořádku.",
+    "notice": "UPOZORNĚNÍ",
+    "no_activity": "Žádná aktivita od {time}.",
+    "recent_activity": "NEDÁVNÁ AKTIVITA",
+    "resolved": "VYŘEŠENO",
+    "watch": "Sledovat",
+    "happening_now": "právě probíhá"
+  },
+  "update": {
+    "server_too_old": "Na serveru {server} běží starší verze, než tato aplikace podporuje.",
+    "or_newer": "{version} nebo novější",
+    "open_anyway": "Přesto otevřít",
+    "other_server": "Jiný server",
+    "description": "Aktualizujte camera.ui a zkuste to znovu.",
+    "title": "Je vyžadována aktualizace"
+  },
+  "player": {
+    "lost": "Ztraceno {duration}",
+    "position": "{count} Z {total}",
+    "quality_lost": "Disk je příliš pomalý, bez kvality {qualities}",
+    "live": "ŽIVĚ",
+    "no_recording": "V tuto chvíli není k dispozici žádný záznam",
+    "playback": "PŘEHRÁVÁNÍ",
+    "again": "Přehrát znovu",
+    "exit": "Stisknutím tlačítka Menu ukončíte",
+    "requested": "Záznam na vyžádání v kvalitě {qualities}",
+    "quality_missing": "Záznam bez kvality {qualities}",
+    "by_automation": "automatizací {automation}",
+    "locked": "zamknuto"
+  },
+  "sensors": {
+    "in_use": "{state} · používá se",
+    "waiting": "{state} · čeká se na zařízení",
+    "privacy_failed": "Režim soukromí se nepodařilo přepnout",
+    "loading": "Načítání senzorů",
+    "modes": "Režimy",
+    "empty": "Žádné senzory",
+    "privacy": "SOUKROMÍ",
+    "power": "Napájení",
+    "security_off": "Vypnuto"
+  },
+  "events": {
+    "more": "{count}+ událostí",
+    "all_sounds": "Všechny zvuky",
+    "animals": "Zvířata",
+    "any_color": "Libovolná barva",
+    "any_type": "Libovolný typ",
+    "and_episodes": "Události a epizody",
+    "load_failed": "Události se nepodařilo načíst",
+    "favorites": "Oblíbené",
+    "filter_count": "Filtr · {count}",
+    "loading": "Načítání událostí",
+    "empty": "Žádné události",
+    "no_matches": "Filtru neodpovídají žádné události",
+    "persons": "Osoby",
+    "vehicle_color": "Barva vozila",
+    "vehicle_type": "Typ vozidla"
+  },
+  "sign_in": {
+    "address_example": "192.168.1.10 nebo https://cam.example.com",
+    "add_server": "Přidat server",
+    "choose_server": "Vybrat server",
+    "manual": "Připojit ručně",
+    "welcome": "Připojte toto Apple TV ke svému serveru camera.ui a sledujte své kamery živě.",
+    "unreachable": "K serveru {server} se nelze připojit.",
+    "token_description": "V camera.ui vytvořte token v části Nastavení, Účet, API tokeny a poté jej zadejte sem.",
+    "address_invalid": "Zadejte platnou adresu serveru.",
+    "code_description": "Zadejte kód z autentizační aplikace nebo jeden ze záložních kódů.",
+    "found": "Nalezeno v síti",
+    "address_description": "IP nebo název hostitele v místní síti, případně celá adresa vzdáleného serveru.",
+    "code_invalid": "Neplatný kód.",
+    "address": "Adresa serveru",
+    "server_error": "Server vrátil chybu {status}",
+    "title": "Přihlásit se k {server}",
+    "with_token": "Přihlásit se pomocí API tokenu",
+    "with_token_instead": "Přihlásit se raději pomocí API tokenu",
+    "token_rejected": "Server tento token odmítl.",
+    "code": "Dvoufázový kód",
+    "verify": "Ověřit"
+  },
+  "settings": {
+    "app_version": "Verze aplikace",
+    "open_at_launch": "Otevřít při spuštění",
+    "reconnecting": "Opětovné připojování",
+    "server_picker": "Výběr serveru",
+    "server_version": "Verze serveru",
+    "signed_out": "Odhlášeno",
+    "this_server": "Tento server",
+    "not_allowed": "není povoleno",
+    "not_installed": "není nainstalováno",
+    "signed_out_short": "odhlášeno"
+  },
+  "layout": {
+    "custom": "Vlastní",
+    "edit": "Upravit rozvržení",
+    "hold_to_move": "Podržením přesunete",
+    "narrower": "Užší",
+    "no_camera": "Žádná kamera",
+    "no_cameras": "Žádné kamery",
+    "shorter": "Nižší",
+    "tile": "DLAŽDICE",
+    "taller": "Vyšší",
+    "wider": "Širší"
+  },
+  "top_shelf": {
+    "description": "Události z těchto kamer se zobrazují v Top Shelf.",
+    "name": "Top Shelf",
+    "title": "Nedávné události"
+  },
+  "picture": {
+    "fill": "Vyplnit obrazovku",
+    "low_quality": "Zde nízká kvalita",
+    "mid_quality": "Zde střední kvalita",
+    "no_signal": "Bez signálu",
+    "whole": "Celý obrázek",
+    "connecting": "připojování",
+    "loading": "načítání",
+    "no_signal_for": "bez signálu po dobu {duration}",
+    "reconnecting": "opětovné připojování"
+  },
+  "permission": {
+    "local_network": "camera.ui vyhledává servery camera.ui ve vaší místní síti.",
+    "microphone": "camera.ui používá připojený iPhone jako mikrofon pro mluvení přes kameru."
+  }
+}

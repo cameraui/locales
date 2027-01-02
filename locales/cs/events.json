@@ -1,0 +1,209 @@
+{
+  "tap_to_view": "Klepnutím zobrazíte.",
+  "subject": {
+    "named": "Spatřeno: {name}",
+    "plate": "Spatřena značka {plate}",
+    "plates": {
+      "one": "Detekována {count} značka",
+      "few": "Detekovány {count} značky",
+      "many": "Detekováno {count} značky",
+      "other": "Detekováno {count} značek"
+    },
+    "people": {
+      "one": "Detekována osoba",
+      "few": "Detekovány {count} osoby",
+      "many": "Detekováno {count} osoby",
+      "other": "Detekováno {count} osob"
+    },
+    "vehicles": {
+      "one": "Detekováno vozidlo",
+      "few": "Detekována {count} vozidla",
+      "many": "Detekováno {count} vozidla",
+      "other": "Detekováno {count} vozidel"
+    },
+    "animals": {
+      "one": "Detekováno zvíře",
+      "few": "Detekována {count} zvířata",
+      "many": "Detekováno {count} zvířat",
+      "other": "Detekováno {count} zvířat"
+    },
+    "other": {
+      "one": "Detekce: {label}",
+      "few": "{count}× detekce: {label}",
+      "many": "{count}× detekce: {label}",
+      "other": "{count}× detekce: {label}"
+    },
+    "activity": "Detekována aktivita"
+  },
+  "trigger": {
+    "motion": "Detekován pohyb",
+    "doorbell": "Zazvonil zvonek",
+    "audio": "Detekce: {label}",
+    "contact": "Kontakt aktivován",
+    "siren": "Siréna spuštěna",
+    "security_system": "Alarm spuštěn",
+    "smoke": "Detekován kouř",
+    "gas": "Detekován plyn",
+    "carbon_monoxide": "Detekován oxid uhelnatý",
+    "heat": "Detekováno horko",
+    "leak": "Detekován únik vody",
+    "cold": "Detekován chlad",
+    "vibration": "Detekována vibrace",
+    "tamper": "Detekována sabotáž",
+    "problem": "Zjištěn problém",
+    "lock": "Zámek odemčen",
+    "garage": "Garážová vrata otevřena",
+    "occupancy": "Detekována obsazenost",
+    "switch": "Spínač zapnut",
+    "light": "Světlo zapnuto",
+    "power": "Napájení zapnuto",
+    "glass_break": "Detekováno rozbití skla",
+    "access": "Přístup povolen",
+    "presence": "Příchod domů",
+    "cover": "Kryt otevřen",
+    "valve": "Ventil otevřen",
+    "fan": "Ventilátor zapnut",
+    "humidifier": "Zvlhčovač zapnut",
+    "air_purifier": "Čistička vzduchu zapnuta",
+    "thermostat": "Termostat spuštěn",
+    "water_heater": "Ohřívač vody zapnut",
+    "vacuum": "Vysavač spuštěn",
+    "lawn_mower": "Sekačka spuštěna",
+    "media_player": "Přehrávač zapnut",
+    "scene": "Scéna aktivována",
+    "chime": "Gong zazvonil",
+    "button": "Tlačítko stisknuto",
+    "battery": "Slabá baterie",
+    "air_quality": "Špatná kvalita vzduchu"
+  },
+  "audio": {
+    "doorbell": "Zvonek",
+    "glass_break": "Rozbití skla",
+    "siren": "Siréna",
+    "speaking": "Mluvení",
+    "gunshot": "Výstřel",
+    "dog_bark": "Štěkot psa",
+    "baby_cry": "Pláč dítěte",
+    "alarm": "Alarm",
+    "scream": "Křik",
+    "cat": "Kočka",
+    "car_alarm": "Autoalarm",
+    "smoke_alarm": "Kouřový alarm"
+  },
+  "camera": {
+    "offline_title": "Kamera offline",
+    "offline_body": "{camera} přestala nahrávat",
+    "online_title": "Kamera online",
+    "online_body": "{camera} opět nahrává"
+  },
+  "storage": {
+    "full_title": "Úložiště je plné",
+    "full_strict": "Záznam pozastaven, zbývá {percent} % disku. Uvolněte místo, zkraťte uchování nebo použijte režim \"Overwrite\".",
+    "full_overwrite": "Záznam pozastaven, zbývá {percent} % disku a nejsou staré záznamy ke smazání. Uvolněte místo pro pokračování.",
+    "recovered_title": "Úložiště obnoveno",
+    "recovered_body": "Místo na disku obnoveno, záznam pokračuje.",
+    "unreachable_title": "Úložiště nedostupné",
+    "unreachable_body": "Záznam pozastaven, cesta {path} není dostupná. Připojte disk nebo zvolte jinou cestu k úložišti.",
+    "reachable_title": "Úložiště dostupné",
+    "reachable_body": "Cesta k úložišti je opět dostupná, záznam pokračuje.",
+    "rejected_title": "Cesta k úložišti nezměněna",
+    "rejected_body": "Cestu {path} nelze použít ({cause}). Záznam zůstává v {current}."
+  },
+  "text_alert": {
+    "matched": "Shoda \"{text}\" na {percent} %.",
+    "matched_label": "Shoda \"{text}\" na {percent} % ({label}).",
+    "ended_empty": "Sledování \"{title}\" skončilo, nic nebylo nalezeno.",
+    "ended": {
+      "one": "Sledování \"{title}\" skončilo, {count} shoda: {hits}.",
+      "few": "Sledování \"{title}\" skončilo, {count} shody: {hits}.",
+      "many": "Sledování \"{title}\" skončilo, {count} shody: {hits}.",
+      "other": "Sledování \"{title}\" skončilo, {count} shod: {hits}."
+    }
+  },
+  "kind": {
+    "motion": "Pohyb",
+    "person": "Osoba",
+    "vehicle": "Vozidlo",
+    "animal": "Zvíře",
+    "audio": "Audio",
+    "face": "Obličej",
+    "license_plate": "Registrační značka",
+    "classifier": "Klasifikátor",
+    "sensor": "Senzor",
+    "alarm_sound": "Zvuk alarmu",
+    "other_sound": "Jiný zvuk",
+    "contact": "Kontakt",
+    "doorbell": "Zvonek",
+    "switch": "Spínač",
+    "light": "Světlo",
+    "siren": "Siréna",
+    "security_system": "Alarm",
+    "line-crossing": "Překročení linie",
+    "smoke": "Kouř",
+    "gas": "Plyn",
+    "carbonMonoxide": "Oxid uhelnatý",
+    "heat": "Horko",
+    "leak": "Únik vody",
+    "cold": "Chlad",
+    "vibration": "Vibrace",
+    "tamper": "Sabotáž",
+    "problem": "Problém",
+    "occupancy": "Obsazenost",
+    "power": "Napájení",
+    "lock": "Zámek",
+    "garage": "Garáž",
+    "glassBreak": "Rozbití skla",
+    "access": "Přístup",
+    "presence": "Přítomnost",
+    "cover": "Kryt",
+    "valve": "Ventil",
+    "fan": "Ventilátor",
+    "humidifier": "Zvlhčovač",
+    "airPurifier": "Čistička vzduchu",
+    "thermostat": "Termostat",
+    "waterHeater": "Ohřívač vody",
+    "vacuum": "Robotický vysavač",
+    "lawnMower": "Robotická sekačka",
+    "mediaPlayer": "Přehrávač médií",
+    "scene": "Scéna",
+    "chime": "Gong",
+    "button": "Tlačítko",
+    "battery": "Vybitá baterie",
+    "airQuality": "Špatná kvalita vzduchu",
+    "package": "Balík",
+    "other": "Ostatní"
+  },
+  "day_summary": {
+    "line": "{events} na {cameras}, {episodes}, {system_events}",
+    "events": {
+      "one": "{count} událost",
+      "few": "{count} události",
+      "many": "{count} události",
+      "other": "{count} událostí"
+    },
+    "events_more": {
+      "one": "více než {count} událost",
+      "few": "více než {count} události",
+      "many": "více než {count} události",
+      "other": "více než {count} událostí"
+    },
+    "cameras": {
+      "one": "{count} kamera",
+      "few": "{count} kamery",
+      "many": "{count} kamery",
+      "other": "{count} kamer"
+    },
+    "episodes": {
+      "one": "{count} epizoda",
+      "few": "{count} epizody",
+      "many": "{count} epizody",
+      "other": "{count} epizod"
+    },
+    "system_events": {
+      "one": "{count} systémová událost",
+      "few": "{count} systémové události",
+      "many": "{count} systémové události",
+      "other": "{count} systémových událostí"
+    }
+  }
+}

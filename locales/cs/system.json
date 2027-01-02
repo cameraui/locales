@@ -1,0 +1,144 @@
+{
+  "config": {
+    "go2rtc_edit_confirm": "Změny, které go2rtc nemůže převzít za provozu, jej restartují. Živé náhledy a záznamy se pak na pár sekund pozastaví.",
+    "deleted": "Konfigurace smazána",
+    "go2rtc_deleted": "Konfigurace go2rtc smazána",
+    "go2rtc_saved": "Konfigurace go2rtc uložena",
+    "go2rtc_saved_restarted": "Konfigurace go2rtc uložena, go2rtc restartováno",
+    "settings_saved_restarted": "Nastavení uloženo, go2rtc restartováno",
+    "go2rtc_restart_confirm": "Uložení restartuje go2rtc. Živé náhledy a záznamy se na pár sekund pozastaví.",
+    "file_description": "Upravte {file} přímo pro volby, které tato stránka nezobrazuje.",
+    "edit_file": "Upravit {file}",
+    "set_by_environment": "Nastaveno proměnnou prostředí {variable}."
+  },
+  "server": {
+    "reset_confirm": "Resetovat server? Všechna nastavení a data budou odstraněna.",
+    "restart_confirm": "Restartovat server?",
+    "frame_worker_restarted": "Frame worker restartován",
+    "go2rtc_restarted": "Go2rtc restartováno",
+    "was_reset": "Server resetován",
+    "restarted": "Server restartován",
+    "updated": "Server aktualizován",
+    "reset": "Resetovat server",
+    "reset_description": "Obnoví výchozí nastavení camera.ui a odstraní všechna nastavení a data. Tuto akci nelze vrátit zpět.",
+    "restart": "Restartovat server",
+    "restart_description": "Restartuje server. Dokud nebude zpět, zobrazí se obrazovka načítání a stránka se sama znovu načte.",
+    "restart_to_version": "Restartovat (v{version})"
+  },
+  "certificate": {
+    "own": "Vlastní certifikát",
+    "streaming_restart_title": "Restartovat streamovací službu?",
+    "streaming_restart_confirm": "camera.ui poskytuje nový certifikát okamžitě. Streamovací služba si udržuje vlastní kopii a načte ji při restartu, což na chvíli přeruší běžící streamy.",
+    "streaming_restarted": "Streamovací služba restartována",
+    "remove_title": "Odebrat certifikát?",
+    "remove_confirm": "camera.ui bude pro každý název opět poskytovat vlastní certifikát. Prohlížeče přistupující k serveru přes doménu budou varovat, dokud nenačtete nový.",
+    "names": "Platí pro",
+    "issuer": "Vystavil",
+    "valid_until": "Platné do",
+    "empty": "Není uložen žádný vlastní certifikát",
+    "chain_missing": "Tento soubor obsahuje pouze jeden certifikát. U veřejného vydavatele to znamená, že chybí mezipaměťové certifikáty a telefony jej odmítnou, proto raději nahrávejte fullchain.pem. U místní nebo firemní CA, která podepisuje přímo, je to očekávané.",
+    "stored": "Certifikát je uložen a používá se",
+    "removed": "Certifikát byl odebrán, camera.ui opět používá svůj vlastní",
+    "title": "Certifikát",
+    "description": "Stáhněte si certifikát tohoto serveru a přidejte jej do úložiště certifikátů vašeho zařízení. Prohlížeče pak budou připojení důvěřovat a přestanou zobrazovat varování."
+  },
+  "certificate_upload": {
+    "title": "Nahrát certifikát",
+    "description": "Certifikát a klíč jsou povinné. Řetězec je potřeba pouze v případě, že jej vydavatel dodává odděleně od certifikátu.",
+    "certificate_hint": "fullchain.pem nebo vaše .crt",
+    "key_hint": "privkey.pem nebo vaše .key",
+    "chain_hint": "chain.pem nebo ca-bundle.crt",
+    "chain_optional": "Volitelné, uživatelé certbotu mohou ponechat prázdné.",
+    "files_missing": "Certifikát a klíč jsou povinné.",
+    "file_too_large": "Tento soubor je pro certifikát příliš velký.",
+    "certificate": "Certifikát (fullchain.pem)",
+    "key": "Soukromý klíč (privkey.pem)",
+    "chain": "Řetězec (pouze pokud jej vydavatel dodává odděleně)"
+  },
+  "certificate_problem": {
+    "key-mismatch": "Klíč nepatří k tomuto certifikátu.",
+    "expired": "Platnost tohoto certifikátu vypršela.",
+    "not-yet-valid": "Tento certifikát ještě není platný.",
+    "no-key": "Klíč se nepodařilo přečíst. U šifrovaného klíče je nutné odstranit heslo.",
+    "no-certificate": "Tento soubor neobsahuje žádný certifikát.",
+    "unreadable": "Tento certifikát nebylo možné přečíst."
+  },
+  "instance": {
+    "title": "Jazyk, jednotky a umístění",
+    "description": "Tyto položky platí pro celou instalaci. Každý uživatel si volí jazyk rozhraní v části Vzhled.",
+    "language": "Jazyk instance",
+    "language_hint": "Pro oznámení a texty generované pluginy, například popisy od AI.",
+    "units": "Jednotky",
+    "units_hint": "Způsob zobrazení teplot, vzdáleností a dalších hodnot.",
+    "units_metric": "Metrické (°C, km)",
+    "units_imperial": "Imperial (°F, mi)",
+    "location_from_device": "Použít toto zařízení",
+    "location_hint": "Pro východ a západ slunce v automatizacích. Stačí dvě desetinná místa.",
+    "location_unavailable": "Toto zařízení nesdílelo svoji polohu. Zadejte ji ručně."
+  },
+  "network": {
+    "https_port": "HTTPS port",
+    "description": "Porty a síťová adresa, na kterých camera.ui naslouchá pro webové rozhraní a aplikace, a zda je aplikace v síti mohou automaticky najít.",
+    "https_port_hint": "Port pro webové rozhraní a aplikace.",
+    "http_port": "HTTP port",
+    "http_port_hint": "Další port bez šifrování. Pro vypnutí ponechte prázdné.",
+    "address_hint": "Síťová adresa, na které camera.ui naslouchá.",
+    "address_all": "Všechny adresy",
+    "address_local": "Pouze tento počítač",
+    "discovery": "Místní vyhledávání",
+    "discovery_hint": "Aplikace ve vaší síti najdou tento server automaticky.",
+    "restart_confirm": "Uložení restartuje camera.ui. Živé náhledy a záznamy se pozastaví, dokud nebude systém opět online.",
+    "new_address": "Tato stránka se pak otevře na {url}."
+  },
+  "logging": {
+    "title": "Protokolování",
+    "description": "Úroveň podrobností, které camera.ui a go2rtc zapisují do protokolu. Debug a Trace slouží k vyhledávání problémů.",
+    "server_hint": "Množství údajů, které camera.ui zapisuje do protokolu.",
+    "go2rtc_hint": "Množství údajů, které go2rtc zapisuje do protokolu."
+  },
+  "proxy": {
+    "title": "Reverse proxy",
+    "description": "Pro camera.ui běžící za reverse proxy nebo používané z jiných webů. camera.ui pak vidí skutečné adresy klientů a vyřizuje požadavky z těchto stránek.",
+    "trusted_proxies": "Důvěryhodné proxy",
+    "trusted_proxies_hint": "Adresy vaší reverse proxy jako IP nebo rozsah typu 10.0.0.0/24. Po každé adrese stiskněte Enter.",
+    "allowed_websites": "Povolené weby",
+    "allowed_websites_hint": "Webové stránky, jejichž stránky mohou používat API camera.ui, např. https://dashboard.example.com. Po každé adrese stiskněte Enter."
+  },
+  "proxy_sign_in": {
+    "title": "Přihlášení přes proxy",
+    "description": "Pro přihlašovací proxy před camera.ui, jako je např. SSO brána. camera.ui převezme přihlášeného uživatele a vynechá vlastní přihlašovací formulář.",
+    "enabled_hint": "Převezme uživatele přihlášeného vaší přihlašovací proxy.",
+    "port_hint": "Port, ke kterému se proxy připojuje.",
+    "header": "Hlavička",
+    "header_hint": "Hlavička obsahující uživatelské jméno.",
+    "addresses": "Adresy proxy",
+    "addresses_hint": "Adresy, ze kterých se proxy připojuje, jako IP nebo rozsah. Po každé adrese stiskněte Enter.",
+    "secret": "Tajný klíč",
+    "secret_hint": "Nejméně 16 znaků, které proxy odesílá jako X-Proxy-Secret.",
+    "secret_stored_hint": "Ponechte prázdné pro zachování uloženého tajného klíče.",
+    "sign_out_page": "Stránka pro odhlášení",
+    "sign_out_page_hint": "Stránka proxy, která ukončí relaci."
+  },
+  "permission": {
+    "title": "Oprávnění aplikace",
+    "description": "Co toto zařízení umožňuje používat v camera.ui. Jedná se o systémová oprávnění vašeho zařízení, nikoli o nastavení serveru.",
+    "request": "Vyžádat",
+    "browser_hint": "Změňte v nastavení stránek vašeho prohlížeče."
+  },
+  "permission_name": {
+    "microphone": "Mikrofon",
+    "location": "Poloha",
+    "notifications": "Oznámení"
+  },
+  "permission_hint": {
+    "microphone": "Nutné pro obousměrné audio.",
+    "location": "Nutné pro automatizace založené na poloze.",
+    "notifications": "Nutné pro zobrazení oznámení na tomto zařízení."
+  },
+  "permission_state": {
+    "granted": "Povoleno",
+    "denied": "Zablokováno",
+    "prompt": "Zatím neptáno",
+    "unknown": "Neznámé"
+  }
+}

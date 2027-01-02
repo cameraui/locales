@@ -1,0 +1,36 @@
+{
+  "notification": {
+    "mute_camera": "Ztišit kameru na 1 h",
+    "mute_all": "Ztišit vše na 1 h",
+    "critical_channel": "Kritická upozornění",
+    "default_channel": "Oznámení",
+    "intercom_title": "Interkom camera.ui",
+    "intercom_active": "Obousměrné audio je aktivní",
+    "intercom_stop": "Zastavit"
+  },
+  "push": {
+    "clip": "Klip",
+    "picture": "Obrázek",
+    "live": "Živě",
+    "live_view": "Živý náhled",
+    "talk": "Mluvit",
+    "sound": "Zvuk",
+    "position": "Pozice",
+    "play": "Přehrát",
+    "pause": "Pozastavit",
+    "next_camera": "Další kamera",
+    "not_reachable": "Nedostupné",
+    "failed": "Nezdařilo se",
+    "server_unreachable": "Server je nedostupný",
+    "open_app": "Otevřete jednou aplikaci"
+  },
+  "permission": {
+    "camera": "camera.ui otevře fotoaparát při pořizování fotografie k nahrání, například obličeje k rozpoznání, profilového obrázku nebo obrázku pro vyhledávání.",
+    "face_id": "camera.ui používá Face ID k uzamčení aplikace a ochraně vašeho účtu, pokud je v nastavení zapnuté biometrické zamykání aplikace.",
+    "local_network": "camera.ui se potřebuje připojit k vašemu místnímu serveru, aby mohla streamovat kamery a přijímat události.",
+    "location": "camera.ui používá vaši polohu k nastavení středu zóny geofence při vytváření automatizace založené na poloze.",
+    "microphone": "camera.ui používá mikrofon pro obousměrné audio s vašimi kamerami a pro diktování zpráv asistentovi.",
+    "photos": "camera.ui ukládá exportované záznamy a obrázky do vaší knihovny fotek, pokud si to přejete.",
+    "speech": "camera.ui převádí mluvené slovo na text při diktování zpráv asistentovi."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "push": {
+    "broken": "Push oznámení přestala fungovat",
+    "repair": "Opravit",
+    "dismiss": "Skrýt",
+    "description": "Hlavní přepínač zapíná nebo vypíná všechna oznámení. Během klidových hodin zůstanou vaše zařízení tichá kromě kritických událostí, seznam v aplikaci zůstává aktuální.",
+    "enabled": "Zapnout oznámení",
+    "enabled_hint": "Zapněte pro příjem oznámení pro váš účet.",
+    "critical_channel": "Kritická upozornění",
+    "mute_buttons": "Tlačítka ztišení",
+    "mute_buttons_hint": "Push oznámení z tohoto serveru zobrazují tlačítka pro ztišení kamery nebo všech kamer na jednu hodinu."
+  },
+  "push_view": {
+    "title": "Push oznámení na tomto zařízení",
+    "description": "Co push oznámení zobrazují zde. Platí pouze pro toto zařízení.",
+    "sensors": "Senzory v otevřeném push oznámení",
+    "sensors_hint": "Senzory, které můžete ovládat přímo v push oznámení. Každá kamera má svůj vlastní výběr ve svém nastavení."
+  },
+  "push_sensors": {
+    "always": "Vždy ovladatelné",
+    "locked": "Ovladatelné jen v živém náhledu",
+    "live": "Zobrazovat jen v živém náhledu",
+    "off": "Vypnuto"
+  },
+  "this_device": {
+    "blocked_by_system": "Vaše zařízení blokuje oznámení od camera.ui.",
+    "open_permissions": "Otevřít oprávnění",
+    "browser_not_asked": "Tento prohlížeč zatím nesmí zobrazovat oznámení.",
+    "blocked_by_brave": "Brave blokuje push oznámení. Zapněte služby Google pro zasílání push zpráv na adrese brave://settings/privacy a zkuste to znovu.",
+    "blocked_by_browser": "Tento prohlížeč blokuje oznámení od camera.ui. Změňte to v nastavení webu ve svém prohlížeči.",
+    "synced_hint": "Toto zařízení je nastaveno pro příjem oznámení.",
+    "notices_only_hint": "Bez předplatného sem přicházejí pouze bezpečnostní upozornění, například kouř nebo voda, a upozornění na vzdálený přístup.",
+    "nvr_sign_in_hint": "Zatím sem nechodí žádná push oznámení. Přihlaste NVR ke camera.ui Cloud v Nastavení → Záznamy.",
+    "not_synced_hint": "Toto zařízení zatím není nastaveno. Synchronizujte ho, abyste zde přijímali oznámení.",
+    "desktop_hint": "Zobrazuje oznámení na ploše tohoto počítače, dokud je aplikace spuštěná.",
+    "cloud_required_hint": "Push oznámení na tomto telefonu vyžadují přihlášení ke camera.ui Cloud.",
+    "browser_hint": "Push oznámení v tomto prohlížeči, i když není otevřen žádný panel camera.ui.",
+    "https_required_hint": "Push oznámení v tomto prohlížeči vyžadují adresu HTTPS s platným certifikátem.",
+    "home_screen_hint": "Na iPhone a iPadu fungují push oznámení po přidání camera.ui na plochu.",
+    "sync": "Synchronizovat toto zařízení",
+    "sync_again": "Znovu synchronizovat"
+  },
+  "popup": {
+    "title": "Živý náhled při událostech",
+    "description": "Zobrazí živý obraz z kamery v rohu obrazovky, když pro ni přijde oznámení a aplikace běží. Můžete to pozastavit z ikony v oznamovací oblasti.",
+    "enabled": "Zobrazit živý náhled",
+    "enabled_hint": "Tato nastavení platí pouze pro tento počítač.",
+    "corner": "Pozice",
+    "corner_hint": "Roh obrazovky, kde se zobrazí první okno.",
+    "size": "Velikost",
+    "size_hint": "Velikost každého okna na obrazovce.",
+    "display": "Obrazovka",
+    "display_hint": "Obrazovka, na které se okna zobrazují.",
+    "sound": "Zvuk",
+    "sound_hint": "Kdy se okno otevře se zvukem.",
+    "windows": "Okna",
+    "windows_hint": "Kolik oken se zobrazí vedle sebe; další kamery se vrství v tom posledním.",
+    "cameras_hint": "Kamery, které mohou otevřít okno; žádný výběr znamená všechny.",
+    "show_preview": "Zobrazit náhled",
+    "preview": "Náhled",
+    "paused_until": "Pozastaveno do {time}"
+  },
+  "popup_corner": {
+    "top-left": "Vlevo nahoře",
+    "top-right": "Vpravo nahoře",
+    "bottom-left": "Vlevo dole",
+    "bottom-right": "Vpravo dole"
+  },
+  "popup_size": {
+    "small": "Malá",
+    "medium": "Střední",
+    "large": "Velká"
+  },
+  "popup_display": {
+    "primary": "Hlavní obrazovka",
+    "app": "Obrazovka s oknem aplikace"
+  },
+  "popup_sound": {
+    "off": "Vypnuto",
+    "doorbell": "Pouze zvonek",
+    "all": "Při každé události"
+  },
+  "quiet_hours": {
+    "title": "Klidové hodiny",
+    "description": "Vaše zařízení zůstanou během této doby každý den tichá, kromě kritických oznámení.",
+    "from": "Od",
+    "to": "Do",
+    "time_zone": "Časové pásmo"
+  },
+  "bell": {
+    "title": "Zvonek",
+    "description": "Vyberte, co zvonek zobrazuje a počítá. Varování a chyby se řídí pouze vlastním přepínačem. Vypnuté položky stále přicházejí do vašich zařízení a zůstávají v celkovém seznamu."
+  },
+  "bell_hint": {
+    "problems": "Z kamer, pluginů, automatizací a samotné camera.ui",
+    "cameras": "Vše, co patří ke kameře, například detekce",
+    "plugins": "Zprávy o pluginu, které nepatří k žádné kameře",
+    "system": "Upozornění od samotné camera.ui, například nová verze serveru",
+    "automations": "Oznámení odesílaná vašimi automatizacemi",
+    "sensors": "Co hlásí vaše senzory bez kamery"
+  },
+  "system": {
+    "title": "Systémová oznámení",
+    "description": "Oznámení ze samotného camera.ui, například pád pluginu nebo nová verze serveru. Vypněte ta, která nepotřebujete.",
+    "empty": "Nejsou k dispozici žádná systémová oznámení"
+  },
+  "plugin": {
+    "title": "Oznámení pluginů",
+    "description": "Pluginy, které mohou posílat oznámení o vlastních událostech. Zprávy z vypnutého pluginu se zahodí.",
+    "empty": "V současnosti neposílá oznámení žádný plugin.",
+    "search": "Hledat podle názvu nebo balíčku",
+    "no_matches": "Hledání neodpovídá žádný plugin.",
+    "package": "Balíček"
+  },
+  "sensor": {
+    "title": "Oznámení senzorů",
+    "description": "Senzory, které vás upozorňují bez kamery. Alarmy, zámky a zvonky jsou ve výchozím stavu zapnuté.",
+    "empty": "Žádný z vašich senzorů zatím nemůže posílat oznámení.",
+    "no_matches": "Hledání neodpovídá žádný senzor.",
+    "search": "Hledat podle názvu, typu nebo místnosti",
+    "through_camera": "Oznamuje přes {camera}"
+  },
+  "device": {
+    "description": "Zařízení, do kterých chodí oznámení. Zařízení můžete přepínačem pozastavit nebo jej odebrat ze seznamu.",
+    "empty": "Dosud nejsou registrována žádná zařízení",
+    "sent_through": "Přes",
+    "web_push": "Web Push",
+    "active": "Aktivní",
+    "removed": "Zařízení odebráno"
+  },
+  "system_type": {
+    "plugin_update_available": "Jsou dostupné aktualizace pluginů",
+    "plugin_crashed": "Pád / obnovení pluginu",
+    "plugin_incompatible": "Plugin není kompatibilní se serverem",
+    "update_available": "Je dostupná aktualizace serveru",
+    "app_update_available": "Je dostupná aktualizace aplikace",
+    "worker_update_available": "Jsou dostupné aktualizace workerů",
+    "cloud_reauth_required": "Je vyžadováno přihlášení ke cloudu",
+    "backup_failed": "Záloha podle rozvrhu se nezdařila",
+    "worker_offline": "Worker je offline / opět online",
+    "remote_offline": "Vzdálený přístup je nedostupný / obnoven",
+    "update_failed": "Aktualizace se nezdařila"
+  }
+}

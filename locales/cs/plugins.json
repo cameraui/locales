@@ -1,0 +1,205 @@
+{
+  "card": {
+    "restart_confirm": "Restartovat tento plugin?",
+    "nvr_settings": "Nastavení NVR",
+    "installed": "Nainstalováno",
+    "local": "Lokální",
+    "local_hint": "Nainstalováno ze souboru, camera.ui jej neaktualizuje",
+    "restart_required": "Pro použití nainstalované verze je vyžadován restart",
+    "update_to": "Aktualizovat na v{version}",
+    "updating": "Aktualizuje se {name}",
+    "select_version": "Vybrat verzi",
+    "start": "Spustit",
+    "icon": "Ikona pluginu"
+  },
+  "uninstall": {
+    "confirm": "Odinstalovat tento plugin?",
+    "remove_data": "Smazat také uložená data",
+    "remove_data_hint": "Trvale odstraní nastavení, databáze a mezipaměti tohoto pluginu.",
+    "selected": "Odinstalovat vybrané",
+    "selected_confirm": {
+      "one": "Odinstalovat {count} plugin? Jeho nastavení bude zachováno.",
+      "few": "Odinstalovat {count} pluginy? Jejich nastavení bude zachováno.",
+      "many": "Odinstalovat {count} pluginu? Jeho nastavení bude zachováno.",
+      "other": "Odinstalovat {count} pluginů? Jejich nastavení bude zachováno."
+    }
+  },
+  "reinstall": {
+    "title": "Přeinstalovat",
+    "confirm": "Znovu stáhnout nainstalovanou verzi včetně jejích závislostí? Nastavení a data budou zachována."
+  },
+  "compatibility": {
+    "engine": "Vyžaduje {engine} {required} (nainstalováno: {current})",
+    "platform": "Na tomto systému není podporováno, vyžaduje {requirement}",
+    "plugin_too_old": "Vytvořeno pro starší API pluginu camera.ui, aktualizujte plugin",
+    "server_too_old": "Vytvořeno pro novější API pluginu camera.ui, aktualizujte camera.ui",
+    "system": "Běží na tomto systému",
+    "not_this_system": "Není kompatibilní s tímto systémem",
+    "not_this_system_hint": "Můžete jej přesto nainstalovat a spustit na kompatibilním workeru. Přiřaďte jej v sekci Workerů po instalaci.",
+    "incompatible": "Nekompatibilní",
+    "newer_server": "Vyžaduje novější camera.ui",
+    "newer_server_hint": "Tento plugin vyžaduje novější verzi camera.ui. Nejprve aktualizujte camera.ui a poté jej nainstalujte."
+  },
+  "install": {
+    "title": "Nainstalovat",
+    "version_title": "Nainstalovat verzi",
+    "search_title": "Hledat plugin",
+    "allow_build_scripts": "Povolit sestavovací skripty pluginů",
+    "allow_build_scripts_hint": "Umožnit pluginům spouštět instalační skripty a nativní sestavení při instalaci nebo aktualizaci. Povolte pouze tehdy, pokud instalovaným pluginům důvěřujete.",
+    "beta_versions": "Bete verze",
+    "beta_versions_hint": "Zobrazovat předběžné verze ve výběru verzí pluginu a nabízet vydání beta jako dostupné aktualizace.",
+    "from_file": "Nainstalovat ze souboru (.tgz)"
+  },
+  "sign_in": {
+    "title": "Připojit cloudový účet",
+    "description": "Tento plugin se připojuje k {provider} a vyžaduje oprávnění:",
+    "enter_code": "Otevřete níže uvedenou stránku a zadejte kód:",
+    "waiting": "Čeká se na autorizaci…",
+    "connected_as": "Připojeno jako {email}",
+    "in_progress": "Probíhá autorizace, kliknutím zobrazíte",
+    "last_failed": "Poslední pokus o autorizaci selhal",
+    "denied": "Autorizace byla zamítnuta",
+    "code_expired": "Platnost kódu vypršela, opakujte pokus",
+    "failed": "Autorizace se nezdařila",
+    "server_not_registered": "Tento server není zaregistrován v camera.ui Cloudu",
+    "register_first": "Nejprve zaregistrujte tento server ke svému účtu v camera.ui. Připojení bude okamžitě pokračovat."
+  },
+  "status": {
+    "disabled": "Vypnuto",
+    "error": "Chyba",
+    "incompatible": "Nekompatibilní s tímto systémem, přiřaďte ho ke kompatibilnímu workeru",
+    "ready": "Připraveno",
+    "server_update_required": "Nespuštěno, je vyžadována novější verze camera.ui",
+    "started": "Spuštěno",
+    "starting": "Spouští se",
+    "stopped": "Zastaveno",
+    "stopping": "Zastavuje se",
+    "unknown": "Neznámé",
+    "update_required": "Nespuštěno, je vyžadována aktualizace pluginu"
+  },
+  "store": {
+    "report_bug": "Nahlásit chybu",
+    "downloads_per_week": "{count} / týdně",
+    "featured": "Doporučené",
+    "all_categories": "Všechny kategorie",
+    "all_sources": "Všechny zdroje",
+    "category": "Kategorie",
+    "homepage": "Webové stránky",
+    "in_progress": "Probíhá",
+    "repository": "Repozitář",
+    "screenshots": "Snímky obrazovky",
+    "selected": "Vybráno",
+    "sort_by": "Seřadit podle",
+    "sort_downloads": "Nejvíce stažení",
+    "sort_updated": "Nedávno aktualizované",
+    "updated_ago": "aktualizováno {ago}",
+    "screenshot": "Snímek obrazovky"
+  },
+  "category": {
+    "ai-model": "Model AI",
+    "automation": "Automatizace",
+    "camera-source": "Zdroj kamery",
+    "detection": "Detekce",
+    "notification": "Oznámení",
+    "other": "Ostatní",
+    "recording": "Záznam",
+    "utility": "Nástroj"
+  },
+  "trust": {
+    "title": "Důvěryhodnost",
+    "community": "Komunita",
+    "community_description": "Komunitní plugin, nekontrolovaný týmem camera.ui. Instalujte na vlastní nebezpečí.",
+    "official": "Oficiální",
+    "official_description": "Oficiální plugin publikovaný pod jmenným prostorem @camera.ui.",
+    "verified": "Ověřeno",
+    "verified_description": "Komunitní plugin prověřený a doporučený týmem camera.ui."
+  },
+  "message": {
+    "no_version_selected": "Není vybrána žádná verze",
+    "disabled": "Plugin vypnut",
+    "enabled": "Plugin zapnut",
+    "installed": "Plugin nainstalován",
+    "removed": {
+      "one": "Plugin odebrán",
+      "few": "Odebrány {count} pluginy",
+      "many": "Odebráno {count} pluginu",
+      "other": "Odebráno {count} pluginů"
+    },
+    "restarted": "Plugin restartován",
+    "restarting_on_worker": "Plugin se restartuje na svém workeru",
+    "started": "Plugin spuštěn",
+    "stopped": "Plugin zastaven",
+    "selected_enabled": {
+      "one": "Zapnut {count} plugin",
+      "few": "Zapnuty {count} pluginy",
+      "many": "Zapnuto {count} pluginu",
+      "other": "Zapnuto {count} pluginů"
+    },
+    "selected_disabled": {
+      "one": "Vypnut {count} plugin",
+      "few": "Vypnuty {count} pluginy",
+      "many": "Vypnuto {count} pluginu",
+      "other": "Vypnuto {count} pluginů"
+    },
+    "selected_uninstalled": {
+      "one": "Odinstalován {count} plugin",
+      "few": "Odinstalovány {count} pluginy",
+      "many": "Odinstalováno {count} pluginu",
+      "other": "Odinstalováno {count} pluginů"
+    },
+    "selected_failed": {
+      "one": "Akce u {count} pluginu selhala",
+      "few": "Akce u {count} pluginů selhala",
+      "many": "Akce u {count} pluginů selhala",
+      "other": "Akce u {count} pluginů selhala"
+    }
+  },
+  "page": {
+    "disabled": "Plugin je vypnutý",
+    "no_changelog": "Seznam změn není k dispozici",
+    "no_readme": "Soubor Readme není k dispozici",
+    "no_settings": "Nastavení nejsou k dispozici",
+    "not_running": "Nastavení se zobrazí po spuštění pluginu",
+    "starting": "Plugin se spouští",
+    "nvr_settings_hint": "Nastavení NVR najdete v Nastavení → Záznamy.",
+    "nvr_settings_open": "Otevřít nastavení záznamů",
+    "readme": "Readme",
+    "settings": "Nastavení pluginu",
+    "camera_assignment": "Přiřazení kamer",
+    "empty": "Žádné pluginy nejsou k dispozici",
+    "empty_hint": "Nainstalujte plugin pro přidání kamer, senzorů nebo detekce.",
+    "no_matches_hint": "Změňte výraz pro vyhledávání.",
+    "search": "Hledat pluginy…",
+    "search_store": "Hledat pluginy",
+    "updates_run_active": "Probíhá aktualizace. Pluginy jsou pozastaveny, dokud neskončí, a poté se opět samy spustí.",
+    "view_cards": "Zobrazení karet",
+    "view_table": "Zobrazení tabulky",
+    "select": "Vybrat pluginy"
+  },
+  "install_status": {
+    "failed": "Instalace se nezdařila",
+    "queued": "Čeká na instalaci",
+    "running": "Instaluje se"
+  },
+  "uninstall_status": {
+    "queued": "Čeká na odinstalaci",
+    "running": "Odinstalovává se"
+  },
+  "update": {
+    "all": "Aktualizovat vše ({count})",
+    "all_hint": "Aktualizovat každý plugin s novější verzí, jeden po druhém.",
+    "done": {
+      "one": "Aktualizován {count} plugin",
+      "few": "Aktualizovány {count} pluginy",
+      "many": "Aktualizováno {count} pluginu",
+      "other": "Aktualizováno {count} pluginů"
+    },
+    "failed": {
+      "one": "Aktualizace {count} pluginu selhala",
+      "few": "Aktualizace {count} pluginů selhala",
+      "many": "Aktualizace {count} pluginů selhala",
+      "other": "Aktualizace {count} pluginů selhala"
+    },
+    "selected": "Aktualizovat vybrané"
+  }
+}

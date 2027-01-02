@@ -1,0 +1,140 @@
+{
+  "view": {
+    "open": "Zobrazit průběh detekce",
+    "empty": "Pro tuto událost není uložen žádný průběh detekce.",
+    "load_failed": "Průběh detekce se nepodařilo načíst.",
+    "frame_count": {
+      "one": "Načten {loaded} z {count} snímku",
+      "few": "Načteny {loaded} ze {count} snímků",
+      "many": "Načteno {loaded} z {count} snímku",
+      "other": "Načteno {loaded} z {count} snímků"
+    },
+    "jump_to_time": "Přejít na čas",
+    "earlier_frames": "Dřívější snímky",
+    "loading_frames": "Načítání snímků ze záznamu…",
+    "download_bundle": "Stáhnout balíček",
+    "bundle_failed": "Balíček podpory se nepodařilo vytvořit",
+    "play_event": "Přehrát událost",
+    "back_to_frame": "Zpět na snímek",
+    "play": "Přehrát",
+    "objects": "Objekty",
+    "motion_boxes": "Oblasti pohybu",
+    "raw_detections": "Nezpracované detekce",
+    "camera_report": "Hlášení kamery",
+    "tracker_events": "Události sledování",
+    "detector_idle": "detektor neběžel",
+    "findings": "Poznámky",
+    "zones": "Zóny v čase události",
+    "motion": "pohyb",
+    "raw": "nezpracované",
+    "dropped": "vynecháno",
+    "last_sure": "naposledy s jistotou {value}",
+    "smaller_stream_hint": "Tento prohlížeč nedokáže dekódovat hlavní stream, obrázky proto pocházejí z menšího streamu a jsou přiřazeny podle času, nikoli přesně.",
+    "smaller_stream": "Obrázky z menšího streamu, přiřazené podle času",
+    "frame_missing": "Žádný snímek v záznamu"
+  },
+  "reason": {
+    "camera_confirmed": "{label} #{id} · potvrzeno hlášením kamery",
+    "below_threshold": "{label} · pod prahem {min}",
+    "plate_unsure": "{label} · přečteno s {value}, vyžadováno {min}",
+    "plate_short": {
+      "one": "{label} · kratší než {count} znak",
+      "few": "{label} · kratší než {count} znaky",
+      "many": "{label} · kratší než {count} znaku",
+      "other": "{label} · kratší než {count} znaků"
+    },
+    "name_pending": {
+      "one": "{face} · přečteno jako {name}, {votes} z {count} čtení souhlasí, zatím bez jména",
+      "few": "{face} · přečteno jako {name}, {votes} ze {count} čtení souhlasí, zatím bez jména",
+      "many": "{face} · přečteno jako {name}, {votes} z {count} čtení souhlasí, zatím bez jména",
+      "other": "{face} · přečteno jako {name}, {votes} z {count} čtení souhlasí, zatím bez jména"
+    },
+    "face_unmatched": "{face} · žádná shoda, {closest}",
+    "in_privacy_zone": "{label} · v zóně soukromí",
+    "outside_object_zones": "{label} · mimo zóny objektů",
+    "label_not_in_zone": "{label} · nepovoleno v {zones}",
+    "not_confirmed": "{label} · zatím nepotvrzeno",
+    "cut_off": "{label} · oříznuto oknem přiblížení",
+    "assist_empty": "Asistent objektů nic nenašel, hlášení kamery zůstává beze změny",
+    "assist_missed": "{label} · nahlášeno kamerou, asistent objektů nenalezl",
+    "assist_other_label": "{label} · kamera nahlásila něco jiného",
+    "tentative": "{label} #{id} · předběžné, zatím bez segmentu",
+    "notifications_off": "oznámení vypnuta",
+    "motion_only": "pouze pohyb, bez oznámení",
+    "outside_alert_zones": "{labels} · mimo zóny upozornění"
+  },
+  "scope": {
+    "frame": "Tento snímek",
+    "event": "Celá událost"
+  },
+  "state": {
+    "tentative": "předběžné",
+    "active": "aktivní",
+    "stationary": "stacionární",
+    "lost": "ztraceno",
+    "departed": "odešlo",
+    "external": "AI kamery",
+    "assist": "asistent objektů"
+  },
+  "face": {
+    "title": "Rozpoznané obličeje",
+    "no_match": "žádná shoda",
+    "closest": "nejblíže {name} {score}",
+    "undecided": "{name} {score} nebo {runnerUp} {runnerUpScore}, příliš těsné na rozlišení",
+    "votes": "{name} {votes} z {reads}",
+    "named": "pojmenováno {name}",
+    "decided_by_camera": "AI kamery, rozhoduje samostatně"
+  },
+  "status": {
+    "pending": "načítání",
+    "exact": "přesně",
+    "approx": "přibl.",
+    "missing": "žádný snímek"
+  },
+  "episode": {
+    "title": "Epizoda",
+    "open": "Zobrazit průběh epizody",
+    "empty": "Tato epizoda nemá uložen žádný průběh.",
+    "picture_count": {
+      "one": "{count} obrázek pro model",
+      "few": "{count} obrázky pro model",
+      "many": "{count} obrázku pro model",
+      "other": "{count} obrázků pro model"
+    },
+    "no_pictures": "Modelu nebyly odeslány žádné obrázky.",
+    "candidates": "Kandidáti",
+    "connections": "Propojení",
+    "curation": "Výběr",
+    "cut": "Střih",
+    "property": "Pozemek",
+    "pruned_count": {
+      "one": "Odebrán {count} segment",
+      "few": "Odebrány {count} segmenty",
+      "many": "Odebráno {count} segmentu",
+      "other": "Odebráno {count} segmentů"
+    },
+    "coherent": "souvislé",
+    "not_coherent": "nesouvislé",
+    "call_failed": "volání selhalo, všichni členové zachováni",
+    "story_reused": "příběh převzat z předchozí epizody",
+    "kept": "Ponecháno",
+    "evidence": "Podklady",
+    "instructions": "Vaše pokyny",
+    "observations": "Pozorování",
+    "response": "Odpověď",
+    "attempt_count": {
+      "one": "{count} pokus",
+      "few": "{count} pokusy",
+      "many": "{count} pokusu",
+      "other": "{count} pokusů"
+    },
+    "second_angle": "Druhý úhel, není ve střihu"
+  },
+  "dropped": {
+    "still": "bez pohybu",
+    "prefilter": "žádný společný objekt",
+    "unconnected": "nepropojeno",
+    "other-visit": "jiná epizoda",
+    "curation": "odmítnuto výběrem"
+  }
+}
